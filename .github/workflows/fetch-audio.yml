@@ -1,0 +1,39 @@
+name: fetch-audio
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: "Public URL of the audio file to fetch"
+        required: true
+        type: string
+      dest_path:
+        description: "Path in the repo to commit it to"
+        required: true
+        type: string
+      md5:
+        description: "Expected md5 of the fetched file"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify the audio
+        run: |
+          mkdir -p "$(dirname "${{ inputs.dest_path }}")"
+          curl -sL -o "${{ inputs.dest_path }}" "${{ inputs.source_url }}"
+          ls -l "${{ inputs.dest_path }}"
+          echo "${{ inputs.md5 }}  ${{ inputs.dest_path }}" | md5sum -c -
+      - name: Commit and push
+        run: |
+          git config user.name "021"
+          git config user.email "dm@021.life"
+          git add "${{ inputs.dest_path }}"
+          git commit -m "Add ${{ inputs.dest_path }} (fetched by fetch-audio workflow)"
+          git push
