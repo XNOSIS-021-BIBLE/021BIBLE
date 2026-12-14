@@ -53,5 +53,21 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>021 BIBLE — Super Dark River Stream</title>
+      <itunes:title>021 BIBLE — Super Dark River Stream</itunes:title>
+      <itunes:image href="https://021.bible/021-bible-album-art.png" />
+      <description>Garden, Gospel, Go: the complete 021 BIBLE, read aloud in 91 minutes over the river in deep night. Male AI Voice #1. Captions on screen. A clean version without captions is attached as the alternate file. Free to share with acknowledgment, see 021.bible.</description>
+      <content:encoded>&lt;p&gt;Garden, Gospel, Go: the complete 021 BIBLE, read aloud in 91 minutes over the river in deep night. Male AI Voice #1. Captions on screen. A clean version without captions is attached as the alternate file. Free to share with acknowledgment, see &lt;a href="https://021.bible"&gt;021.bible&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/XNOSIS-021-BIBLE/021BIBLE/releases/download/v1.0/021-bible-super-dark-river-stream.mp4" length="624483378" type="video/mp4" />
+      <podcast:alternateEnclosure type="video/mp4" length="711661745" title="Clean, no captions">
+        <podcast:source uri="https://github.com/XNOSIS-021-BIBLE/021BIBLE/releases/download/v1.0/021-bible-super-dark-river-stream-clean.mp4" />
+      </podcast:alternateEnclosure>
+      <guid isPermaLink="false">021-bible-video-ep3-super-dark-river-stream</guid>
+      <pubDate>Sun, 27 Dec 2026 13:05:00 -0800</pubDate>
+      <itunes:duration>5486</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
