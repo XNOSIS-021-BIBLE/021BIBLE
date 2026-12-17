@@ -1,0 +1,9799 @@
+1
+00:00:00,000 --> 00:00:02,940
+In the beginning, God created the heavens and the earth.
+
+2
+00:00:03,340 --> 00:00:05,300
+The earth was formless and empty.
+
+3
+00:00:05,900 --> 00:00:11,260
+Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.
+
+4
+00:00:11,920 --> 00:00:14,460
+God said, “Let there be light,” and there was light.
+
+5
+00:00:15,040 --> 00:00:17,320
+God saw the light, and saw that it was good.
+
+6
+00:00:17,980 --> 00:00:19,840
+God divided the light from the darkness.
+
+7
+00:00:20,480 --> 00:00:24,000
+God called the light “day”, and the darkness he called “night”.
+
+8
+00:00:24,580 --> 00:00:27,280
+There was evening and there was morning, the first day.
+
+9
+00:00:27,980 --> 00:00:28,580
+God said,
+
+10
+00:00:28,900 --> 00:00:31,260
+“Let there be an expanse in the middle of the waters,
+
+11
+00:00:31,580 --> 00:00:34,160
+and let it divide the waters from the waters.”
+
+12
+00:00:34,660 --> 00:00:36,100
+God made the expanse,
+
+13
+00:00:36,220 --> 00:00:41,740
+and divided the waters which were under the expanse from the waters which were above the expanse;
+
+14
+00:00:42,060 --> 00:00:42,740
+and it was so.
+
+15
+00:00:43,420 --> 00:00:45,400
+God called the expanse “sky”.
+
+16
+00:00:46,080 --> 00:00:48,860
+There was evening and there was morning, a second day.
+
+17
+00:00:49,480 --> 00:00:50,080
+God said,
+
+18
+00:00:50,320 --> 00:00:53,980
+“Let the waters under the sky be gathered together to one place,
+
+19
+00:00:54,440 --> 00:00:57,400
+and let the dry land appear;” and it was so.
+
+20
+00:00:58,060 --> 00:00:59,860
+God called the dry land “earth”,
+
+21
+00:01:00,440 --> 00:01:03,460
+and the gathering together of the waters he called “seas”.
+
+22
+00:01:04,220 --> 00:01:05,620
+God saw that it was good.
+
+23
+00:01:06,000 --> 00:01:06,600
+God said,
+
+24
+00:01:06,660 --> 00:01:07,600
+“Let the earth yield grass,
+
+25
+00:01:08,020 --> 00:01:08,920
+herbs yielding seeds,
+
+26
+00:01:09,260 --> 00:01:11,540
+and fruit trees bearing fruit after their kind,
+
+27
+00:01:11,880 --> 00:01:12,900
+with their seeds in it,
+
+28
+00:01:12,900 --> 00:01:14,900
+on the earth;” and it was so.
+
+29
+00:01:15,660 --> 00:01:16,620
+The earth yielded grass,
+
+30
+00:01:17,060 --> 00:01:18,940
+herbs yielding seed after their kind,
+
+31
+00:01:18,940 --> 00:01:20,540
+and trees bearing fruit,
+
+32
+00:01:20,920 --> 00:01:21,820
+with their seeds in it,
+
+33
+00:01:21,820 --> 00:01:22,660
+after their kind;
+
+34
+00:01:23,100 --> 00:01:24,760
+and God saw that it was good.
+
+35
+00:01:24,760 --> 00:01:28,040
+There was evening and there was morning, a third day.
+
+36
+00:01:28,780 --> 00:01:29,380
+God said,
+
+37
+00:01:29,700 --> 00:01:33,500
+“Let there be lights in the expanse of the sky to divide the day from the night;
+
+38
+00:01:34,060 --> 00:01:36,180
+and let them be for signs to mark seasons,
+
+39
+00:01:36,600 --> 00:01:37,200
+days,
+
+40
+00:01:37,000 --> 00:01:37,600
+and years;
+
+41
+00:01:38,040 --> 00:01:43,420
+and let them be for lights in the expanse of the sky to give light on the earth;” and it was so.
+
+42
+00:01:44,280 --> 00:01:45,680
+God made the two great lights:
+
+43
+00:01:46,220 --> 00:01:47,640
+the greater light to rule the day,
+
+44
+00:01:48,100 --> 00:01:49,740
+and the lesser light to rule the night.
+
+45
+00:01:50,240 --> 00:01:51,320
+He also made the stars.
+
+46
+00:01:51,880 --> 00:01:55,820
+God set them in the expanse of the sky to give light to the earth,
+
+47
+00:01:56,320 --> 00:01:58,420
+and to rule over the day and over the night,
+
+48
+00:01:58,980 --> 00:02:00,860
+and to divide the light from the darkness.
+
+49
+00:02:01,660 --> 00:02:02,860
+God saw that it was good.
+
+50
+00:02:03,600 --> 00:02:06,360
+There was evening and there was morning, a fourth day.
+
+51
+00:02:06,680 --> 00:02:07,280
+God said,
+
+52
+00:02:07,620 --> 00:02:09,740
+“Let the waters abound with living creatures,
+
+53
+00:02:10,220 --> 00:02:13,760
+and let birds fly above the earth in the open expanse of the sky.”
+
+54
+00:02:14,600 --> 00:02:18,480
+God created the large sea creatures and every living creature that moves,
+
+55
+00:02:18,880 --> 00:02:20,380
+with which the waters swarmed,
+
+56
+00:02:20,380 --> 00:02:21,340
+after their kind,
+
+57
+00:02:21,760 --> 00:02:24,400
+and every winged bird after its kind.
+
+58
+00:02:24,980 --> 00:02:26,100
+God saw that it was good.
+
+59
+00:02:26,800 --> 00:02:27,700
+God blessed them,
+
+60
+00:02:27,860 --> 00:02:28,460
+saying,
+
+61
+00:02:28,580 --> 00:02:29,180
+“Be fruitful,
+
+62
+00:02:29,180 --> 00:02:30,100
+and multiply,
+
+63
+00:02:30,660 --> 00:02:32,200
+and fill the waters in the seas,
+
+64
+00:02:32,660 --> 00:02:34,560
+and let birds multiply on the earth.”
+
+65
+00:02:35,100 --> 00:02:37,700
+There was evening and there was morning, a fifth day.
+
+66
+00:02:38,460 --> 00:02:39,060
+God said,
+
+67
+00:02:39,440 --> 00:02:41,980
+“Let the earth produce living creatures after their kind,
+
+68
+00:02:42,560 --> 00:02:43,160
+livestock,
+
+69
+00:02:43,520 --> 00:02:44,120
+creeping things,
+
+70
+00:02:44,380 --> 00:02:47,520
+and animals of the earth after their kind;” and it was so.
+
+71
+00:02:47,520 --> 00:02:50,820
+God made the animals of the earth after their kind,
+
+72
+00:02:51,320 --> 00:02:53,020
+and the livestock after their kind,
+
+73
+00:02:53,380 --> 00:02:56,360
+and everything that creeps on the ground after its kind.
+
+74
+00:02:56,800 --> 00:02:58,020
+God saw that it was good.
+
+75
+00:02:58,740 --> 00:03:03,060
+God said, “Let’s make man in our image, after our likeness.
+
+76
+00:03:03,460 --> 00:03:05,940
+Let them have dominion over the fish of the sea,
+
+77
+00:03:06,460 --> 00:03:07,660
+and over the birds of the sky,
+
+78
+00:03:08,100 --> 00:03:09,120
+and over the livestock,
+
+79
+00:03:09,580 --> 00:03:10,820
+and over all the earth,
+
+80
+00:03:11,140 --> 00:03:14,200
+and over every creeping thing that creeps on the earth.”
+
+81
+00:03:14,780 --> 00:03:16,920
+God created man in his own image.
+
+82
+00:03:17,120 --> 00:03:21,240
+In God’s image he created him; male and female he created them.
+
+83
+00:03:21,760 --> 00:03:22,720
+God blessed them.
+
+84
+00:03:23,000 --> 00:03:27,300
+God said to them, “Be fruitful, multiply, fill the earth, and subdue it.
+
+85
+00:03:27,760 --> 00:03:29,560
+Have dominion over the fish of the sea,
+
+86
+00:03:29,920 --> 00:03:31,040
+over the birds of the sky,
+
+87
+00:03:31,280 --> 00:03:34,160
+and over every living thing that moves on the earth.”
+
+88
+00:03:34,660 --> 00:03:35,320
+God said,
+
+89
+00:03:35,800 --> 00:03:36,400
+“Behold,
+
+90
+00:03:36,420 --> 00:03:38,880
+I have given you every herb yielding seed,
+
+91
+00:03:39,040 --> 00:03:41,140
+which is on the surface of all the earth,
+
+92
+00:03:41,400 --> 00:03:42,500
+and every tree,
+
+93
+00:03:42,500 --> 00:03:44,560
+which bears fruit yielding seed.
+
+94
+00:03:45,040 --> 00:03:46,240
+It will be your food.
+
+95
+00:03:46,780 --> 00:03:48,300
+To every animal of the earth,
+
+96
+00:03:48,400 --> 00:03:50,120
+and to every bird of the sky,
+
+97
+00:03:50,640 --> 00:03:52,580
+and to everything that creeps on the earth,
+
+98
+00:03:52,720 --> 00:03:53,680
+in which there is life,
+
+99
+00:03:54,140 --> 00:03:57,980
+I have given every green herb for food;” and it was so.
+
+100
+00:03:58,720 --> 00:04:03,120
+God saw everything that he had made, and, behold, it was very good.
+
+101
+00:04:03,740 --> 00:04:06,760
+There was evening and there was morning, a sixth day.
+
+102
+00:04:07,400 --> 00:04:11,040
+The heavens, the earth, and all their vast array were finished.
+
+103
+00:04:11,400 --> 00:04:14,540
+On the seventh day God finished his work which he had done;
+
+104
+00:04:15,080 --> 00:04:18,620
+and he rested on the seventh day from all his work which he had done.
+
+105
+00:04:19,380 --> 00:04:20,940
+God blessed the seventh day,
+
+106
+00:04:21,360 --> 00:04:22,140
+and made it holy,
+
+107
+00:04:22,540 --> 00:04:26,460
+because he rested in it from all his work of creation which he had done.
+
+108
+00:04:27,120 --> 00:04:32,000
+This is the history of the generations of the heavens and of the earth when they were created,
+
+109
+00:04:32,480 --> 00:04:35,320
+in the day that Yahweh God made the earth and the heavens.
+
+110
+00:04:36,100 --> 00:04:38,520
+No plant of the field was yet on the earth,
+
+111
+00:04:38,680 --> 00:04:41,360
+and no herb of the field had yet sprung up;
+
+112
+00:04:41,800 --> 00:04:45,080
+for Yahweh God had not caused it to rain on the earth.
+
+113
+00:04:45,580 --> 00:04:47,480
+There was not a man to till the ground,
+
+114
+00:04:47,500 --> 00:04:49,980
+but a mist went up from the earth,
+
+115
+00:04:50,360 --> 00:04:52,520
+and watered the whole surface of the ground.
+
+116
+00:04:53,300 --> 00:04:56,360
+Yahweh God formed man from the dust of the ground,
+
+117
+00:04:56,860 --> 00:04:59,840
+and breathed into his nostrils the breath of life;
+
+118
+00:05:00,000 --> 00:05:02,640
+and man became a living soul.
+
+119
+00:05:03,460 --> 00:05:05,740
+Yahweh God planted a garden eastward,
+
+120
+00:05:05,740 --> 00:05:06,400
+in Eden,
+
+121
+00:05:06,880 --> 00:05:09,360
+and there he put the man whom he had formed.
+
+122
+00:05:10,060 --> 00:05:14,880
+Out of the ground Yahweh God made every tree to grow that is pleasant to the sight,
+
+123
+00:05:14,880 --> 00:05:16,360
+and good for food,
+
+124
+00:05:16,800 --> 00:05:22,640
+including the tree of life in the middle of the garden and the tree of the knowledge of good and evil.
+
+125
+00:05:22,880 --> 00:05:25,460
+A river went out of Eden to water the garden;
+
+126
+00:05:25,460 --> 00:05:27,380
+and from there it was parted,
+
+127
+00:05:27,380 --> 00:05:29,420
+and became the source of four rivers.
+
+128
+00:05:30,100 --> 00:05:32,040
+The name of the first is Pishon:
+
+129
+00:05:32,560 --> 00:05:35,080
+it flows through the whole land of Havilah,
+
+130
+00:05:35,200 --> 00:05:36,020
+where there is gold;
+
+131
+00:05:36,580 --> 00:05:38,400
+and the gold of that land is good.
+
+132
+00:05:39,030 --> 00:05:41,460
+Bdellium and onyx stone are also there.
+
+133
+00:05:42,280 --> 00:05:44,510
+The name of the second river is Gihon.
+
+134
+00:05:44,840 --> 00:05:48,290
+It is the same river that flows through the whole land of Cush.
+
+135
+00:05:48,500 --> 00:05:51,250
+The name of the third river is Hiddekel.
+
+136
+00:05:51,580 --> 00:05:54,360
+This is the one which flows in front of Assyria.
+
+137
+00:05:54,360 --> 00:05:56,980
+The fourth river is the Euphrates.
+
+138
+00:05:57,940 --> 00:05:59,320
+Yahweh God took the man,
+
+139
+00:05:59,320 --> 00:06:03,460
+and put him into the garden of Eden to cultivate and keep it.
+
+140
+00:06:04,260 --> 00:06:05,820
+Yahweh God commanded the man,
+
+141
+00:06:05,900 --> 00:06:06,500
+saying,
+
+142
+00:06:06,540 --> 00:06:09,800
+“You may freely eat of every tree of the garden;
+
+143
+00:06:10,320 --> 00:06:14,100
+but you shall not eat of the tree of the knowledge of good and evil;
+
+144
+00:06:14,540 --> 00:06:16,420
+for in the day that you eat of it,
+
+145
+00:06:16,840 --> 00:06:17,980
+you will surely die.”
+
+146
+00:06:18,780 --> 00:06:22,500
+Yahweh God said, “It is not good for the man to be alone.
+
+147
+00:06:22,500 --> 00:06:25,500
+I will make him a helper comparable to him.”
+
+148
+00:06:26,300 --> 00:06:29,980
+Out of the ground Yahweh God formed every animal of the field,
+
+149
+00:06:29,980 --> 00:06:31,900
+and every bird of the sky,
+
+150
+00:06:31,900 --> 00:06:35,160
+and brought them to the man to see what he would call them.
+
+151
+00:06:35,700 --> 00:06:39,920
+Whatever the man called every living creature became its name.
+
+152
+00:06:40,320 --> 00:06:42,100
+The man gave names to all livestock,
+
+153
+00:06:42,100 --> 00:06:43,680
+and to the birds of the sky,
+
+154
+00:06:43,680 --> 00:06:45,800
+and to every animal of the field;
+
+155
+00:06:46,200 --> 00:06:49,760
+but for man there was not found a helper comparable to him.
+
+156
+00:06:50,300 --> 00:06:53,480
+Yahweh God caused the man to fall into a deep sleep.
+
+157
+00:06:54,040 --> 00:06:54,960
+As the man slept,
+
+158
+00:06:55,300 --> 00:06:56,260
+he took one of his ribs,
+
+159
+00:06:56,260 --> 00:06:58,640
+and closed up the flesh in its place.
+
+160
+00:06:59,420 --> 00:07:02,920
+Yahweh God made a woman from the rib which he had taken from the man,
+
+161
+00:07:02,920 --> 00:07:04,540
+and brought her to the man.
+
+162
+00:07:05,100 --> 00:07:05,820
+The man said,
+
+163
+00:07:06,320 --> 00:07:08,340
+“This is now bone of my bones,
+
+164
+00:07:08,340 --> 00:07:10,040
+and flesh of my flesh.
+
+165
+00:07:10,420 --> 00:07:13,660
+She will be called ‘woman,’ because she was taken out of Man.”
+
+166
+00:07:14,440 --> 00:07:17,160
+Therefore a man will leave his father and his mother,
+
+167
+00:07:17,160 --> 00:07:18,880
+and will join with his wife,
+
+168
+00:07:18,880 --> 00:07:20,560
+and they will be one flesh.
+
+169
+00:07:21,320 --> 00:07:25,040
+The man and his wife were both naked, and they were not ashamed.
+
+170
+00:07:26,180 --> 00:07:31,160
+Now the serpent was more subtle than any animal of the field which Yahweh God had made.
+
+171
+00:07:31,700 --> 00:07:32,480
+He said to the woman,
+
+172
+00:07:33,060 --> 00:07:34,380
+“Has God really said,
+
+173
+00:07:34,700 --> 00:07:36,900
+‘You shall not eat of any tree of the garden’?”
+
+174
+00:07:37,540 --> 00:07:38,700
+The woman said to the serpent,
+
+175
+00:07:39,340 --> 00:07:41,560
+“We may eat fruit from the trees of the garden,
+
+176
+00:07:41,560 --> 00:07:44,960
+but not the fruit of the tree which is in the middle of the garden.
+
+177
+00:07:44,960 --> 00:07:47,780
+God has said, ‘You shall not eat of it.
+
+178
+00:07:47,940 --> 00:07:50,060
+You shall not touch it, lest you die.’”
+
+179
+00:07:50,640 --> 00:07:53,720
+The serpent said to the woman, “You won’t really die,
+
+180
+00:07:54,220 --> 00:07:56,300
+for God knows that in the day you eat it,
+
+181
+00:07:56,420 --> 00:07:57,600
+your eyes will be opened,
+
+182
+00:07:57,600 --> 00:07:59,360
+and you will be like God,
+
+183
+00:07:59,720 --> 00:08:00,800
+knowing good and evil.”
+
+184
+00:08:01,540 --> 00:08:04,020
+When the woman saw that the tree was good for food,
+
+185
+00:08:04,020 --> 00:08:06,040
+and that it was a delight to the eyes,
+
+186
+00:08:06,040 --> 00:08:09,200
+and that the tree was to be desired to make one wise,
+
+187
+00:08:09,700 --> 00:08:10,860
+she took some of its fruit,
+
+188
+00:08:10,860 --> 00:08:11,520
+and ate.
+
+189
+00:08:11,520 --> 00:08:14,140
+Then she gave some to her husband with her,
+
+190
+00:08:14,140 --> 00:08:15,160
+and he ate it,
+
+191
+00:08:15,160 --> 00:08:15,760
+too.
+
+192
+00:08:16,020 --> 00:08:19,320
+Their eyes were opened, and they both knew that they were naked.
+
+193
+00:08:19,920 --> 00:08:23,240
+They sewed fig leaves together, and made coverings for themselves.
+
+194
+00:08:23,980 --> 00:08:28,160
+They heard Yahweh God’s voice walking in the garden in the cool of the day,
+
+195
+00:08:28,160 --> 00:08:34,340
+and the man and his wife hid themselves from the presence of Yahweh God among the trees of the garden.
+
+196
+00:08:34,660 --> 00:08:37,800
+Yahweh God called to the man, and said to him, “Where are you?”
+
+197
+00:08:37,800 --> 00:08:38,860
+The man said,
+
+198
+00:08:39,220 --> 00:08:40,520
+“I heard your voice in the garden,
+
+199
+00:08:40,520 --> 00:08:41,680
+and I was afraid,
+
+200
+00:08:41,680 --> 00:08:42,840
+because I was naked;
+
+201
+00:08:43,140 --> 00:08:44,140
+so I hid myself.”
+
+202
+00:08:44,800 --> 00:08:46,940
+God said, “Who told you that you were naked?
+
+203
+00:08:47,500 --> 00:08:50,400
+Have you eaten from the tree that I commanded you not to eat from?”
+
+204
+00:08:51,000 --> 00:08:51,600
+The man said,
+
+205
+00:08:51,920 --> 00:08:53,640
+“The woman whom you gave to be with me,
+
+206
+00:08:53,920 --> 00:08:55,360
+she gave me fruit from the tree,
+
+207
+00:08:55,360 --> 00:08:56,400
+and I ate it.”
+
+208
+00:08:57,000 --> 00:08:58,160
+Yahweh God said to the woman,
+
+209
+00:08:58,540 --> 00:09:00,480
+“What have you done?” The woman said,
+
+210
+00:09:00,740 --> 00:09:01,940
+“The serpent deceived me,
+
+211
+00:09:01,940 --> 00:09:02,640
+and I ate.”
+
+212
+00:09:03,140 --> 00:09:04,560
+Yahweh God said to the serpent,
+
+213
+00:09:05,220 --> 00:09:06,160
+“Because you have done this,
+
+214
+00:09:06,300 --> 00:09:08,100
+you are cursed above all livestock,
+
+215
+00:09:08,100 --> 00:09:10,320
+and above every animal of the field.
+
+216
+00:09:10,800 --> 00:09:14,680
+You shall go on your belly and you shall eat dust all the days of your life.
+
+217
+00:09:15,260 --> 00:09:17,480
+I will put hostility between you and the woman,
+
+218
+00:09:17,480 --> 00:09:19,840
+and between your offspring and her offspring.
+
+219
+00:09:20,260 --> 00:09:23,300
+He will bruise your head, and you will bruise his heel.”
+
+220
+00:09:23,880 --> 00:09:27,780
+To the woman he said, “I will greatly multiply your pain in childbirth.
+
+221
+00:09:27,780 --> 00:09:29,940
+You will bear children in pain.
+
+222
+00:09:30,420 --> 00:09:33,940
+Your desire will be for your husband, and he will rule over you.”
+
+223
+00:09:34,500 --> 00:09:35,380
+To Adam he said,
+
+224
+00:09:35,880 --> 00:09:38,000
+“Because you have listened to your wife’s voice,
+
+225
+00:09:38,000 --> 00:09:39,720
+and have eaten from the tree,
+
+226
+00:09:39,720 --> 00:09:41,520
+about which I commanded you,
+
+227
+00:09:41,520 --> 00:09:42,120
+saying,
+
+228
+00:09:42,260 --> 00:09:45,980
+‘You shall not eat of it,’ the ground is cursed for your sake.
+
+229
+00:09:46,580 --> 00:09:49,940
+You will eat from it with much labor all the days of your life.
+
+230
+00:09:50,420 --> 00:09:52,780
+It will yield thorns and thistles to you;
+
+231
+00:09:52,780 --> 00:09:55,120
+and you will eat the herb of the field.
+
+232
+00:09:55,120 --> 00:09:59,780
+You will eat bread by the sweat of your face until you return to the ground,
+
+233
+00:10:00,000 --> 00:10:01,700
+for you were taken out of it.
+
+234
+00:10:02,080 --> 00:10:05,460
+For you are dust, and you shall return to dust.”
+
+235
+00:10:05,460 --> 00:10:10,500
+The man called his wife Eve because she would be the mother of all the living.
+
+236
+00:10:11,240 --> 00:10:15,220
+Yahweh God made garments of animal skins for Adam and for his wife,
+
+237
+00:10:15,220 --> 00:10:16,640
+and clothed them.
+
+238
+00:10:17,320 --> 00:10:18,120
+Yahweh God said,
+
+239
+00:10:18,460 --> 00:10:19,060
+“Behold,
+
+240
+00:10:19,400 --> 00:10:21,280
+the man has become like one of us,
+
+241
+00:10:21,280 --> 00:10:22,880
+knowing good and evil.
+
+242
+00:10:23,440 --> 00:10:24,040
+Now,
+
+243
+00:10:23,960 --> 00:10:25,520
+lest he reach out his hand,
+
+244
+00:10:25,520 --> 00:10:27,740
+and also take of the tree of life,
+
+245
+00:10:27,740 --> 00:10:28,440
+and eat,
+
+246
+00:10:28,440 --> 00:10:29,660
+and live forever—”
+
+247
+00:10:30,580 --> 00:10:33,780
+Therefore Yahweh God sent him out from the garden of Eden,
+
+248
+00:10:33,780 --> 00:10:36,260
+to till the ground from which he was taken.
+
+249
+00:10:36,840 --> 00:10:38,260
+So he drove out the man;
+
+250
+00:10:38,260 --> 00:10:41,920
+and he placed cherubim at the east of the garden of Eden,
+
+251
+00:10:41,920 --> 00:10:45,240
+and a flaming sword which turned every way,
+
+252
+00:10:45,240 --> 00:10:47,800
+to guard the way to the tree of life.
+
+253
+00:10:48,400 --> 00:10:50,220
+The man knew Eve his wife.
+
+254
+00:10:50,680 --> 00:10:51,340
+She conceived,
+
+255
+00:10:51,340 --> 00:10:52,860
+and gave birth to Cain,
+
+256
+00:10:52,860 --> 00:10:53,500
+and said,
+
+257
+00:10:54,060 --> 00:10:55,940
+“I have gotten a man with Yahweh’s help.”
+
+258
+00:10:56,480 --> 00:10:59,000
+Again she gave birth, to Cain’s brother Abel.
+
+259
+00:10:59,560 --> 00:11:00,860
+Abel was a keeper of sheep,
+
+260
+00:11:01,160 --> 00:11:02,940
+but Cain was a tiller of the ground.
+
+261
+00:11:03,580 --> 00:11:04,400
+As time passed,
+
+262
+00:11:04,880 --> 00:11:07,720
+Cain brought an offering to Yahweh from the fruit of the ground.
+
+263
+00:11:08,340 --> 00:11:11,900
+Abel also brought some of the firstborn of his flock and of its fat.
+
+264
+00:11:12,620 --> 00:11:14,840
+Yahweh respected Abel and his offering,
+
+265
+00:11:14,840 --> 00:11:17,700
+but he didn’t respect Cain and his offering.
+
+266
+00:11:18,400 --> 00:11:21,740
+Cain was very angry, and the expression on his face fell.
+
+267
+00:11:22,520 --> 00:11:24,780
+Yahweh said to Cain, “Why are you angry?
+
+268
+00:11:25,280 --> 00:11:27,360
+Why has the expression of your face fallen?
+
+269
+00:11:27,880 --> 00:11:30,160
+If you do well, won’t it be lifted up?
+
+270
+00:11:30,640 --> 00:11:33,300
+If you don’t do well, sin crouches at the door.
+
+271
+00:11:33,620 --> 00:11:36,880
+Its desire is for you, but you are to rule over it.”
+
+272
+00:11:37,480 --> 00:11:38,500
+Cain said to Abel,
+
+273
+00:11:38,500 --> 00:11:39,100
+his brother,
+
+274
+00:11:38,920 --> 00:11:41,860
+“Let’s go into the field.” While they were in the field,
+
+275
+00:11:42,280 --> 00:11:43,660
+Cain rose up against Abel,
+
+276
+00:11:43,660 --> 00:11:44,260
+his brother,
+
+277
+00:11:44,160 --> 00:11:45,120
+and killed him.
+
+278
+00:11:45,680 --> 00:11:46,580
+Yahweh said to Cain,
+
+279
+00:11:47,000 --> 00:11:47,820
+“Where is Abel,
+
+280
+00:11:47,820 --> 00:11:49,140
+your brother?” He said,
+
+281
+00:11:49,380 --> 00:11:49,980
+“I don’t know.
+
+282
+00:11:50,280 --> 00:11:51,280
+Am I my brother’s keeper?”
+
+283
+00:11:52,060 --> 00:11:53,980
+Yahweh said, “What have you done?
+
+284
+00:11:54,560 --> 00:11:57,420
+The voice of your brother’s blood cries to me from the ground.
+
+285
+00:11:57,840 --> 00:11:59,600
+Now you are cursed because of the ground,
+
+286
+00:11:59,980 --> 00:12:03,560
+which has opened its mouth to receive your brother’s blood from your hand.
+
+287
+00:12:04,100 --> 00:12:04,820
+From now on,
+
+288
+00:12:05,020 --> 00:12:06,180
+when you till the ground,
+
+289
+00:12:06,560 --> 00:12:08,260
+it won’t yield its strength to you.
+
+290
+00:12:08,780 --> 00:12:11,540
+You will be a fugitive and a wanderer on the earth.”
+
+291
+00:12:12,280 --> 00:12:16,040
+Cain said to Yahweh, “My punishment is greater than I can bear.
+
+292
+00:12:16,700 --> 00:12:20,000
+Behold, you have driven me out today from the surface of the ground.
+
+293
+00:12:20,580 --> 00:12:22,140
+I will be hidden from your face,
+
+294
+00:12:22,140 --> 00:12:25,680
+and I will be a fugitive and a wanderer on the earth.
+
+295
+00:12:26,180 --> 00:12:27,880
+Whoever finds me will kill me.”
+
+296
+00:12:28,620 --> 00:12:29,420
+Yahweh said to him,
+
+297
+00:12:29,880 --> 00:12:31,680
+“Therefore whoever slays Cain,
+
+298
+00:12:32,160 --> 00:12:37,200
+vengeance will be taken on him sevenfold.” Yahweh appointed a sign for Cain,
+
+299
+00:12:37,200 --> 00:12:40,120
+so that anyone finding him would not strike him.
+
+300
+00:12:40,740 --> 00:12:42,160
+Cain left Yahweh’s presence,
+
+301
+00:12:42,160 --> 00:12:44,080
+and lived in the land of Nod,
+
+302
+00:12:44,440 --> 00:12:45,080
+east of Eden.
+
+303
+00:12:45,800 --> 00:12:46,920
+Cain knew his wife.
+
+304
+00:12:47,220 --> 00:12:49,820
+She conceived, and gave birth to Enoch.
+
+305
+00:12:50,020 --> 00:12:50,860
+He built a city,
+
+306
+00:12:50,860 --> 00:12:53,480
+and named the city after the name of his son,
+
+307
+00:12:54,053 --> 00:12:54,653
+Enoch.
+
+308
+00:12:54,627 --> 00:12:56,617
+Irad was born to Enoch.
+
+309
+00:12:56,813 --> 00:12:59,203
+Irad became the father of Mehujael.
+
+310
+00:12:59,567 --> 00:13:02,203
+Mehujael became the father of Methushael.
+
+311
+00:13:02,627 --> 00:13:05,090
+Methushael became the father of Lamech.
+
+312
+00:13:05,340 --> 00:13:06,760
+Lamech took two wives:
+
+313
+00:13:07,360 --> 00:13:08,940
+the name of the first one was Adah,
+
+314
+00:13:09,420 --> 00:13:11,590
+and the name of the second one was Zillah.
+
+315
+00:13:11,700 --> 00:13:13,360
+Adah gave birth to Jabal,
+
+316
+00:13:13,460 --> 00:13:16,540
+who was the father of those who dwell in tents and have livestock.
+
+317
+00:13:17,180 --> 00:13:18,740
+His brother’s name was Jubal,
+
+318
+00:13:19,140 --> 00:13:21,960
+who was the father of all who handle the harp and pipe.
+
+319
+00:13:22,520 --> 00:13:25,397
+Zillah also gave birth to Tubal Cain,
+
+320
+00:13:25,560 --> 00:13:28,760
+the forger of every cutting instrument of bronze and iron.
+
+321
+00:13:29,187 --> 00:13:31,397
+Tubal Cain’s sister was Naamah.
+
+322
+00:13:31,633 --> 00:13:35,500
+Lamech said to his wives, “Adah and Zillah, hear my voice.
+
+323
+00:13:35,960 --> 00:13:37,140
+You wives of Lamech,
+
+324
+00:13:37,120 --> 00:13:38,360
+listen to my speech,
+
+325
+00:13:38,820 --> 00:13:40,960
+for I have slain a man for wounding me,
+
+326
+00:13:41,300 --> 00:13:42,880
+a young man for bruising me.
+
+327
+00:13:43,420 --> 00:13:48,780
+If Cain will be avenged seven times, truly Lamech seventy-seven times.”
+
+328
+00:13:49,380 --> 00:13:50,800
+Adam knew his wife again.
+
+329
+00:13:51,260 --> 00:13:52,360
+She gave birth to a son,
+
+330
+00:13:52,360 --> 00:13:53,600
+and named him Seth,
+
+331
+00:13:53,600 --> 00:13:54,200
+saying,
+
+332
+00:13:54,760 --> 00:13:57,580
+“for God has given me another child instead of Abel,
+
+333
+00:13:57,960 --> 00:13:59,200
+for Cain killed him.”
+
+334
+00:13:59,640 --> 00:14:03,530
+A son was also born to Seth, and he named him Enosh.
+
+335
+00:14:03,840 --> 00:14:06,960
+At that time men began to call on Yahweh’s name.
+
+336
+00:14:08,000 --> 00:14:10,120
+This is the book of the generations of Adam.
+
+337
+00:14:10,760 --> 00:14:14,520
+In the day that God created man, he made him in God’s likeness.
+
+338
+00:14:15,040 --> 00:14:18,000
+He created them male and female, and blessed them.
+
+339
+00:14:18,600 --> 00:14:21,160
+On the day they were created, he named them Adam.
+
+340
+00:14:22,000 --> 00:14:23,880
+Adam lived one hundred thirty years,
+
+341
+00:14:23,880 --> 00:14:27,060
+and became the father of a son in his own likeness,
+
+342
+00:14:27,060 --> 00:14:27,940
+after his image,
+
+343
+00:14:27,940 --> 00:14:29,600
+and named him Seth.
+
+344
+00:14:30,480 --> 00:14:34,900
+The days of Adam after he became the father of Seth were eight hundred years,
+
+345
+00:14:35,400 --> 00:14:37,660
+and he became the father of other sons and daughters.
+
+346
+00:14:38,280 --> 00:14:41,820
+All the days that Adam lived were nine hundred thirty years,
+
+347
+00:14:42,200 --> 00:14:42,800
+then he died.
+
+348
+00:14:43,660 --> 00:14:47,920
+Seth lived one hundred five years, then became the father of Enosh.
+
+349
+00:14:48,120 --> 00:14:52,660
+Seth lived after he became the father of Enosh eight hundred seven years,
+
+350
+00:14:53,180 --> 00:14:55,360
+and became the father of other sons and daughters.
+
+351
+00:14:56,100 --> 00:14:59,360
+All of the days of Seth were nine hundred twelve years,
+
+352
+00:14:59,880 --> 00:15:00,480
+then he died.
+
+353
+00:15:00,890 --> 00:15:04,520
+Enosh lived ninety years, and became the father of Kenan.
+
+354
+00:15:04,990 --> 00:15:09,800
+Enosh lived after he became the father of Kenan eight hundred fifteen years,
+
+355
+00:15:09,800 --> 00:15:12,320
+and became the father of other sons and daughters.
+
+356
+00:15:12,900 --> 00:15:16,380
+All of the days of Enosh were nine hundred five years,
+
+357
+00:15:16,800 --> 00:15:17,400
+then he died.
+
+358
+00:15:18,160 --> 00:15:22,020
+Kenan lived seventy years, then became the father of Mahalalel.
+
+359
+00:15:22,160 --> 00:15:26,720
+Kenan lived after he became the father of Mahalalel eight hundred forty years,
+
+360
+00:15:26,720 --> 00:15:29,240
+and became the father of other sons and daughters
+
+361
+00:15:29,800 --> 00:15:32,980
+and all of the days of Kenan were nine hundred ten years,
+
+362
+00:15:33,300 --> 00:15:34,000
+then he died.
+
+363
+00:15:34,820 --> 00:15:38,380
+Mahalalel lived sixty-five years, then became the father of Jared.
+
+364
+00:15:39,240 --> 00:15:43,720
+Mahalalel lived after he became the father of Jared eight hundred thirty years,
+
+365
+00:15:43,720 --> 00:15:46,300
+and became the father of other sons and daughters.
+
+366
+00:15:46,920 --> 00:15:50,900
+All of the days of Mahalalel were eight hundred ninety-five years,
+
+367
+00:15:51,160 --> 00:15:51,780
+then he died.
+
+368
+00:15:52,600 --> 00:15:56,640
+Jared lived one hundred sixty-two years, then became the father of Enoch.
+
+369
+00:15:57,380 --> 00:16:01,200
+Jared lived after he became the father of Enoch eight hundred years,
+
+370
+00:16:01,200 --> 00:16:03,740
+and became the father of other sons and daughters.
+
+371
+00:16:04,400 --> 00:16:08,260
+All of the days of Jared were nine hundred sixty-two years,
+
+372
+00:16:08,760 --> 00:16:09,360
+then he died.
+
+373
+00:16:10,100 --> 00:16:13,920
+Enoch lived sixty-five years, then became the father of Methuselah.
+
+374
+00:16:14,360 --> 00:16:15,840
+After Methuselah’s birth,
+
+375
+00:16:16,360 --> 00:16:19,060
+Enoch walked with God for three hundred years,
+
+376
+00:16:19,060 --> 00:16:21,600
+and became the father of more sons and daughters.
+
+377
+00:16:21,600 --> 00:16:25,920
+All the days of Enoch were three hundred sixty-five years.
+
+378
+00:16:26,520 --> 00:16:30,900
+Enoch walked with God, and he was not found, for God took him.
+
+379
+00:16:31,880 --> 00:16:35,060
+The beginning of the Gospel of Jesus Christ, the Son of God.
+
+380
+00:16:35,780 --> 00:16:37,120
+As it is written in the prophets,
+
+381
+00:16:37,820 --> 00:16:38,420
+“Behold,
+
+382
+00:16:38,580 --> 00:16:40,580
+I send my messenger before your face,
+
+383
+00:16:40,580 --> 00:16:42,820
+who will prepare your way before you:
+
+384
+00:16:43,400 --> 00:16:45,480
+the voice of one crying in the wilderness,
+
+385
+00:16:46,200 --> 00:16:47,800
+‘Make ready the way of the Lord!
+
+386
+00:16:48,240 --> 00:16:49,700
+Make his paths straight!’”
+
+387
+00:16:50,500 --> 00:16:56,440
+John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.
+
+388
+00:16:57,060 --> 00:17:01,260
+All the country of Judea and all those of Jerusalem went out to him.
+
+389
+00:17:01,760 --> 00:17:05,760
+They were baptized by him in the Jordan river, confessing their sins.
+
+390
+00:17:06,480 --> 00:17:10,860
+John was clothed with camel’s hair and a leather belt around his waist.
+
+391
+00:17:11,280 --> 00:17:13,400
+He ate locusts and wild honey.
+
+392
+00:17:13,400 --> 00:17:14,640
+He preached,
+
+393
+00:17:14,640 --> 00:17:15,240
+saying,
+
+394
+00:17:15,800 --> 00:17:18,600
+“After me comes he who is mightier than I,
+
+395
+00:17:19,020 --> 00:17:23,670
+the strap of whose sandals I am not worthy to stoop down and loosen.
+
+396
+00:17:23,860 --> 00:17:25,280
+I baptized you in water,
+
+397
+00:17:25,800 --> 00:17:28,260
+but he will baptize you in the Holy Spirit.”
+
+398
+00:17:29,040 --> 00:17:29,720
+In those days,
+
+399
+00:17:30,160 --> 00:17:32,180
+Jesus came from Nazareth of Galilee,
+
+400
+00:17:32,180 --> 00:17:34,960
+and was baptized by John in the Jordan.
+
+401
+00:17:35,660 --> 00:17:37,320
+Immediately coming up from the water,
+
+402
+00:17:37,800 --> 00:17:41,940
+he saw the heavens parting and the Spirit descending on him like a dove.
+
+403
+00:17:41,940 --> 00:17:44,020
+A voice came out of the sky,
+
+404
+00:17:44,740 --> 00:17:46,160
+“You are my beloved Son,
+
+405
+00:17:46,160 --> 00:17:48,160
+in whom I am well pleased.”
+
+406
+00:17:48,760 --> 00:17:51,620
+Immediately the Spirit drove him out into the wilderness.
+
+407
+00:17:52,100 --> 00:17:55,140
+He was there in the wilderness forty days, tempted by Satan.
+
+408
+00:17:55,720 --> 00:17:58,800
+He was with the wild animals; and the angels were serving him.
+
+409
+00:17:59,480 --> 00:18:01,460
+Now after John was taken into custody,
+
+410
+00:18:02,000 --> 00:18:03,220
+Jesus came into Galilee,
+
+411
+00:18:03,220 --> 00:18:05,220
+preaching the Gospel of God’s Kingdom,
+
+412
+00:18:05,220 --> 00:18:09,500
+and saying, “The time is fulfilled, and God’s Kingdom is at hand!
+
+413
+00:18:09,940 --> 00:18:11,800
+Repent, and believe in the Gospel.”
+
+414
+00:18:12,520 --> 00:18:14,400
+Passing along by the sea of Galilee,
+
+415
+00:18:14,840 --> 00:18:16,220
+he saw Simon and Andrew,
+
+416
+00:18:16,420 --> 00:18:17,220
+the brother of Simon,
+
+417
+00:18:17,700 --> 00:18:19,120
+casting a net into the sea,
+
+418
+00:18:19,120 --> 00:18:20,040
+for they were fishermen.
+
+419
+00:18:20,740 --> 00:18:21,540
+Jesus said to them,
+
+420
+00:18:21,940 --> 00:18:22,720
+“Come after me,
+
+421
+00:18:22,720 --> 00:18:25,300
+and I will make you into fishers for men.”
+
+422
+00:18:25,980 --> 00:18:28,600
+Immediately they left their nets, and followed him.
+
+423
+00:18:29,220 --> 00:18:30,700
+Going on a little further from there,
+
+424
+00:18:31,120 --> 00:18:32,960
+he saw James the son of Zebedee,
+
+425
+00:18:32,960 --> 00:18:34,380
+and John his brother,
+
+426
+00:18:34,380 --> 00:18:36,740
+who were also in the boat mending the nets.
+
+427
+00:18:37,340 --> 00:18:38,660
+Immediately he called them,
+
+428
+00:18:38,660 --> 00:18:40,120
+and they left their father,
+
+429
+00:18:40,120 --> 00:18:40,720
+Zebedee,
+
+430
+00:18:40,720 --> 00:18:42,500
+in the boat with the hired servants,
+
+431
+00:18:42,500 --> 00:18:43,680
+and went after him.
+
+432
+00:18:44,260 --> 00:18:45,490
+They went into Capernaum,
+
+433
+00:18:45,540 --> 00:18:49,880
+and immediately on the Sabbath day he entered into the synagogue and taught.
+
+434
+00:18:50,540 --> 00:18:52,440
+They were astonished at his teaching,
+
+435
+00:18:52,440 --> 00:18:54,760
+for he taught them as having authority,
+
+436
+00:18:54,760 --> 00:18:56,460
+and not as the scribes.
+
+437
+00:18:57,160 --> 00:19:01,120
+Immediately there was in their synagogue a man with an unclean spirit,
+
+438
+00:19:01,120 --> 00:19:02,540
+and he cried out,
+
+439
+00:19:02,540 --> 00:19:03,480
+saying, “Ha!
+
+440
+00:19:03,760 --> 00:19:06,720
+What do we have to do with you, Jesus, you Nazarene?
+
+441
+00:19:07,260 --> 00:19:08,600
+Have you come to destroy us?
+
+442
+00:19:09,100 --> 00:19:11,620
+I know who you are: the Holy One of God!”
+
+443
+00:19:12,520 --> 00:19:15,820
+Jesus rebuked him, saying, “Be quiet, and come out of him!”
+
+444
+00:19:16,460 --> 00:19:17,480
+The unclean spirit,
+
+445
+00:19:17,480 --> 00:19:20,300
+convulsing him and crying with a loud voice,
+
+446
+00:19:20,300 --> 00:19:21,380
+came out of him.
+
+447
+00:19:21,840 --> 00:19:23,160
+They were all amazed,
+
+448
+00:19:23,160 --> 00:19:24,960
+so that they questioned among themselves,
+
+449
+00:19:24,960 --> 00:19:25,560
+saying,
+
+450
+00:19:25,780 --> 00:19:26,660
+“What is this?
+
+451
+00:19:27,180 --> 00:19:28,860
+What can this new doctrine be?
+
+452
+00:19:28,860 --> 00:19:34,040
+For with authority he commands even the unclean spirits, and they obey him!”
+
+453
+00:19:34,540 --> 00:19:40,100
+The report of him went out immediately into all the region of Galilee and its surrounding area.
+
+454
+00:19:40,900 --> 00:19:41,500
+Immediately,
+
+455
+00:19:41,440 --> 00:19:43,300
+when they had come out of the synagogue,
+
+456
+00:19:43,780 --> 00:19:46,140
+they came into the house of Simon and Andrew,
+
+457
+00:19:46,140 --> 00:19:47,560
+with James and John.
+
+458
+00:19:48,180 --> 00:19:51,040
+Now Simon’s wife’s mother lay sick with a fever,
+
+459
+00:19:51,040 --> 00:19:53,520
+and immediately they told him about her.
+
+460
+00:19:53,920 --> 00:19:56,640
+He came and took her by the hand and raised her up.
+
+461
+00:19:56,640 --> 00:20:00,400
+The fever left her immediately, and she served them.
+
+462
+00:20:01,000 --> 00:20:01,680
+At evening,
+
+463
+00:20:01,760 --> 00:20:02,920
+when the sun had set,
+
+464
+00:20:03,380 --> 00:20:07,220
+they brought to him all who were sick and those who were possessed by demons.
+
+465
+00:20:07,840 --> 00:20:10,300
+All the city was gathered together at the door.
+
+466
+00:20:10,860 --> 00:20:15,860
+He healed many who were sick with various diseases and cast out many demons.
+
+467
+00:20:16,380 --> 00:20:19,640
+He didn’t allow the demons to speak, because they knew him.
+
+468
+00:20:19,900 --> 00:20:20,600
+Early in the morning,
+
+469
+00:20:20,820 --> 00:20:21,780
+while it was still dark,
+
+470
+00:20:22,080 --> 00:20:23,420
+he rose up and went out,
+
+471
+00:20:23,420 --> 00:20:25,480
+and departed into a deserted place,
+
+472
+00:20:25,480 --> 00:20:26,360
+and prayed there.
+
+473
+00:20:27,040 --> 00:20:29,340
+Simon and those who were with him searched for him.
+
+474
+00:20:29,820 --> 00:20:32,940
+They found him and told him, “Everyone is looking for you.”
+
+475
+00:20:33,400 --> 00:20:34,040
+He said to them,
+
+476
+00:20:34,340 --> 00:20:36,480
+“Let’s go elsewhere into the next towns,
+
+477
+00:20:36,480 --> 00:20:38,180
+that I may preach there also,
+
+478
+00:20:38,180 --> 00:20:40,120
+because I came out for this reason.”
+
+479
+00:20:40,740 --> 00:20:45,460
+He went into their synagogues throughout all Galilee, preaching and casting out demons.
+
+480
+00:20:46,180 --> 00:20:47,400
+A leper came to him,
+
+481
+00:20:47,720 --> 00:20:48,320
+begging him,
+
+482
+00:20:48,540 --> 00:20:49,480
+kneeling down to him,
+
+483
+00:20:49,480 --> 00:20:50,320
+and saying to him,
+
+484
+00:20:50,840 --> 00:20:51,780
+“If you want to,
+
+485
+00:20:52,060 --> 00:20:53,020
+you can make me clean.”
+
+486
+00:20:53,680 --> 00:20:55,140
+Being moved with compassion,
+
+487
+00:20:55,280 --> 00:20:56,580
+he stretched out his hand,
+
+488
+00:20:56,580 --> 00:20:57,420
+and touched him,
+
+489
+00:20:57,420 --> 00:20:58,380
+and said to him,
+
+490
+00:20:58,680 --> 00:20:59,400
+“I want to.
+
+491
+00:20:59,400 --> 00:21:00,560
+Be made clean.”
+
+492
+00:21:01,240 --> 00:21:02,200
+When he had said this,
+
+493
+00:21:02,380 --> 00:21:05,880
+immediately the leprosy departed from him and he was made clean.
+
+494
+00:21:06,460 --> 00:21:09,340
+He strictly warned him and immediately sent him out,
+
+495
+00:21:09,340 --> 00:21:10,260
+and said to him,
+
+496
+00:21:10,680 --> 00:21:12,520
+“See that you say nothing to anybody,
+
+497
+00:21:12,980 --> 00:21:18,000
+but go show yourself to the priest and offer for your cleansing the things which Moses commanded,
+
+498
+00:21:18,000 --> 00:21:19,480
+for a testimony to them.”
+
+499
+00:21:20,020 --> 00:21:21,060
+But he went out,
+
+500
+00:21:21,060 --> 00:21:22,800
+and began to proclaim it much,
+
+501
+00:21:22,800 --> 00:21:24,640
+and to spread about the matter,
+
+502
+00:21:24,640 --> 00:21:28,040
+so that Jesus could no more openly enter into a city,
+
+503
+00:21:28,040 --> 00:21:30,440
+but was outside in desert places.
+
+504
+00:21:30,720 --> 00:21:32,880
+People came to him from everywhere.
+
+505
+00:21:33,940 --> 00:21:36,860
+When he entered again into Capernaum after some days,
+
+506
+00:21:37,280 --> 00:21:39,000
+it was heard that he was at home.
+
+507
+00:21:39,720 --> 00:21:41,800
+Immediately many were gathered together,
+
+508
+00:21:41,800 --> 00:21:43,660
+so that there was no more room,
+
+509
+00:21:43,820 --> 00:21:44,860
+not even around the door;
+
+510
+00:21:45,500 --> 00:21:47,020
+and he spoke the word to them.
+
+511
+00:21:47,560 --> 00:21:50,440
+Four people came, carrying a paralytic to him.
+
+512
+00:21:50,960 --> 00:21:53,400
+When they could not come near to him for the crowd,
+
+513
+00:21:53,820 --> 00:21:55,800
+they removed the roof where he was.
+
+514
+00:21:56,360 --> 00:21:57,700
+When they had broken it up,
+
+515
+00:21:57,780 --> 00:22:00,720
+they let down the mat that the paralytic was lying on.
+
+516
+00:22:01,360 --> 00:22:01,960
+Jesus,
+
+517
+00:22:02,120 --> 00:22:02,860
+seeing their faith,
+
+518
+00:22:03,160 --> 00:22:03,900
+said to the paralytic,
+
+519
+00:22:04,460 --> 00:22:05,060
+“Son,
+
+520
+00:22:05,140 --> 00:22:06,640
+your sins are forgiven you.”
+
+521
+00:22:07,200 --> 00:22:10,900
+But there were some of the scribes sitting there and reasoning in their hearts,
+
+522
+00:22:11,400 --> 00:22:14,120
+“Why does this man speak blasphemies like that?
+
+523
+00:22:14,440 --> 00:22:16,820
+Who can forgive sins but God alone?”
+
+524
+00:22:17,760 --> 00:22:18,820
+Immediately Jesus,
+
+525
+00:22:19,200 --> 00:22:22,380
+perceiving in his spirit that they so reasoned within themselves,
+
+526
+00:22:22,940 --> 00:22:23,540
+said to them,
+
+527
+00:22:23,480 --> 00:22:25,840
+“Why do you reason these things in your hearts?
+
+528
+00:22:26,340 --> 00:22:27,080
+Which is easier,
+
+529
+00:22:27,080 --> 00:22:28,340
+to tell the paralytic,
+
+530
+00:22:28,340 --> 00:22:31,020
+‘Your sins are forgiven;’ or to say,
+
+531
+00:22:31,020 --> 00:22:31,660
+‘Arise,
+
+532
+00:22:31,660 --> 00:22:33,000
+and take up your bed,
+
+533
+00:22:33,000 --> 00:22:33,620
+and walk’?
+
+534
+00:22:34,040 --> 00:22:39,740
+But that you may know that the Son of Man has authority on earth to forgive sins”—he said to the paralytic—
+
+535
+00:22:40,300 --> 00:22:44,000
+“I tell you, arise, take up your mat, and go to your house.”
+
+536
+00:22:44,680 --> 00:22:45,280
+He arose,
+
+537
+00:22:45,180 --> 00:22:48,400
+and immediately took up the mat and went out in front of them all,
+
+538
+00:22:48,400 --> 00:22:51,500
+so that they were all amazed and glorified God,
+
+539
+00:22:51,780 --> 00:22:52,380
+saying,
+
+540
+00:22:52,360 --> 00:22:54,300
+“We never saw anything like this!”
+
+541
+00:22:55,000 --> 00:22:56,640
+He went out again by the seaside.
+
+542
+00:22:57,160 --> 00:22:59,600
+All the multitude came to him, and he taught them.
+
+543
+00:23:00,160 --> 00:23:00,980
+As he passed by,
+
+544
+00:23:01,400 --> 00:23:04,480
+he saw Levi the son of Alphaeus sitting at the tax office.
+
+545
+00:23:05,020 --> 00:23:08,420
+He said to him, “Follow me.” And he arose and followed him.
+
+546
+00:23:09,040 --> 00:23:11,100
+He was reclining at the table in his house,
+
+547
+00:23:11,100 --> 00:23:15,600
+and many tax collectors and sinners sat down with Jesus and his disciples,
+
+548
+00:23:16,160 --> 00:23:16,980
+for there were many,
+
+549
+00:23:16,980 --> 00:23:18,040
+and they followed him.
+
+550
+00:23:18,720 --> 00:23:20,360
+The scribes and the Pharisees,
+
+551
+00:23:20,540 --> 00:23:23,640
+when they saw that he was eating with the sinners and tax collectors,
+
+552
+00:23:24,060 --> 00:23:25,060
+said to his disciples,
+
+553
+00:23:25,520 --> 00:23:29,220
+“Why is it that he eats and drinks with tax collectors and sinners?”
+
+554
+00:23:29,840 --> 00:23:31,080
+When Jesus heard it,
+
+555
+00:23:31,240 --> 00:23:31,840
+he said to them,
+
+556
+00:23:32,200 --> 00:23:35,180
+“Those who are healthy have no need for a physician,
+
+557
+00:23:35,740 --> 00:23:36,740
+but those who are sick.
+
+558
+00:23:37,160 --> 00:23:40,160
+I came not to call the righteous, but sinners to repentance.”
+
+559
+00:23:40,940 --> 00:23:43,080
+John’s disciples and the Pharisees were fasting,
+
+560
+00:23:43,080 --> 00:23:44,600
+and they came and asked him,
+
+561
+00:23:45,060 --> 00:23:48,260
+“Why do John’s disciples and the disciples of the Pharisees fast,
+
+562
+00:23:48,580 --> 00:23:50,260
+but your disciples don’t fast?”
+
+563
+00:23:50,940 --> 00:23:51,860
+Jesus said to them,
+
+564
+00:23:52,320 --> 00:23:55,060
+“Can the groomsmen fast while the bridegroom is with them?
+
+565
+00:23:55,500 --> 00:23:58,360
+As long as they have the bridegroom with them, they can’t fast.
+
+566
+00:23:58,860 --> 00:24:02,200
+But the days will come when the bridegroom will be taken away from them,
+
+567
+00:24:02,200 --> 00:24:04,440
+and then they will fast in that day.
+
+568
+00:24:05,060 --> 00:24:08,500
+No one sews a piece of unshrunk cloth on an old garment,
+
+569
+00:24:08,500 --> 00:24:12,280
+or else the patch shrinks and the new tears away from the old,
+
+570
+00:24:12,280 --> 00:24:14,000
+and a worse hole is made.
+
+571
+00:24:14,680 --> 00:24:17,250
+No one puts new wine into old wineskins;
+
+572
+00:24:17,320 --> 00:24:20,060
+or else the new wine will burst the skins,
+
+573
+00:24:20,060 --> 00:24:21,880
+and the wine pours out,
+
+574
+00:24:21,880 --> 00:24:23,460
+and the skins will be destroyed;
+
+575
+00:24:23,880 --> 00:24:26,710
+but they put new wine into fresh wineskins.”
+
+576
+00:24:27,100 --> 00:24:30,140
+He was going on the Sabbath day through the grain fields;
+
+577
+00:24:30,140 --> 00:24:31,600
+and his disciples began,
+
+578
+00:24:31,600 --> 00:24:32,460
+as they went,
+
+579
+00:24:32,460 --> 00:24:34,160
+to pluck the ears of grain.
+
+580
+00:24:34,720 --> 00:24:35,900
+The Pharisees said to him,
+
+581
+00:24:36,380 --> 00:24:36,980
+“Behold,
+
+582
+00:24:37,000 --> 00:24:40,100
+why do they do that which is not lawful on the Sabbath day?”
+
+583
+00:24:40,680 --> 00:24:41,300
+He said to them,
+
+584
+00:24:41,780 --> 00:24:45,890
+“Did you never read what David did when he had need and was hungry—he,
+
+585
+00:24:46,100 --> 00:24:47,460
+and those who were with him?
+
+586
+00:24:47,620 --> 00:24:51,260
+How he entered into God’s house at the time of Abiathar the high priest,
+
+587
+00:24:51,800 --> 00:24:52,983
+and ate the show bread,
+
+588
+00:24:52,920 --> 00:24:55,680
+which is not lawful to eat except for the priests,
+
+589
+00:24:55,680 --> 00:24:58,360
+and gave also to those who were with him?”
+
+590
+00:24:58,800 --> 00:24:59,640
+He said to them,
+
+591
+00:25:00,000 --> 00:25:01,640
+“The Sabbath was made for man,
+
+592
+00:25:02,020 --> 00:25:03,440
+not man for the Sabbath.
+
+593
+00:25:04,080 --> 00:25:07,360
+Therefore the Son of Man is lord even of the Sabbath.”
+
+594
+00:25:08,360 --> 00:25:09,940
+He entered again into the synagogue,
+
+595
+00:25:10,280 --> 00:25:12,280
+and there was a man there whose hand was withered.
+
+596
+00:25:12,760 --> 00:25:13,540
+They watched him,
+
+597
+00:25:13,720 --> 00:25:15,620
+whether he would heal him on the Sabbath day,
+
+598
+00:25:15,620 --> 00:25:16,780
+that they might accuse him.
+
+599
+00:25:17,380 --> 00:25:20,300
+He said to the man whose hand was withered, “Stand up.”
+
+600
+00:25:20,980 --> 00:25:21,600
+He said to them,
+
+601
+00:25:21,940 --> 00:25:25,540
+“Is it lawful on the Sabbath day to do good or to do harm?
+
+602
+00:25:26,020 --> 00:25:28,920
+To save a life or to kill?” But they were silent.
+
+603
+00:25:29,640 --> 00:25:31,840
+When he had looked around at them with anger,
+
+604
+00:25:32,340 --> 00:25:34,580
+being grieved at the hardening of their hearts,
+
+605
+00:25:35,020 --> 00:25:35,740
+he said to the man,
+
+606
+00:25:36,240 --> 00:25:38,600
+“Stretch out your hand.” He stretched it out,
+
+607
+00:25:38,780 --> 00:25:41,300
+and his hand was restored as healthy as the other.
+
+608
+00:25:41,920 --> 00:25:43,060
+The Pharisees went out,
+
+609
+00:25:43,060 --> 00:25:46,340
+and immediately conspired with the Herodians against him,
+
+610
+00:25:46,340 --> 00:25:48,060
+how they might destroy him.
+
+611
+00:25:48,700 --> 00:25:50,980
+Jesus withdrew to the sea with his disciples;
+
+612
+00:25:51,540 --> 00:25:54,080
+and a great multitude followed him from Galilee,
+
+613
+00:25:54,520 --> 00:25:55,240
+from Judea,
+
+614
+00:25:55,440 --> 00:25:56,040
+from Jerusalem,
+
+615
+00:25:56,540 --> 00:25:57,620
+from Idumaea,
+
+616
+00:25:58,020 --> 00:25:58,760
+beyond the Jordan,
+
+617
+00:25:59,200 --> 00:26:01,240
+and those from around Tyre and Sidon.
+
+618
+00:26:01,800 --> 00:26:05,660
+A great multitude, hearing what great things he did, came to him.
+
+619
+00:26:06,160 --> 00:26:10,580
+He spoke to his disciples that a little boat should stay near him because of the crowd,
+
+620
+00:26:11,060 --> 00:26:12,660
+so that they wouldn’t press on him.
+
+621
+00:26:13,160 --> 00:26:14,340
+For he had healed many,
+
+622
+00:26:14,720 --> 00:26:18,980
+so that as many as had diseases pressed on him that they might touch him.
+
+623
+00:26:19,180 --> 00:26:20,100
+The unclean spirits,
+
+624
+00:26:20,220 --> 00:26:21,180
+whenever they saw him,
+
+625
+00:26:21,520 --> 00:26:22,840
+fell down before him and cried,
+
+626
+00:26:22,840 --> 00:26:24,700
+“You are the Son of God!”
+
+627
+00:26:25,220 --> 00:26:28,100
+He sternly warned them that they should not make him known.
+
+628
+00:26:28,820 --> 00:26:32,060
+He went up into the mountain and called to himself those whom he wanted,
+
+629
+00:26:32,300 --> 00:26:33,180
+and they went to him.
+
+630
+00:26:33,740 --> 00:26:34,640
+He appointed twelve,
+
+631
+00:26:34,960 --> 00:26:36,120
+that they might be with him,
+
+632
+00:26:36,400 --> 00:26:37,880
+and that he might send them out to preach
+
+633
+00:26:38,180 --> 00:26:41,320
+and to have authority to heal sicknesses and to cast out demons:
+
+634
+00:26:41,980 --> 00:26:44,020
+Simon (to whom he gave the name Peter);
+
+635
+00:26:44,660 --> 00:26:46,100
+James the son of Zebedee;
+
+636
+00:26:46,340 --> 00:26:46,940
+and John,
+
+637
+00:26:47,160 --> 00:26:48,020
+the brother of James,
+
+638
+00:26:48,540 --> 00:26:49,800
+(whom he called Boanerges,
+
+639
+00:26:50,080 --> 00:26:50,680
+which means,
+
+640
+00:26:50,440 --> 00:26:51,540
+Sons of Thunder);
+
+641
+00:26:52,020 --> 00:26:52,620
+Andrew;
+
+642
+00:26:52,980 --> 00:26:53,580
+Philip;
+
+643
+00:26:53,540 --> 00:26:54,280
+Bartholomew;
+
+644
+00:26:54,520 --> 00:26:55,120
+Matthew;
+
+645
+00:26:55,220 --> 00:26:55,820
+Thomas;
+
+646
+00:26:56,180 --> 00:26:56,780
+James,
+
+647
+00:26:56,700 --> 00:26:58,030
+the son of Alphaeus;
+
+648
+00:26:58,400 --> 00:26:59,000
+Thaddaeus;
+
+649
+00:26:59,020 --> 00:26:59,720
+Simon the Zealot;
+
+650
+00:27:00,280 --> 00:27:02,940
+and Judas Iscariot, who also betrayed him.
+
+651
+00:27:03,500 --> 00:27:04,660
+Then he came into a house.
+
+652
+00:27:05,180 --> 00:27:06,740
+The multitude came together again,
+
+653
+00:27:06,740 --> 00:27:09,120
+so that they could not so much as eat bread.
+
+654
+00:27:09,660 --> 00:27:10,700
+When his friends heard it,
+
+655
+00:27:10,940 --> 00:27:12,200
+they went out to seize him;
+
+656
+00:27:12,420 --> 00:27:13,020
+for they said,
+
+657
+00:27:13,280 --> 00:27:14,300
+“He is insane.”
+
+658
+00:27:15,120 --> 00:27:17,360
+The scribes who came down from Jerusalem said,
+
+659
+00:27:17,360 --> 00:27:19,440
+“He has Beelzebul,” and,
+
+660
+00:27:19,440 --> 00:27:22,600
+“By the prince of the demons he casts out the demons.”
+
+661
+00:27:23,200 --> 00:27:25,360
+He summoned them and said to them in parables,
+
+662
+00:27:26,080 --> 00:27:28,000
+“How can Satan cast out Satan?
+
+663
+00:27:28,740 --> 00:27:32,520
+If a kingdom is divided against itself, that kingdom cannot stand.
+
+664
+00:27:32,940 --> 00:27:36,640
+If a house is divided against itself, that house cannot stand.
+
+665
+00:27:37,080 --> 00:27:39,260
+If Satan has risen up against himself,
+
+666
+00:27:39,260 --> 00:27:40,220
+and is divided,
+
+667
+00:27:40,620 --> 00:27:41,300
+he can’t stand,
+
+668
+00:27:41,300 --> 00:27:42,280
+but has an end.
+
+669
+00:27:42,920 --> 00:27:48,580
+But no one can enter into the house of the strong man to plunder unless he first binds the strong man;
+
+670
+00:27:48,920 --> 00:27:50,560
+then he will plunder his house.
+
+671
+00:27:51,420 --> 00:27:52,660
+“Most certainly I tell you,
+
+672
+00:27:52,920 --> 00:27:55,620
+all sins of the descendants of man will be forgiven,
+
+673
+00:27:56,100 --> 00:27:58,900
+including their blasphemies with which they may blaspheme;
+
+674
+00:27:59,340 --> 00:28:03,640
+but whoever may blaspheme against the Holy Spirit never has forgiveness,
+
+675
+00:28:04,120 --> 00:28:06,480
+but is subject to eternal condemnation.”
+
+676
+00:28:06,880 --> 00:28:09,700
+—because they said, “He has an unclean spirit.”
+
+677
+00:28:10,340 --> 00:28:11,860
+His mother and his brothers came,
+
+678
+00:28:11,860 --> 00:28:13,260
+and standing outside,
+
+679
+00:28:13,480 --> 00:28:14,200
+they sent to him,
+
+680
+00:28:14,200 --> 00:28:14,860
+calling him.
+
+681
+00:28:15,440 --> 00:28:17,100
+A multitude was sitting around him,
+
+682
+00:28:17,100 --> 00:28:18,320
+and they told him,
+
+683
+00:28:18,500 --> 00:28:19,100
+“Behold,
+
+684
+00:28:19,020 --> 00:28:19,620
+your mother,
+
+685
+00:28:19,660 --> 00:28:20,260
+your brothers,
+
+686
+00:28:20,080 --> 00:28:22,480
+and your sisters are outside looking for you.”
+
+687
+00:28:23,040 --> 00:28:25,860
+He answered them, “Who are my mother and my brothers?”
+
+688
+00:28:26,620 --> 00:28:28,720
+Looking around at those who sat around him,
+
+689
+00:28:28,800 --> 00:28:29,400
+he said,
+
+690
+00:28:29,560 --> 00:28:30,160
+“Behold,
+
+691
+00:28:30,200 --> 00:28:31,440
+my mother and my brothers!
+
+692
+00:28:31,860 --> 00:28:34,580
+For whoever does the will of God is my brother,
+
+693
+00:28:34,980 --> 00:28:35,580
+my sister,
+
+694
+00:28:35,480 --> 00:28:36,440
+and mother.”
+
+695
+00:28:37,180 --> 00:28:39,780
+Again he began to teach by the seaside.
+
+696
+00:28:40,380 --> 00:28:42,520
+A great multitude was gathered to him,
+
+697
+00:28:42,520 --> 00:28:45,480
+so that he entered into a boat in the sea and sat down.
+
+698
+00:28:46,240 --> 00:28:48,660
+All the multitude were on the land by the sea.
+
+699
+00:28:49,420 --> 00:28:53,060
+He taught them many things in parables, and told them in his teaching,
+
+700
+00:28:53,840 --> 00:28:54,440
+“Listen!
+
+701
+00:28:54,840 --> 00:28:56,900
+Behold, the farmer went out to sow.
+
+702
+00:28:57,620 --> 00:28:58,360
+As he sowed,
+
+703
+00:28:58,600 --> 00:29:00,240
+some seed fell by the road,
+
+704
+00:29:00,240 --> 00:29:02,400
+and the birds came and devoured it.
+
+705
+00:29:02,980 --> 00:29:04,940
+Others fell on the rocky ground,
+
+706
+00:29:04,940 --> 00:29:06,340
+where it had little soil,
+
+707
+00:29:06,340 --> 00:29:08,580
+and immediately it sprang up,
+
+708
+00:29:08,580 --> 00:29:10,460
+because it had no depth of soil.
+
+709
+00:29:11,140 --> 00:29:12,240
+When the sun had risen,
+
+710
+00:29:12,580 --> 00:29:13,440
+it was scorched;
+
+711
+00:29:13,440 --> 00:29:15,140
+and because it had no root,
+
+712
+00:29:15,620 --> 00:29:16,380
+it withered away.
+
+713
+00:29:17,240 --> 00:29:18,760
+Others fell among the thorns,
+
+714
+00:29:18,760 --> 00:29:21,140
+and the thorns grew up and choked it,
+
+715
+00:29:21,140 --> 00:29:22,740
+and it yielded no fruit.
+
+716
+00:29:23,540 --> 00:29:28,200
+Others fell into the good ground and yielded fruit, growing up and increasing.
+
+717
+00:29:28,800 --> 00:29:30,540
+Some produced thirty times,
+
+718
+00:29:30,800 --> 00:29:31,900
+some sixty times,
+
+719
+00:29:31,900 --> 00:29:34,350
+and some one hundred times as much.”
+
+720
+00:29:34,100 --> 00:29:38,440
+He said, “Whoever has ears to hear, let him hear.”
+
+721
+00:29:39,060 --> 00:29:39,980
+When he was alone,
+
+722
+00:29:40,560 --> 00:29:43,980
+those who were around him with the twelve asked him about the parables.
+
+723
+00:29:44,340 --> 00:29:44,940
+He said to them,
+
+724
+00:29:45,320 --> 00:29:47,780
+“To you is given the mystery of God’s Kingdom,
+
+725
+00:29:48,120 --> 00:29:49,500
+but to those who are outside,
+
+726
+00:29:49,960 --> 00:29:51,440
+all things are done in parables,
+
+727
+00:29:51,440 --> 00:29:54,400
+that ‘seeing they may see and not perceive,
+
+728
+00:29:54,400 --> 00:29:57,240
+and hearing they may hear and not understand,
+
+729
+00:29:57,530 --> 00:29:59,320
+lest perhaps they should turn again,
+
+730
+00:29:59,320 --> 00:30:01,240
+and their sins should be forgiven them.’”
+
+731
+00:30:01,740 --> 00:30:04,240
+He said to them, “Don’t you understand this parable?
+
+732
+00:30:04,800 --> 00:30:06,880
+How will you understand all of the parables?
+
+733
+00:30:07,600 --> 00:30:09,000
+The farmer sows the word.
+
+734
+00:30:09,480 --> 00:30:12,400
+The ones by the road are the ones where the word is sown;
+
+735
+00:30:12,740 --> 00:30:13,740
+and when they have heard,
+
+736
+00:30:13,980 --> 00:30:18,000
+immediately Satan comes and takes away the word which has been sown in them.
+
+737
+00:30:18,580 --> 00:30:22,380
+These in the same way are those who are sown on the rocky places,
+
+738
+00:30:22,720 --> 00:30:23,320
+who,
+
+739
+00:30:23,080 --> 00:30:24,260
+when they have heard the word,
+
+740
+00:30:24,680 --> 00:30:26,340
+immediately receive it with joy.
+
+741
+00:30:26,860 --> 00:30:29,900
+They have no root in themselves, but are short-lived.
+
+742
+00:30:30,200 --> 00:30:35,320
+When oppression or persecution arises because of the word, immediately they stumble.
+
+743
+00:30:36,100 --> 00:30:38,480
+Others are those who are sown among the thorns.
+
+744
+00:30:39,120 --> 00:30:40,780
+These are those who have heard the word,
+
+745
+00:30:40,780 --> 00:30:42,600
+and the cares of this age,
+
+746
+00:30:43,000 --> 00:30:44,500
+and the deceitfulness of riches,
+
+747
+00:30:44,940 --> 00:30:48,740
+and the lusts of other things entering in choke the word,
+
+748
+00:30:49,040 --> 00:30:50,680
+and it becomes unfruitful.
+
+749
+00:30:50,920 --> 00:30:54,140
+Those which were sown on the good ground are those who hear the word,
+
+750
+00:30:54,480 --> 00:30:55,120
+accept it,
+
+751
+00:30:55,300 --> 00:30:56,100
+and bear fruit,
+
+752
+00:30:56,400 --> 00:30:57,540
+some thirty times,
+
+753
+00:30:57,720 --> 00:30:58,700
+some sixty times,
+
+754
+00:30:58,820 --> 00:31:00,460
+and some one hundred times.”
+
+755
+00:31:00,880 --> 00:31:01,580
+He said to them,
+
+756
+00:31:02,060 --> 00:31:05,540
+“Is a lamp brought to be put under a basket  or under a bed?
+
+757
+00:31:06,140 --> 00:31:07,400
+Isn’t it put on a stand?
+
+758
+00:31:08,080 --> 00:31:11,260
+For there is nothing hidden except that it should be made known,
+
+759
+00:31:11,800 --> 00:31:14,900
+neither was anything made secret but that it should come to light.
+
+760
+00:31:15,460 --> 00:31:18,120
+If any man has ears to hear, let him hear.”
+
+761
+00:31:18,580 --> 00:31:20,920
+He said to them, “Take heed what you hear.
+
+762
+00:31:21,440 --> 00:31:22,880
+With whatever measure you measure,
+
+763
+00:31:23,220 --> 00:31:24,560
+it will be measured to you;
+
+764
+00:31:25,040 --> 00:31:27,120
+and more will be given to you who hear.
+
+765
+00:31:27,660 --> 00:31:28,460
+For whoever has,
+
+766
+00:31:28,800 --> 00:31:30,380
+to him more will be given;
+
+767
+00:31:30,740 --> 00:31:31,980
+and he who doesn’t have,
+
+768
+00:31:32,360 --> 00:31:35,200
+even that which he has will be taken away from him.”
+
+769
+00:31:35,700 --> 00:31:36,300
+He said,
+
+770
+00:31:36,640 --> 00:31:40,260
+“God’s Kingdom is as if a man should cast seed on the earth,
+
+771
+00:31:40,260 --> 00:31:42,640
+and should sleep and rise night and day,
+
+772
+00:31:43,000 --> 00:31:45,160
+and the seed should spring up and grow,
+
+773
+00:31:45,660 --> 00:31:47,040
+though he doesn’t know how.
+
+774
+00:31:47,620 --> 00:31:49,620
+For the earth bears fruit by itself:
+
+775
+00:31:50,180 --> 00:31:50,900
+first the blade,
+
+776
+00:31:51,380 --> 00:31:51,980
+then the ear,
+
+777
+00:31:52,400 --> 00:31:54,000
+then the full grain in the ear.
+
+778
+00:31:54,460 --> 00:31:55,900
+But when the fruit is ripe,
+
+779
+00:31:56,240 --> 00:31:58,180
+immediately he puts in the sickle,
+
+780
+00:31:58,180 --> 00:31:59,800
+because the harvest has come.”
+
+781
+00:32:00,440 --> 00:32:03,380
+He said, “How will we liken God’s Kingdom?
+
+782
+00:32:03,660 --> 00:32:06,380
+Or with what parable will we illustrate it?
+
+783
+00:32:06,380 --> 00:32:08,120
+It’s like a grain of mustard seed,
+
+784
+00:32:08,320 --> 00:32:08,920
+which,
+
+785
+00:32:08,600 --> 00:32:10,120
+when it is sown in the earth,
+
+786
+00:32:10,460 --> 00:32:12,920
+though it is less than all the seeds that are on the earth,
+
+787
+00:32:13,260 --> 00:32:14,580
+yet when it is sown,
+
+788
+00:32:14,580 --> 00:32:16,980
+grows up and becomes greater than all the herbs,
+
+789
+00:32:17,480 --> 00:32:18,840
+and puts out great branches,
+
+790
+00:32:18,840 --> 00:32:22,220
+so that the birds of the sky can lodge under its shadow.”
+
+791
+00:32:22,860 --> 00:32:25,500
+With many such parables he spoke the word to them,
+
+792
+00:32:25,500 --> 00:32:27,320
+as they were able to hear it.
+
+793
+00:32:27,760 --> 00:32:30,000
+Without a parable he didn’t speak to them;
+
+794
+00:32:30,400 --> 00:32:33,600
+but privately to his own disciples he explained everything.
+
+795
+00:32:34,200 --> 00:32:34,880
+On that day,
+
+796
+00:32:34,880 --> 00:32:35,860
+when evening had come,
+
+797
+00:32:35,860 --> 00:32:36,560
+he said to them,
+
+798
+00:32:37,120 --> 00:32:38,580
+“Let’s go over to the other side.”
+
+799
+00:32:39,140 --> 00:32:39,940
+Leaving the multitude,
+
+800
+00:32:39,940 --> 00:32:41,300
+they took him with them,
+
+801
+00:32:41,540 --> 00:32:42,300
+even as he was,
+
+802
+00:32:42,300 --> 00:32:43,040
+in the boat.
+
+803
+00:32:43,720 --> 00:32:45,580
+Other small boats were also with him.
+
+804
+00:32:46,100 --> 00:32:47,580
+A big wind storm arose,
+
+805
+00:32:47,580 --> 00:32:49,580
+and the waves beat into the boat,
+
+806
+00:32:49,580 --> 00:32:51,740
+so much that the boat was already filled.
+
+807
+00:32:52,380 --> 00:32:54,080
+He himself was in the stern,
+
+808
+00:32:54,380 --> 00:32:55,300
+asleep on the cushion;
+
+809
+00:32:55,840 --> 00:32:57,340
+and they woke him up and asked him,
+
+810
+00:32:57,880 --> 00:32:58,480
+“Teacher,
+
+811
+00:32:58,480 --> 00:32:59,880
+don’t you care that we are dying?”
+
+812
+00:33:00,500 --> 00:33:04,540
+He awoke and rebuked the wind, and said to the sea, “Peace!
+
+813
+00:33:04,540 --> 00:33:08,440
+Be still!” The wind ceased and there was a great calm.
+
+814
+00:33:09,000 --> 00:33:11,140
+He said to them, “Why are you so afraid?
+
+815
+00:33:11,580 --> 00:33:13,140
+How is it that you have no faith?”
+
+816
+00:33:13,880 --> 00:33:16,160
+They were greatly afraid and said to one another,
+
+817
+00:33:16,580 --> 00:33:17,840
+“Who then is this,
+
+818
+00:33:18,040 --> 00:33:20,640
+that even the wind and the sea obey him?”
+
+819
+00:33:21,520 --> 00:33:23,080
+They came to the other side of the sea,
+
+820
+00:33:23,500 --> 00:33:25,180
+into the country of the Gadarenes.
+
+821
+00:33:25,500 --> 00:33:26,820
+When he had come out of the boat,
+
+822
+00:33:27,320 --> 00:33:31,160
+immediately a man with an unclean spirit met him out of the tombs.
+
+823
+00:33:31,460 --> 00:33:32,780
+He lived in the tombs.
+
+824
+00:33:33,280 --> 00:33:35,820
+Nobody could bind him any more, not even with chains,
+
+825
+00:33:36,460 --> 00:33:39,260
+because he had been often bound with fetters and chains,
+
+826
+00:33:39,260 --> 00:33:41,780
+and the chains had been torn apart by him,
+
+827
+00:33:41,780 --> 00:33:43,320
+and the fetters broken in pieces.
+
+828
+00:33:44,000 --> 00:33:45,780
+Nobody had the strength to tame him.
+
+829
+00:33:46,340 --> 00:33:46,940
+Always,
+
+830
+00:33:46,700 --> 00:33:47,740
+night and day,
+
+831
+00:33:47,740 --> 00:33:49,520
+in the tombs and in the mountains,
+
+832
+00:33:49,900 --> 00:33:51,040
+he was crying out,
+
+833
+00:33:51,040 --> 00:33:52,680
+and cutting himself with stones.
+
+834
+00:33:53,240 --> 00:33:57,340
+When he saw Jesus from afar, he ran and bowed down to him,
+
+835
+00:33:57,340 --> 00:33:59,380
+and crying out with a loud voice,
+
+836
+00:33:59,500 --> 00:34:00,100
+he said,
+
+837
+00:34:00,200 --> 00:34:01,520
+“What have I to do with you,
+
+838
+00:34:01,680 --> 00:34:02,280
+Jesus,
+
+839
+00:34:02,260 --> 00:34:03,800
+you Son of the Most High God?
+
+840
+00:34:04,360 --> 00:34:06,840
+I adjure you by God, don’t torment me.”
+
+841
+00:34:07,460 --> 00:34:10,840
+For he said to him, “Come out of the man, you unclean spirit!”
+
+842
+00:34:11,540 --> 00:34:12,200
+He asked him,
+
+843
+00:34:12,660 --> 00:34:14,740
+“What is your name?” He said to him,
+
+844
+00:34:15,040 --> 00:34:16,060
+“My name is Legion,
+
+845
+00:34:16,360 --> 00:34:17,260
+for we are many.”
+
+846
+00:34:17,880 --> 00:34:21,440
+He begged him much that he would not send them away out of the country.
+
+847
+00:34:22,160 --> 00:34:25,340
+Now on the mountainside there was a great herd of pigs feeding.
+
+848
+00:34:25,840 --> 00:34:27,460
+All the demons begged him,
+
+849
+00:34:27,520 --> 00:34:28,120
+saying,
+
+850
+00:34:28,540 --> 00:34:29,440
+“Send us into the pigs,
+
+851
+00:34:29,440 --> 00:34:31,020
+that we may enter into them.”
+
+852
+00:34:31,480 --> 00:34:33,580
+At once Jesus gave them permission.
+
+853
+00:34:33,960 --> 00:34:36,820
+The unclean spirits came out and entered into the pigs.
+
+854
+00:34:37,200 --> 00:34:41,280
+The herd of about two thousand rushed down the steep bank into the sea,
+
+855
+00:34:41,280 --> 00:34:43,140
+and they were drowned in the sea.
+
+856
+00:34:43,740 --> 00:34:45,240
+Those who fed the pigs fled,
+
+857
+00:34:45,240 --> 00:34:47,800
+and told it in the city and in the country.
+
+858
+00:34:48,460 --> 00:34:50,700
+The people came to see what it was that had happened.
+
+859
+00:34:51,280 --> 00:34:52,060
+They came to Jesus,
+
+860
+00:34:52,060 --> 00:34:55,060
+and saw him who had been possessed by demons sitting,
+
+861
+00:34:55,060 --> 00:34:56,220
+clothed,
+
+862
+00:34:56,220 --> 00:34:57,740
+and in his right mind,
+
+863
+00:34:58,160 --> 00:34:59,460
+even him who had the legion;
+
+864
+00:35:00,000 --> 00:35:01,000
+and they were afraid.
+
+865
+00:35:01,760 --> 00:35:05,440
+Those who saw it declared to them what happened to him who was possessed by demons,
+
+866
+00:35:05,440 --> 00:35:06,600
+and about the pigs.
+
+867
+00:35:07,080 --> 00:35:09,760
+They began to beg him to depart from their region.
+
+868
+00:35:10,340 --> 00:35:11,600
+As he was entering into the boat,
+
+869
+00:35:12,060 --> 00:35:15,860
+he who had been possessed by demons begged him that he might be with him.
+
+870
+00:35:16,440 --> 00:35:17,420
+He didn’t allow him,
+
+871
+00:35:17,540 --> 00:35:18,300
+but said to him,
+
+872
+00:35:18,780 --> 00:35:19,420
+“Go to your house,
+
+873
+00:35:19,740 --> 00:35:20,340
+to your friends,
+
+874
+00:35:20,460 --> 00:35:25,100
+and tell them what great things the Lord has done for you and how he had mercy on you.”
+
+875
+00:35:25,100 --> 00:35:26,400
+He went his way,
+
+876
+00:35:26,400 --> 00:35:31,180
+and began to proclaim in Decapolis how Jesus had done great things for him,
+
+877
+00:35:31,180 --> 00:35:33,080
+and everyone marveled.
+
+878
+00:35:33,540 --> 00:35:36,480
+When Jesus had crossed back over in the boat to the other side,
+
+879
+00:35:36,860 --> 00:35:39,140
+a great multitude was gathered to him;
+
+880
+00:35:39,140 --> 00:35:40,700
+and he was by the sea.
+
+881
+00:35:40,960 --> 00:35:41,560
+Behold,
+
+882
+00:35:41,540 --> 00:35:42,840
+one of the rulers of the synagogue,
+
+883
+00:35:43,200 --> 00:35:44,080
+Jairus by name,
+
+884
+00:35:44,260 --> 00:35:44,860
+came;
+
+885
+00:35:44,440 --> 00:35:45,740
+and seeing him,
+
+886
+00:35:45,820 --> 00:35:46,840
+he fell at his feet
+
+887
+00:35:46,840 --> 00:35:47,960
+and begged him much,
+
+888
+00:35:48,080 --> 00:35:48,680
+saying,
+
+889
+00:35:48,340 --> 00:35:51,000
+“My little daughter is at the point of death.
+
+890
+00:35:51,400 --> 00:35:53,220
+Please come and lay your hands on her,
+
+891
+00:35:53,220 --> 00:35:54,780
+that she may be made healthy,
+
+892
+00:35:54,780 --> 00:35:55,380
+and live.”
+
+893
+00:35:56,120 --> 00:35:56,860
+He went with him,
+
+894
+00:35:56,860 --> 00:35:58,940
+and a great multitude followed him,
+
+895
+00:35:58,940 --> 00:36:01,220
+and they pressed upon him on all sides.
+
+896
+00:36:01,860 --> 00:36:05,140
+A certain woman who had a discharge of blood for twelve years,
+
+897
+00:36:05,140 --> 00:36:07,860
+and had suffered many things by many physicians,
+
+898
+00:36:07,860 --> 00:36:09,800
+and had spent all that she had,
+
+899
+00:36:09,800 --> 00:36:10,780
+and was no better,
+
+900
+00:36:11,220 --> 00:36:12,320
+but rather grew worse,
+
+901
+00:36:12,320 --> 00:36:14,500
+having heard the things concerning Jesus,
+
+902
+00:36:14,500 --> 00:36:17,640
+came up behind him in the crowd and touched his clothes.
+
+903
+00:36:18,160 --> 00:36:18,760
+For she said,
+
+904
+00:36:19,120 --> 00:36:20,660
+“If I just touch his clothes,
+
+905
+00:36:20,900 --> 00:36:21,920
+I will be made well.”
+
+906
+00:36:22,700 --> 00:36:24,980
+Immediately the flow of her blood was dried up,
+
+907
+00:36:24,980 --> 00:36:28,160
+and she felt in her body that she was healed of her affliction.
+
+908
+00:36:28,940 --> 00:36:29,900
+Immediately Jesus,
+
+909
+00:36:30,180 --> 00:36:33,160
+perceiving in himself that the power had gone out from him,
+
+910
+00:36:33,600 --> 00:36:35,040
+turned around in the crowd and asked,
+
+911
+00:36:35,440 --> 00:36:36,720
+“Who touched my clothes?”
+
+912
+00:36:36,720 --> 00:36:38,540
+His disciples said to him,
+
+913
+00:36:39,040 --> 00:36:41,000
+“You see the multitude pressing against you,
+
+914
+00:36:41,000 --> 00:36:41,740
+and you say,
+
+915
+00:36:41,860 --> 00:36:42,640
+‘Who touched me?’”
+
+916
+00:36:43,300 --> 00:36:45,960
+He looked around to see her who had done this thing.
+
+917
+00:36:46,180 --> 00:36:46,780
+But the woman,
+
+918
+00:36:46,920 --> 00:36:47,980
+fearing and trembling,
+
+919
+00:36:48,440 --> 00:36:49,860
+knowing what had been done to her,
+
+920
+00:36:50,320 --> 00:36:51,760
+came and fell down before him,
+
+921
+00:36:51,760 --> 00:36:53,280
+and told him all the truth.
+
+922
+00:36:53,740 --> 00:36:56,800
+He said to her, “Daughter, your faith has made you well.
+
+923
+00:36:57,320 --> 00:36:59,540
+Go in peace, and be cured of your disease.”
+
+924
+00:37:00,100 --> 00:37:01,620
+While he was still speaking,
+
+925
+00:37:02,140 --> 00:37:04,140
+people came from the synagogue ruler’s house,
+
+926
+00:37:04,140 --> 00:37:04,740
+saying,
+
+927
+00:37:05,140 --> 00:37:05,960
+“Your daughter is dead.
+
+928
+00:37:06,380 --> 00:37:08,530
+Why bother the Teacher any more?”
+
+929
+00:37:08,680 --> 00:37:09,280
+But Jesus,
+
+930
+00:37:09,460 --> 00:37:10,920
+when he heard the message spoken,
+
+931
+00:37:11,420 --> 00:37:13,420
+immediately said to the ruler of the synagogue,
+
+932
+00:37:14,120 --> 00:37:14,820
+“Don’t be afraid,
+
+933
+00:37:15,220 --> 00:37:15,980
+only believe.”
+
+934
+00:37:16,680 --> 00:37:19,120
+He allowed no one to follow him except Peter,
+
+935
+00:37:19,680 --> 00:37:20,280
+James,
+
+936
+00:37:19,820 --> 00:37:21,440
+and John the brother of James.
+
+937
+00:37:22,100 --> 00:37:23,760
+He came to the synagogue ruler’s house,
+
+938
+00:37:23,760 --> 00:37:25,460
+and he saw an uproar,
+
+939
+00:37:25,620 --> 00:37:26,220
+weeping,
+
+940
+00:37:26,080 --> 00:37:27,300
+and great wailing.
+
+941
+00:37:27,740 --> 00:37:28,920
+When he had entered in,
+
+942
+00:37:29,140 --> 00:37:29,740
+he said to them,
+
+943
+00:37:30,120 --> 00:37:32,120
+“Why do you make an uproar and weep?
+
+944
+00:37:32,580 --> 00:37:34,900
+The child is not dead, but is asleep.”
+
+945
+00:37:35,540 --> 00:37:36,660
+They ridiculed him.
+
+946
+00:37:37,140 --> 00:37:37,740
+But he,
+
+947
+00:37:37,700 --> 00:37:38,900
+having put them all out,
+
+948
+00:37:39,400 --> 00:37:40,640
+took the father of the child,
+
+949
+00:37:40,840 --> 00:37:41,440
+her mother,
+
+950
+00:37:41,260 --> 00:37:42,680
+and those who were with him,
+
+951
+00:37:42,680 --> 00:37:44,980
+and went in where the child was lying.
+
+952
+00:37:45,660 --> 00:37:46,900
+Taking the child by the hand,
+
+953
+00:37:47,040 --> 00:37:47,640
+he said to her,
+
+954
+00:37:48,240 --> 00:37:50,020
+“Talitha cumi!” which means,
+
+955
+00:37:50,020 --> 00:37:51,000
+being interpreted,
+
+956
+00:37:51,620 --> 00:37:52,220
+“Girl,
+
+957
+00:37:52,160 --> 00:37:52,760
+I tell you,
+
+958
+00:37:52,680 --> 00:37:53,320
+get up!”
+
+959
+00:37:53,880 --> 00:37:58,280
+Immediately the girl rose up and walked, for she was twelve years old.
+
+960
+00:37:58,560 --> 00:38:00,880
+They were amazed with great amazement.
+
+961
+00:38:01,240 --> 00:38:04,060
+He strictly ordered them that no one should know this,
+
+962
+00:38:04,060 --> 00:38:06,960
+and commanded that something should be given to her to eat.
+
+963
+00:38:07,640 --> 00:38:08,860
+He went out from there.
+
+964
+00:38:09,320 --> 00:38:12,360
+He came into his own country, and his disciples followed him.
+
+965
+00:38:12,860 --> 00:38:14,000
+When the Sabbath had come,
+
+966
+00:38:14,000 --> 00:38:15,800
+he began to teach in the synagogue,
+
+967
+00:38:15,800 --> 00:38:18,440
+and many hearing him were astonished,
+
+968
+00:38:18,600 --> 00:38:19,200
+saying,
+
+969
+00:38:19,360 --> 00:38:21,860
+“Where did this man get these things?” and,
+
+970
+00:38:21,860 --> 00:38:24,420
+“What is the wisdom that is given to this man,
+
+971
+00:38:24,420 --> 00:38:27,300
+that such mighty works come about by his hands?
+
+972
+00:38:27,300 --> 00:38:29,160
+Isn’t this the carpenter,
+
+973
+00:38:29,440 --> 00:38:31,140
+the son of Mary and brother of James,
+
+974
+00:38:31,650 --> 00:38:32,250
+Joses,
+
+975
+00:38:32,160 --> 00:38:32,760
+Judah,
+
+976
+00:38:32,340 --> 00:38:32,960
+and Simon?
+
+977
+00:38:33,760 --> 00:38:37,420
+Aren’t his sisters here with us?” So they were offended at him.
+
+978
+00:38:38,100 --> 00:38:38,860
+Jesus said to them,
+
+979
+00:38:39,340 --> 00:38:41,360
+“A prophet is not without honor,
+
+980
+00:38:41,360 --> 00:38:42,880
+except in his own country,
+
+981
+00:38:42,880 --> 00:38:44,520
+and among his own relatives,
+
+982
+00:38:44,520 --> 00:38:45,900
+and in his own house.”
+
+983
+00:38:46,520 --> 00:38:48,200
+He could do no mighty work there,
+
+984
+00:38:48,200 --> 00:38:52,060
+except that he laid his hands on a few sick people and healed them.
+
+985
+00:38:52,640 --> 00:38:54,820
+He marveled because of their unbelief.
+
+986
+00:38:54,820 --> 00:38:57,080
+He went around the villages teaching.
+
+987
+00:38:57,620 --> 00:38:59,120
+He called to himself the twelve,
+
+988
+00:38:59,120 --> 00:39:01,740
+and began to send them out two by two;
+
+989
+00:39:01,740 --> 00:39:05,080
+and he gave them authority over the unclean spirits.
+
+990
+00:39:05,480 --> 00:39:08,560
+He commanded them that they should take nothing for their journey,
+
+991
+00:39:08,560 --> 00:39:10,100
+except a staff only:
+
+992
+00:39:10,600 --> 00:39:11,200
+no bread,
+
+993
+00:39:11,440 --> 00:39:12,040
+no wallet,
+
+994
+00:39:12,300 --> 00:39:13,420
+no money in their purse,
+
+995
+00:39:13,420 --> 00:39:17,200
+but to wear sandals, and not put on two tunics.
+
+996
+00:39:17,200 --> 00:39:18,100
+He said to them,
+
+997
+00:39:18,580 --> 00:39:20,000
+“Wherever you enter into a house,
+
+998
+00:39:20,340 --> 00:39:22,040
+stay there until you depart from there.
+
+999
+00:39:22,440 --> 00:39:24,660
+Whoever will not receive you nor hear you,
+
+1000
+00:39:24,660 --> 00:39:25,740
+as you depart from there,
+
+1001
+00:39:26,160 --> 00:39:29,400
+shake off the dust that is under your feet for a testimony against them.
+
+1002
+00:39:29,870 --> 00:39:30,470
+Assuredly,
+
+1003
+00:39:30,340 --> 00:39:30,940
+I tell you,
+
+1004
+00:39:31,200 --> 00:39:35,920
+it will be more tolerable for Sodom and Gomorrah in the day of judgment than for that city!”
+
+1005
+00:39:36,480 --> 00:39:38,580
+They went out and preached that people should repent.
+
+1006
+00:39:39,140 --> 00:39:40,380
+They cast out many demons,
+
+1007
+00:39:40,380 --> 00:39:43,600
+and anointed many with oil who were sick and healed them.
+
+1008
+00:39:43,600 --> 00:39:45,220
+King Herod heard this,
+
+1009
+00:39:45,220 --> 00:39:46,700
+for his name had become known,
+
+1010
+00:39:46,700 --> 00:39:47,580
+and he said,
+
+1011
+00:39:47,900 --> 00:39:50,200
+“John the Baptizer has risen from the dead,
+
+1012
+00:39:50,200 --> 00:39:52,680
+and therefore these powers are at work in him.”
+
+1013
+00:39:53,120 --> 00:39:53,880
+But others said,
+
+1014
+00:39:53,880 --> 00:39:56,100
+“He is Elijah.” Others said,
+
+1015
+00:39:56,100 --> 00:39:57,320
+“He is a prophet,
+
+1016
+00:39:57,320 --> 00:39:58,840
+or like one of the prophets.”
+
+1017
+00:39:59,340 --> 00:40:03,500
+But Herod, when he heard this, said, “This is John, whom I beheaded.
+
+1018
+00:40:03,600 --> 00:40:04,880
+He has risen from the dead.”
+
+1019
+00:40:05,560 --> 00:40:11,050
+For Herod himself had sent out and arrested John and bound him in prison for the sake of Herodias,
+
+1020
+00:40:11,260 --> 00:40:12,400
+his brother Philip’s wife,
+
+1021
+00:40:12,800 --> 00:40:14,000
+for he had married her.
+
+1022
+00:40:14,320 --> 00:40:15,640
+For John had said to Herod,
+
+1023
+00:40:16,000 --> 00:40:18,440
+“It is not lawful for you to have your brother’s wife.”
+
+1024
+00:40:18,950 --> 00:40:23,360
+Herodias set herself against him and desired to kill him, but she couldn’t,
+
+1025
+00:40:23,700 --> 00:40:24,840
+for Herod feared John,
+
+1026
+00:40:25,220 --> 00:40:27,440
+knowing that he was a righteous and holy man,
+
+1027
+00:40:27,800 --> 00:40:28,700
+and kept him safe.
+
+1028
+00:40:29,100 --> 00:40:32,520
+When he heard him, he did many things, and he heard him gladly.
+
+1029
+00:40:33,240 --> 00:40:38,100
+Then a convenient day came when Herod on his birthday made a supper for his nobles,
+
+1030
+00:40:38,360 --> 00:40:39,160
+the high officers,
+
+1031
+00:40:39,420 --> 00:40:41,040
+and the chief men of Galilee.
+
+1032
+00:40:41,580 --> 00:40:44,380
+When the daughter of Herodias herself came in and danced,
+
+1033
+00:40:44,740 --> 00:40:46,940
+she pleased Herod and those sitting with him.
+
+1034
+00:40:47,440 --> 00:40:48,740
+The king said to the young lady,
+
+1035
+00:40:49,260 --> 00:40:50,380
+“Ask me whatever you want,
+
+1036
+00:40:50,660 --> 00:40:51,900
+and I will give it to you.”
+
+1037
+00:40:52,320 --> 00:40:53,080
+He swore to her,
+
+1038
+00:40:53,340 --> 00:40:54,520
+“Whatever you ask of me,
+
+1039
+00:40:54,700 --> 00:40:55,460
+I will give you,
+
+1040
+00:40:55,460 --> 00:40:57,100
+up to half of my kingdom.”
+
+1041
+00:40:57,740 --> 00:40:59,460
+She went out and said to her mother,
+
+1042
+00:41:00,100 --> 00:41:01,780
+“What shall I ask?” She said,
+
+1043
+00:41:02,220 --> 00:41:04,040
+“The head of John the Baptizer.”
+
+1044
+00:41:04,600 --> 00:41:07,900
+She came in immediately with haste to the king and requested,
+
+1045
+00:41:08,560 --> 00:41:12,620
+“I want you to give me right now the head of John the Baptizer on a platter.”
+
+1046
+00:41:13,280 --> 00:41:15,400
+The king was exceedingly sorry,
+
+1047
+00:41:15,880 --> 00:41:18,740
+but for the sake of his oaths and of his dinner guests,
+
+1048
+00:41:19,060 --> 00:41:20,580
+he didn’t wish to refuse her.
+
+1049
+00:41:20,840 --> 00:41:25,120
+Immediately the king sent out a soldier of his guard and commanded to bring John’s head;
+
+1050
+00:41:25,520 --> 00:41:27,520
+and he went and beheaded him in the prison,
+
+1051
+00:41:27,520 --> 00:41:29,500
+and brought his head on a platter,
+
+1052
+00:41:29,500 --> 00:41:31,060
+and gave it to the young lady;
+
+1053
+00:41:31,340 --> 00:41:33,240
+and the young lady gave it to her mother.
+
+1054
+00:41:33,840 --> 00:41:35,240
+When his disciples heard this,
+
+1055
+00:41:35,660 --> 00:41:38,120
+they came and took up his corpse and laid it in a tomb.
+
+1056
+00:41:39,020 --> 00:41:41,220
+The apostles gathered themselves together to Jesus,
+
+1057
+00:41:41,220 --> 00:41:43,160
+and they told him all things,
+
+1058
+00:41:43,420 --> 00:41:44,220
+whatever they had done,
+
+1059
+00:41:44,220 --> 00:41:45,560
+and whatever they had taught.
+
+1060
+00:41:46,240 --> 00:41:46,860
+He said to them,
+
+1061
+00:41:47,400 --> 00:41:49,240
+“Come away into a deserted place,
+
+1062
+00:41:49,240 --> 00:41:52,540
+and rest awhile.” For there were many coming and going,
+
+1063
+00:41:52,540 --> 00:41:54,940
+and they had no leisure so much as to eat.
+
+1064
+00:41:55,620 --> 00:41:58,520
+They went away in the boat to a deserted place by themselves.
+
+1065
+00:41:59,100 --> 00:42:00,200
+They saw them going,
+
+1066
+00:42:00,200 --> 00:42:04,220
+and many recognized him and ran there on foot from all the cities.
+
+1067
+00:42:04,800 --> 00:42:07,260
+They arrived before them and came together to him.
+
+1068
+00:42:07,860 --> 00:42:08,640
+Jesus came out,
+
+1069
+00:42:08,880 --> 00:42:10,140
+saw a great multitude,
+
+1070
+00:42:10,620 --> 00:42:14,200
+and he had compassion on them because they were like sheep without a shepherd;
+
+1071
+00:42:14,680 --> 00:42:16,900
+and he began to teach them many things.
+
+1072
+00:42:17,460 --> 00:42:18,780
+When it was late in the day,
+
+1073
+00:42:19,120 --> 00:42:20,680
+his disciples came to him and said,
+
+1074
+00:42:21,100 --> 00:42:22,360
+“This place is deserted,
+
+1075
+00:42:22,360 --> 00:42:24,100
+and it is late in the day.
+
+1076
+00:42:24,380 --> 00:42:24,980
+Send them away,
+
+1077
+00:42:24,920 --> 00:42:28,800
+that they may go into the surrounding country and villages and buy themselves bread,
+
+1078
+00:42:28,800 --> 00:42:30,320
+for they have nothing to eat.”
+
+1079
+00:42:30,960 --> 00:42:32,040
+But he answered them,
+
+1080
+00:42:32,540 --> 00:42:35,020
+“You give them something to eat.” They asked him,
+
+1081
+00:42:35,560 --> 00:42:39,800
+“Shall we go and buy two hundred denarii worth of bread and give them something to eat?”
+
+1082
+00:42:40,380 --> 00:42:42,700
+He said to them, “How many loaves do you have?
+
+1083
+00:42:43,180 --> 00:42:47,140
+Go see.” When they knew, they said, “Five, and two fish.”
+
+1084
+00:42:47,680 --> 00:42:51,640
+He commanded them that everyone should sit down in groups on the green grass.
+
+1085
+00:42:52,260 --> 00:42:55,260
+They sat down in ranks, by hundreds and by fifties.
+
+1086
+00:42:55,860 --> 00:42:57,880
+He took the five loaves and the two fish;
+
+1087
+00:42:58,300 --> 00:42:59,460
+and looking up to heaven,
+
+1088
+00:42:59,860 --> 00:43:01,720
+he blessed and broke the loaves,
+
+1089
+00:43:01,720 --> 00:43:04,460
+and he gave to his disciples to set before them,
+
+1090
+00:43:04,460 --> 00:43:07,080
+and he divided the two fish among them all.
+
+1091
+00:43:07,640 --> 00:43:09,440
+They all ate and were filled.
+
+1092
+00:43:10,160 --> 00:43:14,360
+They took up twelve baskets full of broken pieces and also of the fish.
+
+1093
+00:43:15,040 --> 00:43:17,960
+Those who ate the loaves were five thousand men.
+
+1094
+00:43:18,600 --> 00:43:22,620
+Immediately he made his disciples get into the boat and go ahead to the other side,
+
+1095
+00:43:22,620 --> 00:43:23,510
+to Bethsaida,
+
+1096
+00:43:23,620 --> 00:43:26,280
+while he himself sent the multitude away.
+
+1097
+00:43:27,060 --> 00:43:28,820
+After he had taken leave of them,
+
+1098
+00:43:28,820 --> 00:43:30,680
+he went up the mountain to pray.
+
+1099
+00:43:31,400 --> 00:43:32,480
+When evening had come,
+
+1100
+00:43:32,840 --> 00:43:34,540
+the boat was in the middle of the sea,
+
+1101
+00:43:34,940 --> 00:43:36,780
+and he was alone on the land.
+
+1102
+00:43:37,160 --> 00:43:38,860
+Seeing them distressed in rowing,
+
+1103
+00:43:38,860 --> 00:43:40,840
+for the wind was contrary to them,
+
+1104
+00:43:41,340 --> 00:43:43,820
+about the fourth watch of the night he came to them,
+
+1105
+00:43:43,820 --> 00:43:45,020
+walking on the sea;
+
+1106
+00:43:45,460 --> 00:43:47,100
+and he would have passed by them,
+
+1107
+00:43:47,100 --> 00:43:47,960
+but they,
+
+1108
+00:43:48,200 --> 00:43:50,000
+when they saw him walking on the sea,
+
+1109
+00:43:50,350 --> 00:43:51,620
+supposed that it was a ghost,
+
+1110
+00:43:51,620 --> 00:43:52,940
+and cried out;
+
+1111
+00:43:52,940 --> 00:43:55,160
+for they all saw him and were troubled.
+
+1112
+00:43:55,700 --> 00:43:59,280
+But he immediately spoke with them and said to them, “Cheer up!
+
+1113
+00:43:59,460 --> 00:44:00,060
+It is I!
+
+1114
+00:44:00,280 --> 00:44:00,940
+Don’t be afraid.”
+
+1115
+00:44:01,720 --> 00:44:03,220
+He got into the boat with them;
+
+1116
+00:44:03,220 --> 00:44:04,420
+and the wind ceased,
+
+1117
+00:44:04,860 --> 00:44:07,300
+and they were very amazed among themselves,
+
+1118
+00:44:07,300 --> 00:44:08,440
+and marveled;
+
+1119
+00:44:08,440 --> 00:44:12,720
+for they hadn’t understood about the loaves, but their hearts were hardened.
+
+1120
+00:44:13,500 --> 00:44:14,660
+When they had crossed over,
+
+1121
+00:44:14,660 --> 00:44:18,460
+they came to land at Gennesaret and moored to the shore.
+
+1122
+00:44:19,120 --> 00:44:23,100
+When they had come out of the boat, immediately the people recognized him,
+
+1123
+00:44:23,100 --> 00:44:25,320
+and ran around that whole region,
+
+1124
+00:44:25,320 --> 00:44:29,820
+and began to bring those who were sick on their mats to where they heard he was.
+
+1125
+00:44:30,360 --> 00:44:32,280
+Wherever he entered—into villages,
+
+1126
+00:44:32,280 --> 00:44:33,540
+or into cities,
+
+1127
+00:44:33,540 --> 00:44:41,460
+or into the country—they laid the sick in the marketplaces and begged him that they might just touch the fringe of his garment;
+
+1128
+00:44:41,460 --> 00:44:44,340
+and as many as touched him were made well.
+
+1129
+00:44:45,320 --> 00:44:48,540
+Then the Pharisees and some of the scribes gathered together to him,
+
+1130
+00:44:48,540 --> 00:44:49,960
+having come from Jerusalem.
+
+1131
+00:44:50,660 --> 00:44:54,140
+Now when they saw some of his disciples eating bread with defiled,
+
+1132
+00:44:54,140 --> 00:44:55,560
+that is unwashed,
+
+1133
+00:44:55,560 --> 00:44:56,160
+hands,
+
+1134
+00:44:55,960 --> 00:44:57,140
+they found fault.
+
+1135
+00:44:57,740 --> 00:45:02,360
+(For the Pharisees and all the Jews don’t eat unless they wash their hands and forearms,
+
+1136
+00:45:02,720 --> 00:45:04,300
+holding to the tradition of the elders.
+
+1137
+00:45:04,840 --> 00:45:08,100
+They don’t eat when they come from the marketplace unless they bathe themselves,
+
+1138
+00:45:08,540 --> 00:45:11,460
+and there are many other things which they have received to hold to:
+
+1139
+00:45:11,980 --> 00:45:12,860
+washings of cups,
+
+1140
+00:45:13,340 --> 00:45:13,940
+pitchers,
+
+1141
+00:45:14,100 --> 00:45:14,740
+bronze vessels,
+
+1142
+00:45:15,040 --> 00:45:15,640
+and couches.)
+
+1143
+00:45:16,240 --> 00:45:18,100
+The Pharisees and the scribes asked him,
+
+1144
+00:45:18,560 --> 00:45:21,920
+“Why don’t your disciples walk according to the tradition of the elders,
+
+1145
+00:45:22,340 --> 00:45:24,500
+but eat their bread with unwashed hands?”
+
+1146
+00:45:25,000 --> 00:45:25,720
+He answered them,
+
+1147
+00:45:25,720 --> 00:45:28,700
+“Well did Isaiah prophesy of you hypocrites,
+
+1148
+00:45:28,700 --> 00:45:29,440
+as it is written,
+
+1149
+00:45:30,020 --> 00:45:31,940
+‘This people honors me with their lips,
+
+1150
+00:45:32,360 --> 00:45:34,140
+but their heart is far from me.
+
+1151
+00:45:34,340 --> 00:45:37,960
+They worship me in vain, teaching as doctrines the commandments of men.’
+
+1152
+00:45:38,700 --> 00:45:40,720
+“For you set aside the commandment of God,
+
+1153
+00:45:40,720 --> 00:45:45,220
+and hold tightly to the tradition of men—the washing of pitchers and cups,
+
+1154
+00:45:45,720 --> 00:45:47,240
+and you do many other such things.”
+
+1155
+00:45:47,660 --> 00:45:48,340
+He said to them,
+
+1156
+00:45:48,620 --> 00:45:51,540
+“Full well do you reject the commandment of God,
+
+1157
+00:45:51,540 --> 00:45:53,220
+that you may keep your tradition.
+
+1158
+00:45:53,220 --> 00:45:54,600
+For Moses said,
+
+1159
+00:45:55,160 --> 00:45:57,160
+‘Honor your father and your mother;’ and,
+
+1160
+00:45:57,160 --> 00:45:59,800
+‘He who speaks evil of father or mother,
+
+1161
+00:46:00,260 --> 00:46:01,500
+let him be put to death.’
+
+1162
+00:46:01,920 --> 00:46:02,640
+But you say,
+
+1163
+00:46:03,080 --> 00:46:05,040
+‘If a man tells his father or his mother,
+
+1164
+00:46:05,460 --> 00:46:09,560
+“Whatever profit you might have received from me is Corban,”’” that is to say,
+
+1165
+00:46:09,740 --> 00:46:10,540
+given to God,
+
+1166
+00:46:11,000 --> 00:46:15,160
+“then you no longer allow him to do anything for his father or his mother,
+
+1167
+00:46:15,500 --> 00:46:19,920
+making void the word of God by your tradition which you have handed down.
+
+1168
+00:46:20,300 --> 00:46:21,940
+You do many things like this.”
+
+1169
+00:46:21,940 --> 00:46:25,160
+He called all the multitude to himself and said to them,
+
+1170
+00:46:25,640 --> 00:46:26,240
+“Hear me,
+
+1171
+00:46:26,200 --> 00:46:26,800
+all of you,
+
+1172
+00:46:26,840 --> 00:46:27,440
+and understand.
+
+1173
+00:46:27,860 --> 00:46:32,740
+There is nothing from outside of the man that going into him can defile him;
+
+1174
+00:46:33,060 --> 00:46:37,380
+but the things which proceed out of the man are those that defile the man.
+
+1175
+00:46:37,660 --> 00:46:39,900
+If anyone has ears to hear, let him hear!”
+
+1176
+00:46:40,580 --> 00:46:42,980
+When he had entered into a house away from the multitude,
+
+1177
+00:46:43,460 --> 00:46:45,380
+his disciples asked him about the parable.
+
+1178
+00:46:45,900 --> 00:46:48,840
+He said to them, “Are you also without understanding?
+
+1179
+00:46:48,840 --> 00:46:53,760
+Don’t you perceive that whatever goes into the man from outside can’t defile him,
+
+1180
+00:46:54,020 --> 00:46:55,700
+because it doesn’t go into his heart,
+
+1181
+00:46:55,860 --> 00:46:56,960
+but into his stomach,
+
+1182
+00:46:57,300 --> 00:46:58,620
+then into the latrine,
+
+1183
+00:46:58,980 --> 00:47:00,020
+making all foods clean?”
+
+1184
+00:47:00,760 --> 00:47:05,200
+He said, “That which proceeds out of the man, that defiles the man.
+
+1185
+00:47:05,580 --> 00:47:06,260
+For from within,
+
+1186
+00:47:06,640 --> 00:47:07,840
+out of the hearts of men,
+
+1187
+00:47:08,300 --> 00:47:09,440
+proceed evil thoughts,
+
+1188
+00:47:09,820 --> 00:47:10,440
+adulteries,
+
+1189
+00:47:10,700 --> 00:47:11,420
+sexual sins,
+
+1190
+00:47:11,760 --> 00:47:12,360
+murders,
+
+1191
+00:47:12,440 --> 00:47:13,040
+thefts,
+
+1192
+00:47:13,280 --> 00:47:20,060
+covetings, wickedness, deceit, lustful desires, an evil eye, blasphemy, pride, and foolishness.
+
+1193
+00:47:20,560 --> 00:47:24,100
+All these evil things come from within and defile the man.”
+
+1194
+00:47:24,820 --> 00:47:29,020
+From there he arose and went away into the borders of Tyre and Sidon.
+
+1195
+00:47:29,460 --> 00:47:32,420
+He entered into a house and didn’t want anyone to know it,
+
+1196
+00:47:32,720 --> 00:47:34,140
+but he couldn’t escape notice.
+
+1197
+00:47:34,720 --> 00:47:37,880
+For a woman whose little daughter had an unclean spirit,
+
+1198
+00:47:38,340 --> 00:47:39,160
+having heard of him,
+
+1199
+00:47:39,560 --> 00:47:41,180
+came and fell down at his feet.
+
+1200
+00:47:41,180 --> 00:47:45,180
+Now the woman was a Greek, a Syrophoenician by race.
+
+1201
+00:47:45,700 --> 00:47:48,700
+She begged him that he would cast the demon out of her daughter.
+
+1202
+00:47:49,060 --> 00:47:50,140
+But Jesus said to her,
+
+1203
+00:47:50,640 --> 00:47:52,020
+“Let the children be filled first,
+
+1204
+00:47:52,320 --> 00:47:56,060
+for it is not appropriate to take the children’s bread and throw it to the dogs.”
+
+1205
+00:47:56,640 --> 00:47:58,820
+But she answered him, “Yes, Lord.
+
+1206
+00:47:59,100 --> 00:48:02,280
+Yet even the dogs under the table eat the children’s crumbs.”
+
+1207
+00:48:02,940 --> 00:48:05,800
+He said to her, “For this saying, go your way.
+
+1208
+00:48:06,260 --> 00:48:07,920
+The demon has gone out of your daughter.”
+
+1209
+00:48:07,920 --> 00:48:09,680
+She went away to her house,
+
+1210
+00:48:09,680 --> 00:48:12,200
+and found the child having been laid on the bed,
+
+1211
+00:48:12,200 --> 00:48:13,880
+with the demon gone out.
+
+1212
+00:48:14,460 --> 00:48:17,400
+Again he departed from the borders of Tyre and Sidon,
+
+1213
+00:48:17,400 --> 00:48:21,460
+and came to the sea of Galilee through the middle of the region of Decapolis.
+
+1214
+00:48:22,060 --> 00:48:26,040
+They brought to him one who was deaf and had an impediment in his speech.
+
+1215
+00:48:26,520 --> 00:48:28,540
+They begged him to lay his hand on him.
+
+1216
+00:48:29,140 --> 00:48:33,420
+He took him aside from the multitude privately and put his fingers into his ears;
+
+1217
+00:48:33,420 --> 00:48:35,620
+and he spat and touched his tongue.
+
+1218
+00:48:36,320 --> 00:48:37,100
+Looking up to heaven,
+
+1219
+00:48:37,260 --> 00:48:38,060
+he sighed,
+
+1220
+00:48:38,060 --> 00:48:38,780
+and said to him,
+
+1221
+00:48:39,580 --> 00:48:40,760
+“Ephphatha!” that is,
+
+1222
+00:48:41,100 --> 00:48:41,760
+“Be opened!”
+
+1223
+00:48:42,420 --> 00:48:44,240
+Immediately his ears were opened,
+
+1224
+00:48:44,240 --> 00:48:46,600
+and the impediment of his tongue was released,
+
+1225
+00:48:46,600 --> 00:48:48,240
+and he spoke clearly.
+
+1226
+00:48:48,940 --> 00:48:51,200
+He commanded them that they should tell no one,
+
+1227
+00:48:51,520 --> 00:48:53,100
+but the more he commanded them,
+
+1228
+00:48:53,320 --> 00:48:55,940
+so much the more widely they proclaimed it.
+
+1229
+00:48:56,200 --> 00:49:00,780
+They were astonished beyond measure, saying, “He has done all things well.
+
+1230
+00:49:00,780 --> 00:49:03,760
+He makes even the deaf hear and the mute speak!”
+
+1231
+00:49:04,640 --> 00:49:05,320
+In those days,
+
+1232
+00:49:05,680 --> 00:49:07,480
+when there was a very great multitude,
+
+1233
+00:49:07,480 --> 00:49:08,960
+and they had nothing to eat,
+
+1234
+00:49:09,520 --> 00:49:12,100
+Jesus called his disciples to himself and said to them,
+
+1235
+00:49:12,500 --> 00:49:14,220
+“I have compassion on the multitude,
+
+1236
+00:49:14,220 --> 00:49:18,200
+because they have stayed with me now three days and have nothing to eat.
+
+1237
+00:49:18,800 --> 00:49:20,780
+If I send them away fasting to their home,
+
+1238
+00:49:21,160 --> 00:49:22,360
+they will faint on the way,
+
+1239
+00:49:22,840 --> 00:49:24,480
+for some of them have come a long way.”
+
+1240
+00:49:25,080 --> 00:49:26,300
+His disciples answered him,
+
+1241
+00:49:26,300 --> 00:49:30,820
+“From where could one satisfy these people with bread here in a deserted place?”
+
+1242
+00:49:31,360 --> 00:49:34,680
+He asked them, “How many loaves do you have?” They said, “Seven.”
+
+1243
+00:49:35,360 --> 00:49:37,700
+He commanded the multitude to sit down on the ground,
+
+1244
+00:49:37,700 --> 00:49:39,340
+and he took the seven loaves.
+
+1245
+00:49:39,780 --> 00:49:40,520
+Having given thanks,
+
+1246
+00:49:40,840 --> 00:49:43,500
+he broke them and gave them to his disciples to serve,
+
+1247
+00:49:43,500 --> 00:49:45,100
+and they served the multitude.
+
+1248
+00:49:45,580 --> 00:49:47,460
+They also had a few small fish.
+
+1249
+00:49:48,040 --> 00:49:50,540
+Having blessed them, he said to serve these also.
+
+1250
+00:49:51,120 --> 00:49:52,380
+They ate and were filled.
+
+1251
+00:49:52,800 --> 00:49:56,160
+They took up seven baskets of broken pieces that were left over.
+
+1252
+00:49:56,700 --> 00:49:58,920
+Those who had eaten were about four thousand.
+
+1253
+00:49:59,440 --> 00:50:00,380
+Then he sent them away.
+
+1254
+00:50:01,020 --> 00:50:05,920
+Immediately he entered into the boat with his disciples and came into the region of Dalmanutha.
+
+1255
+00:50:06,300 --> 00:50:08,820
+The Pharisees came out and began to question him,
+
+1256
+00:50:09,240 --> 00:50:12,200
+seeking from him a sign from heaven and testing him.
+
+1257
+00:50:12,400 --> 00:50:14,660
+He sighed deeply in his spirit and said,
+
+1258
+00:50:15,160 --> 00:50:17,140
+“Why does this generation seek a sign?
+
+1259
+00:50:17,700 --> 00:50:21,300
+Most certainly I tell you, no sign will be given to this generation.”
+
+1260
+00:50:21,880 --> 00:50:22,600
+He left them,
+
+1261
+00:50:22,840 --> 00:50:24,360
+and again entering into the boat,
+
+1262
+00:50:24,360 --> 00:50:25,840
+departed to the other side.
+
+1263
+00:50:26,400 --> 00:50:27,680
+They forgot to take bread;
+
+1264
+00:50:28,080 --> 00:50:30,800
+and they didn’t have more than one loaf in the boat with them.
+
+1265
+00:50:31,420 --> 00:50:32,080
+He warned them,
+
+1266
+00:50:32,360 --> 00:50:32,960
+saying,
+
+1267
+00:50:33,080 --> 00:50:33,680
+“Take heed:
+
+1268
+00:50:33,880 --> 00:50:37,280
+beware of the yeast of the Pharisees and the yeast of Herod.”
+
+1269
+00:50:37,960 --> 00:50:41,120
+They reasoned with one another, saying, “It’s because we have no bread.”
+
+1270
+00:50:41,820 --> 00:50:42,420
+Jesus,
+
+1271
+00:50:42,620 --> 00:50:43,240
+perceiving it,
+
+1272
+00:50:43,420 --> 00:50:44,020
+said to them,
+
+1273
+00:50:44,240 --> 00:50:46,760
+“Why do you reason that it’s because you have no bread?
+
+1274
+00:50:47,380 --> 00:50:49,280
+Don’t you perceive yet or understand?
+
+1275
+00:50:49,840 --> 00:50:51,180
+Is your heart still hardened?
+
+1276
+00:50:51,740 --> 00:50:53,200
+Having eyes, don’t you see?
+
+1277
+00:50:53,780 --> 00:50:55,100
+Having ears, don’t you hear?
+
+1278
+00:50:55,760 --> 00:50:56,560
+Don’t you remember?
+
+1279
+00:50:57,180 --> 00:50:59,760
+When I broke the five loaves among the five thousand,
+
+1280
+00:51:00,180 --> 00:51:03,920
+how many baskets full of broken pieces did you take up?” They told him,
+
+1281
+00:51:04,580 --> 00:51:05,180
+“Twelve.”
+
+1282
+00:51:05,240 --> 00:51:07,480
+“When the seven loaves fed the four thousand,
+
+1283
+00:51:07,940 --> 00:51:11,600
+how many baskets full of broken pieces did you take up?” They told him,
+
+1284
+00:51:11,600 --> 00:51:12,200
+“Seven.”
+
+1285
+00:51:12,540 --> 00:51:15,040
+He asked them, “Don’t you understand yet?”
+
+1286
+00:51:15,620 --> 00:51:17,040
+He came to Bethsaida.
+
+1287
+00:51:17,280 --> 00:51:20,440
+They brought a blind man to him and begged him to touch him.
+
+1288
+00:51:20,620 --> 00:51:22,540
+He took hold of the blind man by the hand,
+
+1289
+00:51:22,540 --> 00:51:24,080
+and brought him out of the village.
+
+1290
+00:51:24,580 --> 00:51:26,060
+When he had spat on his eyes,
+
+1291
+00:51:26,060 --> 00:51:27,500
+and laid his hands on him,
+
+1292
+00:51:27,940 --> 00:51:29,580
+he asked him if he saw anything.
+
+1293
+00:51:30,280 --> 00:51:30,920
+He looked up,
+
+1294
+00:51:30,920 --> 00:51:31,520
+and said,
+
+1295
+00:51:31,740 --> 00:51:32,480
+“I see men,
+
+1296
+00:51:32,860 --> 00:51:34,860
+but I see them like walking trees.”
+
+1297
+00:51:35,720 --> 00:51:37,760
+Then again he laid his hands on his eyes.
+
+1298
+00:51:38,220 --> 00:51:42,240
+He looked intently, and was restored, and saw everyone clearly.
+
+1299
+00:51:42,780 --> 00:51:44,300
+He sent him away to his house,
+
+1300
+00:51:44,620 --> 00:51:45,220
+saying,
+
+1301
+00:51:45,500 --> 00:51:46,720
+“Don’t enter into the village,
+
+1302
+00:51:46,980 --> 00:51:48,760
+nor tell anyone in the village.”
+
+1303
+00:51:49,420 --> 00:51:53,620
+Jesus went out, with his disciples, into the villages of Caesarea Philippi.
+
+1304
+00:51:54,140 --> 00:51:55,860
+On the way he asked his disciples,
+
+1305
+00:51:56,600 --> 00:51:58,120
+“Who do men say that I am?”
+
+1306
+00:51:58,620 --> 00:51:59,240
+They told him,
+
+1307
+00:51:59,560 --> 00:52:00,580
+“John the Baptizer,
+
+1308
+00:52:00,580 --> 00:52:02,080
+and others say Elijah,
+
+1309
+00:52:02,740 --> 00:52:03,340
+but others,
+
+1310
+00:52:03,680 --> 00:52:04,360
+one of the prophets.”
+
+1311
+00:52:05,000 --> 00:52:05,640
+He said to them,
+
+1312
+00:52:05,900 --> 00:52:09,120
+“But who do you say that I am?” Peter answered,
+
+1313
+00:52:09,740 --> 00:52:10,760
+“You are the Christ.”
+
+1314
+00:52:11,400 --> 00:52:14,420
+He commanded them that they should tell no one about him.
+
+1315
+00:52:14,960 --> 00:52:18,760
+He began to teach them that the Son of Man must suffer many things,
+
+1316
+00:52:18,760 --> 00:52:20,740
+and be rejected by the elders,
+
+1317
+00:52:21,100 --> 00:52:21,940
+the chief priests,
+
+1318
+00:52:21,940 --> 00:52:22,820
+and the scribes,
+
+1319
+00:52:23,160 --> 00:52:23,920
+and be killed,
+
+1320
+00:52:24,380 --> 00:52:26,120
+and after three days rise again.
+
+1321
+00:52:26,740 --> 00:52:28,000
+He spoke to them openly.
+
+1322
+00:52:28,680 --> 00:52:30,800
+Peter took him and began to rebuke him.
+
+1323
+00:52:31,200 --> 00:52:31,800
+But he,
+
+1324
+00:52:31,900 --> 00:52:33,780
+turning around and seeing his disciples,
+
+1325
+00:52:34,140 --> 00:52:35,000
+rebuked Peter,
+
+1326
+00:52:35,000 --> 00:52:35,760
+and said,
+
+1327
+00:52:36,140 --> 00:52:37,280
+“Get behind me,
+
+1328
+00:52:37,420 --> 00:52:38,020
+Satan!
+
+1329
+00:52:38,100 --> 00:52:40,320
+For you have in mind not the things of God,
+
+1330
+00:52:40,680 --> 00:52:41,660
+but the things of men.”
+
+1331
+00:52:42,380 --> 00:52:45,660
+He called the multitude to himself with his disciples and said to them,
+
+1332
+00:52:46,200 --> 00:52:47,580
+“Whoever wants to come after me,
+
+1333
+00:52:47,940 --> 00:52:48,940
+let him deny himself,
+
+1334
+00:52:48,940 --> 00:52:50,280
+and take up his cross,
+
+1335
+00:52:50,280 --> 00:52:51,400
+and follow me.
+
+1336
+00:52:51,880 --> 00:52:54,640
+For whoever wants to save his life will lose it;
+
+1337
+00:52:55,020 --> 00:52:59,820
+and whoever will lose his life for my sake and the sake of the Gospel will save it.
+
+1338
+00:52:59,820 --> 00:53:04,740
+For what does it profit a man to gain the whole world and forfeit his life?
+
+1339
+00:53:05,360 --> 00:53:07,920
+For what will a man give in exchange for his life?
+
+1340
+00:53:08,400 --> 00:53:13,880
+For whoever will be ashamed of me and of my words in this adulterous and sinful generation,
+
+1341
+00:53:14,460 --> 00:53:20,380
+the Son of Man also will be ashamed of him when he comes in his Father’s glory with the holy angels.”
+
+1342
+00:53:21,040 --> 00:53:22,140
+He said to them,
+
+1343
+00:53:22,620 --> 00:53:23,860
+“Most certainly I tell you,
+
+1344
+00:53:24,160 --> 00:53:29,840
+there are some standing here who will in no way taste death until they see God’s Kingdom come with power.”
+
+1345
+00:53:30,640 --> 00:53:33,120
+After six days Jesus took with him Peter,
+
+1346
+00:53:33,440 --> 00:53:34,040
+James,
+
+1347
+00:53:33,800 --> 00:53:34,400
+and John,
+
+1348
+00:53:34,120 --> 00:53:38,080
+and brought them up onto a high mountain privately by themselves,
+
+1349
+00:53:38,620 --> 00:53:41,620
+and he was changed into another form in front of them.
+
+1350
+00:53:42,180 --> 00:53:43,760
+His clothing became glistening,
+
+1351
+00:53:44,160 --> 00:53:45,260
+exceedingly white,
+
+1352
+00:53:45,460 --> 00:53:46,060
+like snow,
+
+1353
+00:53:46,440 --> 00:53:49,340
+such as no launderer on earth can whiten them.
+
+1354
+00:53:49,980 --> 00:53:53,880
+Elijah and Moses appeared to them, and they were talking with Jesus.
+
+1355
+00:53:54,680 --> 00:53:58,360
+Peter answered Jesus, “Rabbi, it is good for us to be here.
+
+1356
+00:53:58,820 --> 00:53:59,760
+Let’s make three tents:
+
+1357
+00:54:00,080 --> 00:54:00,680
+one for you,
+
+1358
+00:54:00,840 --> 00:54:01,440
+one for Moses,
+
+1359
+00:54:01,720 --> 00:54:02,520
+and one for Elijah.”
+
+1360
+00:54:03,320 --> 00:54:06,160
+For he didn’t know what to say, for they were very afraid.
+
+1361
+00:54:06,960 --> 00:54:07,780
+A cloud came,
+
+1362
+00:54:07,780 --> 00:54:09,060
+overshadowing them,
+
+1363
+00:54:09,460 --> 00:54:11,040
+and a voice came out of the cloud,
+
+1364
+00:54:11,640 --> 00:54:13,240
+“This is my beloved Son.
+
+1365
+00:54:13,600 --> 00:54:14,360
+Listen to him.”
+
+1366
+00:54:14,940 --> 00:54:16,100
+Suddenly looking around,
+
+1367
+00:54:16,580 --> 00:54:18,370
+they saw no one with them any more,
+
+1368
+00:54:18,240 --> 00:54:19,700
+except Jesus only.
+
+1369
+00:54:20,500 --> 00:54:22,080
+As they were coming down from the mountain,
+
+1370
+00:54:22,520 --> 00:54:25,920
+he commanded them that they should tell no one what things they had seen,
+
+1371
+00:54:25,920 --> 00:54:29,120
+until after the Son of Man had risen from the dead.
+
+1372
+00:54:29,660 --> 00:54:31,560
+They kept this saying to themselves,
+
+1373
+00:54:32,140 --> 00:54:34,920
+questioning what the “rising from the dead” meant.
+
+1374
+00:54:35,260 --> 00:54:35,920
+They asked him,
+
+1375
+00:54:36,060 --> 00:54:36,660
+saying,
+
+1376
+00:54:36,720 --> 00:54:39,580
+“Why do the scribes say that Elijah must come first?”
+
+1377
+00:54:39,580 --> 00:54:44,380
+He said to them, “Elijah indeed comes first, and restores all things.
+
+1378
+00:54:45,120 --> 00:54:46,820
+How is it written about the Son of Man,
+
+1379
+00:54:46,820 --> 00:54:49,800
+that he should suffer many things and be despised?
+
+1380
+00:54:50,360 --> 00:54:52,340
+But I tell you that Elijah has come,
+
+1381
+00:54:52,340 --> 00:54:55,480
+and they have also done to him whatever they wanted to,
+
+1382
+00:54:55,900 --> 00:54:57,360
+even as it is written about him.”
+
+1383
+00:54:58,100 --> 00:54:59,080
+Coming to the disciples,
+
+1384
+00:54:59,520 --> 00:55:01,560
+he saw a great multitude around them,
+
+1385
+00:55:01,720 --> 00:55:03,160
+and scribes questioning them.
+
+1386
+00:55:03,820 --> 00:55:05,400
+Immediately all the multitude,
+
+1387
+00:55:05,480 --> 00:55:06,260
+when they saw him,
+
+1388
+00:55:06,500 --> 00:55:07,660
+were greatly amazed,
+
+1389
+00:55:08,020 --> 00:55:09,000
+and running to him,
+
+1390
+00:55:09,280 --> 00:55:09,880
+greeted him.
+
+1391
+00:55:10,320 --> 00:55:12,880
+He asked the scribes, “What are you asking them?”
+
+1392
+00:55:13,480 --> 00:55:14,700
+One of the multitude answered,
+
+1393
+00:55:15,400 --> 00:55:16,000
+“Teacher,
+
+1394
+00:55:16,020 --> 00:55:17,160
+I brought to you my son,
+
+1395
+00:55:17,320 --> 00:55:18,440
+who has a mute spirit;
+
+1396
+00:55:18,940 --> 00:55:20,440
+and wherever it seizes him,
+
+1397
+00:55:20,720 --> 00:55:21,820
+it throws him down;
+
+1398
+00:55:21,980 --> 00:55:23,320
+and he foams at the mouth,
+
+1399
+00:55:23,620 --> 00:55:24,340
+grinds his teeth,
+
+1400
+00:55:24,740 --> 00:55:25,600
+and becomes rigid.
+
+1401
+00:55:26,180 --> 00:55:29,360
+I asked your disciples to cast it out, and they weren’t able.”
+
+1402
+00:55:29,900 --> 00:55:34,840
+He answered him, “Unbelieving generation, how long shall I be with you?
+
+1403
+00:55:35,200 --> 00:55:36,680
+How long shall I bear with you?
+
+1404
+00:55:37,180 --> 00:55:37,880
+Bring him to me.”
+
+1405
+00:55:38,520 --> 00:55:39,440
+They brought him to him,
+
+1406
+00:55:39,760 --> 00:55:40,840
+and when he saw him,
+
+1407
+00:55:41,020 --> 00:55:44,400
+immediately the spirit convulsed him and he fell on the ground,
+
+1408
+00:55:44,760 --> 00:55:46,400
+wallowing and foaming at the mouth.
+
+1409
+00:55:46,700 --> 00:55:47,420
+He asked his father,
+
+1410
+00:55:47,900 --> 00:55:51,140
+“How long has it been since this has been happening to him?” He said,
+
+1411
+00:55:51,600 --> 00:55:52,220
+“From childhood.
+
+1412
+00:55:52,760 --> 00:55:56,920
+Often it has cast him both into the fire and into the water to destroy him.
+
+1413
+00:55:57,320 --> 00:56:00,980
+But if you can do anything, have compassion on us and help us.”
+
+1414
+00:56:01,640 --> 00:56:02,520
+Jesus said to him,
+
+1415
+00:56:02,920 --> 00:56:03,740
+“If you can believe,
+
+1416
+00:56:03,740 --> 00:56:06,400
+all things are possible to him who believes.”
+
+1417
+00:56:07,200 --> 00:56:10,960
+Immediately the father of the child cried out with tears, “I believe.
+
+1418
+00:56:11,400 --> 00:56:12,740
+Help my unbelief!”
+
+1419
+00:56:13,140 --> 00:56:16,000
+When Jesus saw that a multitude came running together,
+
+1420
+00:56:16,420 --> 00:56:17,940
+he rebuked the unclean spirit,
+
+1421
+00:56:18,200 --> 00:56:18,800
+saying to him,
+
+1422
+00:56:19,040 --> 00:56:20,680
+“You mute and deaf spirit,
+
+1423
+00:56:21,040 --> 00:56:21,840
+I command you,
+
+1424
+00:56:22,140 --> 00:56:22,760
+come out of him,
+
+1425
+00:56:23,080 --> 00:56:24,480
+and never enter him again!”
+
+1426
+00:56:25,100 --> 00:56:28,900
+After crying out and convulsing him greatly, it came out of him.
+
+1427
+00:56:29,460 --> 00:56:30,800
+The boy became like one dead,
+
+1428
+00:56:31,300 --> 00:56:32,760
+so much that most of them said,
+
+1429
+00:56:32,760 --> 00:56:33,920
+“He is dead.”
+
+1430
+00:56:34,460 --> 00:56:36,800
+But Jesus took him by the hand and raised him up;
+
+1431
+00:56:37,180 --> 00:56:37,780
+and he arose.
+
+1432
+00:56:38,580 --> 00:56:39,760
+When he had come into the house,
+
+1433
+00:56:40,060 --> 00:56:41,480
+his disciples asked him privately,
+
+1434
+00:56:42,080 --> 00:56:43,760
+“Why couldn’t we cast it out?”
+
+1435
+00:56:44,280 --> 00:56:44,880
+He said to them,
+
+1436
+00:56:45,340 --> 00:56:48,980
+“This kind can come out by nothing but by prayer and fasting.”
+
+1437
+00:56:49,680 --> 00:56:52,040
+They went out from there and passed through Galilee.
+
+1438
+00:56:52,040 --> 00:56:53,780
+He didn’t want anyone to know it,
+
+1439
+00:56:53,900 --> 00:56:55,440
+for he was teaching his disciples,
+
+1440
+00:56:55,440 --> 00:56:56,260
+and said to them,
+
+1441
+00:56:56,720 --> 00:57:00,120
+“The Son of Man is being handed over to the hands of men,
+
+1442
+00:57:00,520 --> 00:57:01,520
+and they will kill him;
+
+1443
+00:57:02,020 --> 00:57:03,020
+and when he is killed,
+
+1444
+00:57:03,400 --> 00:57:05,500
+on the third day he will rise again.”
+
+1445
+00:57:06,140 --> 00:57:10,060
+But they didn’t understand the saying, and were afraid to ask him.
+
+1446
+00:57:10,640 --> 00:57:11,990
+He came to Capernaum,
+
+1447
+00:57:12,280 --> 00:57:14,240
+and when he was in the house he asked them,
+
+1448
+00:57:14,800 --> 00:57:17,240
+“What were you arguing among yourselves on the way?”
+
+1449
+00:57:17,240 --> 00:57:19,080
+But they were silent,
+
+1450
+00:57:19,440 --> 00:57:23,400
+for they had disputed with one another on the way about who was the greatest.
+
+1451
+00:57:24,100 --> 00:57:26,020
+He sat down and called the twelve;
+
+1452
+00:57:26,500 --> 00:57:27,140
+and he said to them,
+
+1453
+00:57:27,620 --> 00:57:29,680
+“If any man wants to be first,
+
+1454
+00:57:30,300 --> 00:57:31,740
+he shall be last of all,
+
+1455
+00:57:31,740 --> 00:57:33,140
+and servant of all.”
+
+1456
+00:57:33,740 --> 00:57:36,720
+He took a little child and set him in the middle of them.
+
+1457
+00:57:37,260 --> 00:57:39,140
+Taking him in his arms, he said to them,
+
+1458
+00:57:39,580 --> 00:57:44,440
+“Whoever receives one such little child in my name receives me;
+
+1459
+00:57:44,700 --> 00:57:46,280
+and whoever receives me,
+
+1460
+00:57:46,280 --> 00:57:47,700
+doesn’t receive me,
+
+1461
+00:57:48,140 --> 00:57:49,520
+but him who sent me.”
+
+1462
+00:57:50,120 --> 00:57:51,120
+John said to him,
+
+1463
+00:57:51,700 --> 00:57:52,300
+“Teacher,
+
+1464
+00:57:52,420 --> 00:57:56,340
+we saw someone who doesn’t follow us casting out demons in your name;
+
+1465
+00:57:56,780 --> 00:57:58,040
+and we forbade him,
+
+1466
+00:57:58,040 --> 00:57:59,860
+because he doesn’t follow us.”
+
+1467
+00:58:00,300 --> 00:58:01,360
+But Jesus said,
+
+1468
+00:58:01,760 --> 00:58:02,820
+“Don’t forbid him,
+
+1469
+00:58:03,220 --> 00:58:09,460
+for there is no one who will do a mighty work in my name and be able quickly to speak evil of me.
+
+1470
+00:58:09,460 --> 00:58:12,420
+For whoever is not against us is on our side.
+
+1471
+00:58:12,820 --> 00:58:17,000
+For whoever will give you a cup of water to drink in my name because you are Christ’s,
+
+1472
+00:58:17,240 --> 00:58:18,720
+most certainly I tell you,
+
+1473
+00:58:19,040 --> 00:58:20,980
+he will in no way lose his reward.
+
+1474
+00:58:21,720 --> 00:58:25,080
+“Whoever will cause one of these little ones who believe in me to stumble,
+
+1475
+00:58:25,560 --> 00:58:29,880
+it would be better for him if he were thrown into the sea with a millstone hung around his neck.
+
+1476
+00:58:30,540 --> 00:58:33,040
+If your hand causes you to stumble, cut it off.
+
+1477
+00:58:33,580 --> 00:58:36,360
+It is better for you to enter into life maimed,
+
+1478
+00:58:36,360 --> 00:58:39,280
+rather than having your two hands to go into Gehenna,
+
+1479
+00:58:39,280 --> 00:58:41,240
+into the unquenchable fire,
+
+1480
+00:58:41,720 --> 00:58:45,020
+‘where their worm doesn’t die, and the fire is not quenched.’
+
+1481
+00:58:45,320 --> 00:58:48,080
+If your foot causes you to stumble, cut it off.
+
+1482
+00:58:48,700 --> 00:58:51,420
+It is better for you to enter into life lame,
+
+1483
+00:58:51,420 --> 00:58:55,200
+rather than having your two feet to be cast into Gehenna,
+
+1484
+00:58:55,200 --> 00:58:57,760
+into the fire that will never be quenched—
+
+1485
+00:58:58,060 --> 00:59:01,720
+‘where their worm doesn’t die, and the fire is not quenched.’
+
+1486
+00:59:02,180 --> 00:59:05,080
+If your eye causes you to stumble, throw it out.
+
+1487
+00:59:05,080 --> 00:59:08,820
+It is better for you to enter into God’s Kingdom with one eye,
+
+1488
+00:59:08,820 --> 00:59:12,940
+rather than having two eyes to be cast into the Gehenna of fire,
+
+1489
+00:59:13,380 --> 00:59:16,740
+‘where their worm doesn’t die, and the fire is not quenched.’
+
+1490
+00:59:17,140 --> 00:59:19,420
+For everyone will be salted with fire,
+
+1491
+00:59:19,420 --> 00:59:22,260
+and every sacrifice will be seasoned with salt.
+
+1492
+00:59:22,860 --> 00:59:23,700
+Salt is good,
+
+1493
+00:59:23,980 --> 00:59:26,320
+but if the salt has lost its saltiness,
+
+1494
+00:59:26,900 --> 00:59:28,280
+with what will you season it?
+
+1495
+00:59:28,760 --> 00:59:32,120
+Have salt in yourselves, and be at peace with one another.”
+
+1496
+00:59:32,760 --> 00:59:37,260
+He arose from there and came into the borders of Judea and beyond the Jordan.
+
+1497
+00:59:37,900 --> 00:59:39,540
+Multitudes came together to him again.
+
+1498
+00:59:40,000 --> 00:59:42,520
+As he usually did, he was again teaching them.
+
+1499
+00:59:43,100 --> 00:59:44,920
+Pharisees came to him testing him,
+
+1500
+00:59:45,040 --> 00:59:45,860
+and asked him,
+
+1501
+00:59:46,300 --> 00:59:48,860
+“Is it lawful for a man to divorce his wife?”
+
+1502
+00:59:49,420 --> 00:59:51,640
+He answered, “What did Moses command you?”
+
+1503
+00:59:52,140 --> 00:59:52,740
+They said,
+
+1504
+00:59:52,900 --> 00:59:55,620
+“Moses allowed a certificate of divorce to be written,
+
+1505
+00:59:55,620 --> 00:59:56,660
+and to divorce her.”
+
+1506
+00:59:57,240 --> 00:59:58,180
+But Jesus said to them,
+
+1507
+00:59:58,700 --> 00:59:59,980
+“For your hardness of heart,
+
+1508
+01:00:00,000 --> 01:00:01,780
+he wrote you this commandment.
+
+1509
+01:00:02,120 --> 01:00:06,240
+But from the beginning of the creation, God made them male and female.
+
+1510
+01:00:06,700 --> 01:00:09,360
+For this cause a man will leave his father and mother,
+
+1511
+01:00:09,360 --> 01:00:10,900
+and will join to his wife,
+
+1512
+01:00:11,320 --> 01:00:13,120
+and the two will become one flesh,
+
+1513
+01:00:13,540 --> 01:00:15,140
+so that they are no longer two,
+
+1514
+01:00:15,360 --> 01:00:16,280
+but one flesh.
+
+1515
+01:00:16,760 --> 01:00:20,360
+What therefore God has joined together, let no man separate.”
+
+1516
+01:00:20,940 --> 01:00:24,460
+In the house, his disciples asked him again about the same matter.
+
+1517
+01:00:24,460 --> 01:00:25,460
+He said to them,
+
+1518
+01:00:26,060 --> 01:00:30,440
+“Whoever divorces his wife and marries another commits adultery against her.
+
+1519
+01:00:30,760 --> 01:00:35,620
+If a woman herself divorces her husband and marries another, she commits adultery.”
+
+1520
+01:00:36,220 --> 01:00:37,960
+They were bringing to him little children,
+
+1521
+01:00:37,960 --> 01:00:39,160
+that he should touch them,
+
+1522
+01:00:39,540 --> 01:00:42,160
+but the disciples rebuked those who were bringing them.
+
+1523
+01:00:42,440 --> 01:00:43,500
+But when Jesus saw it,
+
+1524
+01:00:43,560 --> 01:00:46,000
+he was moved with indignation and said to them,
+
+1525
+01:00:46,440 --> 01:00:48,280
+“Allow the little children to come to me!
+
+1526
+01:00:48,720 --> 01:00:52,180
+Don’t forbid them, for God’s Kingdom belongs to such as these.
+
+1527
+01:00:52,180 --> 01:00:54,020
+Most certainly I tell you,
+
+1528
+01:00:54,360 --> 01:00:57,360
+whoever will not receive God’s Kingdom like a little child,
+
+1529
+01:00:57,660 --> 01:00:59,760
+he will in no way enter into it.”
+
+1530
+01:01:00,260 --> 01:01:02,160
+He took them in his arms and blessed them,
+
+1531
+01:01:02,600 --> 01:01:03,780
+laying his hands on them.
+
+1532
+01:01:04,360 --> 01:01:05,820
+As he was going out into the way,
+
+1533
+01:01:06,260 --> 01:01:07,240
+one ran to him,
+
+1534
+01:01:07,600 --> 01:01:08,360
+knelt before him,
+
+1535
+01:01:08,660 --> 01:01:09,260
+and asked him,
+
+1536
+01:01:09,740 --> 01:01:10,340
+“Good Teacher,
+
+1537
+01:01:10,860 --> 01:01:13,540
+what shall I do that I may inherit eternal life?”
+
+1538
+01:01:14,140 --> 01:01:16,560
+Jesus said to him, “Why do you call me good?
+
+1539
+01:01:17,100 --> 01:01:19,070
+No one is good except one—God.
+
+1540
+01:01:19,600 --> 01:01:20,700
+You know the commandments:
+
+1541
+01:01:21,380 --> 01:01:29,160
+‘Do not murder,’ ‘Do not commit adultery,’ ‘Do not steal,’ ‘Do not give false testimony,’ ‘Do not defraud,’ ‘Honor your father and mother.’”
+
+1542
+01:01:29,740 --> 01:01:30,500
+He said to him,
+
+1543
+01:01:30,840 --> 01:01:31,440
+“Teacher,
+
+1544
+01:01:31,620 --> 01:01:33,940
+I have observed all these things from my youth.”
+
+1545
+01:01:34,600 --> 01:01:36,300
+Jesus looking at him loved him,
+
+1546
+01:01:36,300 --> 01:01:37,160
+and said to him,
+
+1547
+01:01:37,640 --> 01:01:38,640
+“One thing you lack.
+
+1548
+01:01:39,160 --> 01:01:39,760
+Go,
+
+1549
+01:01:39,820 --> 01:01:41,860
+sell whatever you have and give to the poor,
+
+1550
+01:01:41,860 --> 01:01:43,700
+and you will have treasure in heaven;
+
+1551
+01:01:44,140 --> 01:01:44,740
+and come,
+
+1552
+01:01:44,800 --> 01:01:45,500
+follow me,
+
+1553
+01:01:45,740 --> 01:01:46,560
+taking up the cross.”
+
+1554
+01:01:46,560 --> 01:01:49,020
+But his face fell at that saying,
+
+1555
+01:01:49,600 --> 01:01:50,820
+and he went away sorrowful,
+
+1556
+01:01:50,820 --> 01:01:53,200
+for he was one who had great possessions.
+
+1557
+01:01:53,760 --> 01:01:55,780
+Jesus looked around and said to his disciples,
+
+1558
+01:01:56,440 --> 01:02:00,200
+“How difficult it is for those who have riches to enter into God’s Kingdom!”
+
+1559
+01:02:00,760 --> 01:02:02,960
+The disciples were amazed at his words.
+
+1560
+01:02:03,360 --> 01:02:04,620
+But Jesus answered again,
+
+1561
+01:02:05,280 --> 01:02:05,880
+“Children,
+
+1562
+01:02:05,920 --> 01:02:10,120
+how hard it is for those who trust in riches to enter into God’s Kingdom!
+
+1563
+01:02:10,720 --> 01:02:16,540
+It is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”
+
+1564
+01:02:17,020 --> 01:02:21,660
+They were exceedingly astonished, saying to him, “Then who can be saved?”
+
+1565
+01:02:22,240 --> 01:02:22,840
+Jesus,
+
+1566
+01:02:22,620 --> 01:02:23,500
+looking at them,
+
+1567
+01:02:23,500 --> 01:02:24,100
+said,
+
+1568
+01:02:24,340 --> 01:02:25,980
+“With men it is impossible,
+
+1569
+01:02:26,320 --> 01:02:27,340
+but not with God,
+
+1570
+01:02:27,760 --> 01:02:29,740
+for all things are possible with God.”
+
+1571
+01:02:30,460 --> 01:02:31,760
+Peter began to tell him,
+
+1572
+01:02:32,180 --> 01:02:32,780
+“Behold,
+
+1573
+01:02:32,780 --> 01:02:34,840
+we have left all and have followed you.”
+
+1574
+01:02:35,340 --> 01:02:36,060
+Jesus said,
+
+1575
+01:02:36,380 --> 01:02:37,880
+“Most certainly I tell you,
+
+1576
+01:02:38,180 --> 01:02:40,020
+there is no one who has left house,
+
+1577
+01:02:40,020 --> 01:02:40,760
+or brothers,
+
+1578
+01:02:40,760 --> 01:02:41,580
+or sisters,
+
+1579
+01:02:41,580 --> 01:02:42,480
+or father,
+
+1580
+01:02:42,480 --> 01:02:43,260
+or mother,
+
+1581
+01:02:43,260 --> 01:02:44,000
+or wife,
+
+1582
+01:02:44,000 --> 01:02:44,840
+or children,
+
+1583
+01:02:44,840 --> 01:02:45,520
+or land,
+
+1584
+01:02:45,520 --> 01:02:46,560
+for my sake,
+
+1585
+01:02:46,560 --> 01:02:48,140
+and for the sake of the Gospel,
+
+1586
+01:02:48,540 --> 01:02:52,400
+but he will receive one hundred times more now in this time:
+
+1587
+01:02:52,840 --> 01:02:53,440
+houses,
+
+1588
+01:02:53,680 --> 01:02:54,280
+brothers,
+
+1589
+01:02:54,320 --> 01:02:54,920
+sisters,
+
+1590
+01:02:55,000 --> 01:02:55,600
+mothers,
+
+1591
+01:02:55,640 --> 01:02:56,240
+children,
+
+1592
+01:02:55,960 --> 01:02:56,660
+and land,
+
+1593
+01:02:56,660 --> 01:02:58,220
+with persecutions;
+
+1594
+01:02:58,220 --> 01:03:01,400
+and in the age to come eternal life.
+
+1595
+01:03:01,700 --> 01:03:04,680
+But many who are first will be last, and the last first.”
+
+1596
+01:03:05,280 --> 01:03:06,120
+They were on the way,
+
+1597
+01:03:06,420 --> 01:03:07,400
+going up to Jerusalem;
+
+1598
+01:03:08,000 --> 01:03:09,700
+and Jesus was going in front of them,
+
+1599
+01:03:09,700 --> 01:03:11,020
+and they were amazed;
+
+1600
+01:03:11,020 --> 01:03:13,200
+and those who followed were afraid.
+
+1601
+01:03:13,860 --> 01:03:14,940
+He again took the twelve,
+
+1602
+01:03:14,940 --> 01:03:18,240
+and began to tell them the things that were going to happen to him.
+
+1603
+01:03:18,820 --> 01:03:20,640
+“Behold, we are going up to Jerusalem.
+
+1604
+01:03:21,300 --> 01:03:24,860
+The Son of Man will be delivered to the chief priests and the scribes.
+
+1605
+01:03:25,220 --> 01:03:28,540
+They will condemn him to death, and will deliver him to the Gentiles.
+
+1606
+01:03:29,120 --> 01:03:32,700
+They will mock him, spit on him, scourge him, and kill him.
+
+1607
+01:03:33,260 --> 01:03:35,140
+On the third day he will rise again.”
+
+1608
+01:03:35,980 --> 01:03:36,760
+James and John,
+
+1609
+01:03:37,040 --> 01:03:38,180
+the sons of Zebedee,
+
+1610
+01:03:38,560 --> 01:03:39,240
+came near to him,
+
+1611
+01:03:39,400 --> 01:03:40,000
+saying,
+
+1612
+01:03:39,580 --> 01:03:40,400
+“Teacher,
+
+1613
+01:03:40,680 --> 01:03:43,240
+we want you to do for us whatever we will ask.”
+
+1614
+01:03:43,640 --> 01:03:46,160
+He said to them, “What do you want me to do for you?”
+
+1615
+01:03:46,660 --> 01:03:47,300
+They said to him,
+
+1616
+01:03:47,760 --> 01:03:49,440
+“Grant to us that we may sit,
+
+1617
+01:03:49,607 --> 01:03:52,160
+one at your right hand and one at your left hand,
+
+1618
+01:03:52,160 --> 01:03:53,060
+in your glory.”
+
+1619
+01:03:53,780 --> 01:03:56,740
+But Jesus said to them, “You don’t know what you are asking.
+
+1620
+01:03:57,080 --> 01:03:58,960
+Are you able to drink the cup that I drink,
+
+1621
+01:03:58,960 --> 01:04:02,620
+and to be baptized with the baptism that I am baptized with?”
+
+1622
+01:04:03,180 --> 01:04:04,060
+They said to him,
+
+1623
+01:04:04,480 --> 01:04:06,760
+“We are able.” Jesus said to them,
+
+1624
+01:04:07,380 --> 01:04:09,560
+“You shall indeed drink the cup that I drink,
+
+1625
+01:04:09,840 --> 01:04:13,440
+and you shall be baptized with the baptism that I am baptized with;
+
+1626
+01:04:13,820 --> 01:04:18,000
+but to sit at my right hand and at my left hand is not mine to give,
+
+1627
+01:04:18,500 --> 01:04:20,120
+but for whom it has been prepared.”
+
+1628
+01:04:20,620 --> 01:04:21,980
+When the ten heard it,
+
+1629
+01:04:22,260 --> 01:04:24,900
+they began to be indignant toward James and John.
+
+1630
+01:04:25,780 --> 01:04:27,460
+Jesus summoned them and said to them,
+
+1631
+01:04:27,900 --> 01:04:32,840
+“You know that they who are recognized as rulers over the nations lord it over them,
+
+1632
+01:04:32,840 --> 01:04:35,960
+and their great ones exercise authority over them.
+
+1633
+01:04:36,520 --> 01:04:38,520
+But it shall not be so among you,
+
+1634
+01:04:39,040 --> 01:04:42,380
+but whoever wants to become great among you shall be your servant.
+
+1635
+01:04:42,980 --> 01:04:47,800
+Whoever of you wants to become first among you shall be bondservant of all.
+
+1636
+01:04:48,340 --> 01:04:52,480
+For the Son of Man also came not to be served but to serve,
+
+1637
+01:04:52,860 --> 01:04:55,360
+and to give his life as a ransom for many.”
+
+1638
+01:04:56,120 --> 01:04:57,300
+They came to Jericho.
+
+1639
+01:04:57,300 --> 01:05:01,460
+As he went out from Jericho with his disciples and a great multitude,
+
+1640
+01:05:01,960 --> 01:05:03,350
+the son of Timaeus,
+
+1641
+01:05:03,720 --> 01:05:04,320
+Bartimaeus,
+
+1642
+01:05:04,340 --> 01:05:05,340
+a blind beggar,
+
+1643
+01:05:05,640 --> 01:05:06,660
+was sitting by the road.
+
+1644
+01:05:06,960 --> 01:05:09,240
+When he heard that it was Jesus the Nazarene,
+
+1645
+01:05:09,600 --> 01:05:11,220
+he began to cry out and say,
+
+1646
+01:05:11,760 --> 01:05:12,360
+“Jesus,
+
+1647
+01:05:12,400 --> 01:05:13,280
+you son of David,
+
+1648
+01:05:13,400 --> 01:05:14,480
+have mercy on me!”
+
+1649
+01:05:15,180 --> 01:05:16,200
+Many rebuked him,
+
+1650
+01:05:16,200 --> 01:05:17,460
+that he should be quiet,
+
+1651
+01:05:17,900 --> 01:05:19,480
+but he cried out much more,
+
+1652
+01:05:19,860 --> 01:05:21,000
+“You son of David,
+
+1653
+01:05:21,120 --> 01:05:22,960
+have mercy on me!”
+
+1654
+01:05:22,960 --> 01:05:24,620
+Jesus stood still and said,
+
+1655
+01:05:25,060 --> 01:05:27,640
+“Call him.” They called the blind man,
+
+1656
+01:05:27,880 --> 01:05:28,480
+saying to him,
+
+1657
+01:05:28,900 --> 01:05:29,500
+“Cheer up!
+
+1658
+01:05:29,560 --> 01:05:30,160
+Get up.
+
+1659
+01:05:30,340 --> 01:05:31,320
+He is calling you!”
+
+1660
+01:05:31,860 --> 01:05:35,500
+He, casting away his cloak, sprang up, and came to Jesus.
+
+1661
+01:05:36,240 --> 01:05:37,220
+Jesus asked him,
+
+1662
+01:05:37,660 --> 01:05:41,300
+“What do you want me to do for you?” The blind man said to him,
+
+1663
+01:05:41,940 --> 01:05:42,540
+“Rabboni,
+
+1664
+01:05:42,580 --> 01:05:43,780
+that I may see again.”
+
+1665
+01:05:44,500 --> 01:05:46,460
+Jesus said to him, “Go your way.
+
+1666
+01:05:46,840 --> 01:05:53,100
+Your faith has made you well.” Immediately he received his sight and followed Jesus on the way.
+
+1667
+01:05:53,700 --> 01:05:55,520
+When they came near to Jerusalem,
+
+1668
+01:05:55,860 --> 01:05:57,280
+to Bethsphage and Bethany,
+
+1669
+01:05:57,280 --> 01:05:58,480
+at the Mount of Olives,
+
+1670
+01:05:58,940 --> 01:06:00,080
+he sent two of his disciples
+
+1671
+01:06:00,080 --> 01:06:00,840
+and said to them,
+
+1672
+01:06:01,320 --> 01:06:03,940
+“Go your way into the village that is opposite you.
+
+1673
+01:06:04,560 --> 01:06:06,100
+Immediately as you enter into it,
+
+1674
+01:06:06,380 --> 01:06:08,140
+you will find a young donkey tied,
+
+1675
+01:06:08,140 --> 01:06:09,820
+on which no one has sat.
+
+1676
+01:06:10,400 --> 01:06:11,800
+Untie him and bring him.
+
+1677
+01:06:12,220 --> 01:06:13,460
+If anyone asks you,
+
+1678
+01:06:13,800 --> 01:06:15,580
+‘Why are you doing this?’ say,
+
+1679
+01:06:15,880 --> 01:06:19,380
+‘The Lord needs him;’ and immediately he will send him back here.”
+
+1680
+01:06:19,380 --> 01:06:20,660
+They went away,
+
+1681
+01:06:20,660 --> 01:06:24,560
+and found a young donkey tied at the door outside in the open street,
+
+1682
+01:06:24,560 --> 01:06:25,860
+and they untied him.
+
+1683
+01:06:26,320 --> 01:06:28,040
+Some of those who stood there asked them,
+
+1684
+01:06:28,400 --> 01:06:29,360
+“What are you doing,
+
+1685
+01:06:29,360 --> 01:06:30,880
+untying the young donkey?”
+
+1686
+01:06:31,420 --> 01:06:33,540
+They said to them just as Jesus had said,
+
+1687
+01:06:33,540 --> 01:06:34,760
+and they let them go.
+
+1688
+01:06:35,380 --> 01:06:38,860
+They brought the young donkey to Jesus and threw their garments on it,
+
+1689
+01:06:38,860 --> 01:06:40,500
+and Jesus sat on it.
+
+1690
+01:06:40,980 --> 01:06:42,760
+Many spread their garments on the way,
+
+1691
+01:06:42,760 --> 01:06:47,140
+and others were cutting down branches from the trees and spreading them on the road.
+
+1692
+01:06:47,140 --> 01:06:51,460
+Those who went in front and those who followed cried out, “Hosanna!
+
+1693
+01:06:51,980 --> 01:06:54,540
+Blessed is he who comes in the name of the Lord!
+
+1694
+01:06:55,140 --> 01:06:59,440
+Blessed is the kingdom of our father David that is coming in the name of the Lord!
+
+1695
+01:06:59,820 --> 01:07:01,260
+Hosanna in the highest!”
+
+1696
+01:07:02,100 --> 01:07:04,480
+Jesus entered into the temple in Jerusalem.
+
+1697
+01:07:04,840 --> 01:07:06,480
+When he had looked around at everything,
+
+1698
+01:07:06,880 --> 01:07:07,920
+it being now evening,
+
+1699
+01:07:08,380 --> 01:07:10,390
+he went out to Bethany with the twelve.
+
+1700
+01:07:10,560 --> 01:07:14,020
+The next day, when they had come out from Bethany, he was hungry.
+
+1701
+01:07:14,020 --> 01:07:16,940
+Seeing a fig tree afar off having leaves,
+
+1702
+01:07:17,500 --> 01:07:20,560
+he came to see if perhaps he might find anything on it.
+
+1703
+01:07:20,980 --> 01:07:21,820
+When he came to it,
+
+1704
+01:07:22,060 --> 01:07:23,440
+he found nothing but leaves,
+
+1705
+01:07:23,840 --> 01:07:25,960
+for it was not the season for figs.
+
+1706
+01:07:26,480 --> 01:07:27,380
+Jesus told it,
+
+1707
+01:07:27,820 --> 01:07:32,120
+“May no one ever eat fruit from you again!” and his disciples heard it.
+
+1708
+01:07:32,640 --> 01:07:33,560
+They came to Jerusalem,
+
+1709
+01:07:33,560 --> 01:07:39,880
+and Jesus entered into the temple and began to throw out those who sold and those who bought in the temple,
+
+1710
+01:07:39,880 --> 01:07:44,500
+and overthrew the money changers’ tables and the seats of those who sold the doves.
+
+1711
+01:07:44,840 --> 01:07:48,440
+He would not allow anyone to carry a container through the temple.
+
+1712
+01:07:48,900 --> 01:07:49,500
+He taught,
+
+1713
+01:07:49,680 --> 01:07:50,280
+saying to them,
+
+1714
+01:07:50,660 --> 01:07:51,420
+“Isn’t it written,
+
+1715
+01:07:51,940 --> 01:07:55,320
+‘My house will be called a house of prayer for all the nations’?
+
+1716
+01:07:55,960 --> 01:07:58,180
+But you have made it a den of robbers!”
+
+1717
+01:07:58,880 --> 01:08:00,980
+The chief priests and the scribes heard it,
+
+1718
+01:08:00,980 --> 01:08:03,400
+and sought how they might destroy him.
+
+1719
+01:08:03,760 --> 01:08:07,940
+For they feared him, because all the multitude was astonished at his teaching.
+
+1720
+01:08:07,940 --> 01:08:11,020
+When evening came, he went out of the city.
+
+1721
+01:08:11,640 --> 01:08:12,960
+As they passed by in the morning,
+
+1722
+01:08:13,380 --> 01:08:16,080
+they saw the fig tree withered away from the roots.
+
+1723
+01:08:16,600 --> 01:08:19,280
+Peter, remembering, said to him, “Rabbi, look!
+
+1724
+01:08:19,880 --> 01:08:21,880
+The fig tree which you cursed has withered away.”
+
+1725
+01:08:22,500 --> 01:08:24,840
+Jesus answered them, “Have faith in God.
+
+1726
+01:08:25,380 --> 01:08:26,760
+For most certainly I tell you,
+
+1727
+01:08:27,140 --> 01:08:28,460
+whoever may tell this mountain,
+
+1728
+01:08:28,900 --> 01:08:32,580
+‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart,
+
+1729
+01:08:32,660 --> 01:08:34,700
+but believes that what he says is happening,
+
+1730
+01:08:35,100 --> 01:08:36,820
+he shall have whatever he says.
+
+1731
+01:08:36,820 --> 01:08:38,360
+Therefore I tell you,
+
+1732
+01:08:38,780 --> 01:08:41,460
+all things whatever you pray and ask for,
+
+1733
+01:08:41,920 --> 01:08:43,500
+believe that you have received them,
+
+1734
+01:08:43,500 --> 01:08:45,160
+and you shall have them.
+
+1735
+01:08:45,600 --> 01:08:46,800
+Whenever you stand praying,
+
+1736
+01:08:47,180 --> 01:08:47,780
+forgive,
+
+1737
+01:08:47,640 --> 01:08:49,780
+if you have anything against anyone;
+
+1738
+01:08:50,200 --> 01:08:51,100
+so that your Father,
+
+1739
+01:08:51,100 --> 01:08:51,900
+who is in heaven,
+
+1740
+01:08:52,360 --> 01:08:54,840
+may also forgive you your transgressions.
+
+1741
+01:08:55,300 --> 01:08:56,620
+But if you do not forgive,
+
+1742
+01:08:57,260 --> 01:09:00,360
+neither will your Father in heaven forgive your transgressions.”
+
+1743
+01:09:00,820 --> 01:09:02,420
+They came again to Jerusalem,
+
+1744
+01:09:02,780 --> 01:09:04,320
+and as he was walking in the temple,
+
+1745
+01:09:04,320 --> 01:09:05,520
+the chief priests,
+
+1746
+01:09:05,860 --> 01:09:06,560
+the scribes,
+
+1747
+01:09:06,580 --> 01:09:07,760
+and the elders came to him,
+
+1748
+01:09:08,240 --> 01:09:09,480
+and they began saying to him,
+
+1749
+01:09:09,940 --> 01:09:11,980
+“By what authority do you do these things?
+
+1750
+01:09:12,260 --> 01:09:14,980
+Or who gave you this authority to do these things?”
+
+1751
+01:09:15,520 --> 01:09:18,660
+Jesus said to them, “I will ask you one question.
+
+1752
+01:09:19,040 --> 01:09:19,640
+Answer me,
+
+1753
+01:09:19,760 --> 01:09:22,860
+and I will tell you by what authority I do these things.
+
+1754
+01:09:23,380 --> 01:09:26,880
+The baptism of John—was it from heaven, or from men?
+
+1755
+01:09:27,220 --> 01:09:27,820
+Answer me.”
+
+1756
+01:09:27,720 --> 01:09:29,260
+They reasoned with themselves,
+
+1757
+01:09:29,260 --> 01:09:29,860
+saying,
+
+1758
+01:09:30,420 --> 01:09:31,060
+“If we should say,
+
+1759
+01:09:31,340 --> 01:09:32,860
+‘From heaven;’ he will say,
+
+1760
+01:09:33,280 --> 01:09:34,920
+‘Why then did you not believe him?’
+
+1761
+01:09:35,440 --> 01:09:36,080
+If we should say,
+
+1762
+01:09:36,240 --> 01:09:38,240
+‘From men’”—they feared the people,
+
+1763
+01:09:38,500 --> 01:09:40,940
+for all held John to really be a prophet.
+
+1764
+01:09:41,560 --> 01:09:42,360
+They answered Jesus,
+
+1765
+01:09:42,960 --> 01:09:45,160
+“We don’t know.” Jesus said to them,
+
+1766
+01:09:45,600 --> 01:09:48,680
+“Neither will I tell you by what authority I do these things.”
+
+1767
+01:09:49,700 --> 01:09:51,420
+He began to speak to them in parables.
+
+1768
+01:09:52,160 --> 01:09:53,660
+“A man planted a vineyard,
+
+1769
+01:09:54,040 --> 01:09:55,000
+put a hedge around it,
+
+1770
+01:09:55,000 --> 01:09:56,840
+dug a pit for the wine press,
+
+1771
+01:09:57,120 --> 01:09:57,720
+built a tower,
+
+1772
+01:09:58,320 --> 01:09:59,380
+rented it out to a farmer,
+
+1773
+01:09:59,660 --> 01:10:01,120
+and went into another country.
+
+1774
+01:10:01,700 --> 01:10:02,580
+When it was time,
+
+1775
+01:10:02,900 --> 01:10:07,260
+he sent a servant to the farmer to get from the farmer his share of the fruit of the vineyard.
+
+1776
+01:10:07,840 --> 01:10:10,580
+They took him, beat him, and sent him away empty.
+
+1777
+01:10:11,340 --> 01:10:11,940
+Again,
+
+1778
+01:10:12,040 --> 01:10:13,680
+he sent another servant to them;
+
+1779
+01:10:13,960 --> 01:10:15,520
+and they threw stones at him,
+
+1780
+01:10:15,960 --> 01:10:16,860
+wounded him in the head,
+
+1781
+01:10:17,040 --> 01:10:19,200
+and sent him away shamefully treated.
+
+1782
+01:10:19,800 --> 01:10:21,140
+Again he sent another,
+
+1783
+01:10:21,520 --> 01:10:22,560
+and they killed him,
+
+1784
+01:10:22,780 --> 01:10:23,680
+and many others,
+
+1785
+01:10:24,220 --> 01:10:24,820
+beating some,
+
+1786
+01:10:24,760 --> 01:10:25,760
+and killing some.
+
+1787
+01:10:26,540 --> 01:10:28,050
+Therefore still having one,
+
+1788
+01:10:28,000 --> 01:10:29,160
+his beloved son,
+
+1789
+01:10:29,660 --> 01:10:31,360
+he sent him last to them,
+
+1790
+01:10:31,540 --> 01:10:32,140
+saying,
+
+1791
+01:10:32,240 --> 01:10:33,920
+‘They will respect my son.’
+
+1792
+01:10:34,580 --> 01:10:37,600
+But those farmers said among themselves, ‘This is the heir.
+
+1793
+01:10:37,980 --> 01:10:41,000
+Come, let’s kill him, and the inheritance will be ours.’
+
+1794
+01:10:41,740 --> 01:10:44,740
+They took him, killed him, and cast him out of the vineyard.
+
+1795
+01:10:45,300 --> 01:10:47,760
+What therefore will the lord of the vineyard do?
+
+1796
+01:10:48,360 --> 01:10:50,260
+He will come and destroy the farmers,
+
+1797
+01:10:50,700 --> 01:10:52,240
+and will give the vineyard to others.
+
+1798
+01:10:52,940 --> 01:10:54,580
+Haven’t you even read this Scripture:
+
+1799
+01:10:55,120 --> 01:10:58,840
+‘The stone which the builders rejected was made the head of the corner.
+
+1800
+01:10:59,440 --> 01:11:00,660
+This was from the Lord.
+
+1801
+01:11:01,000 --> 01:11:02,560
+It is marvelous in our eyes’?”
+
+1802
+01:11:03,180 --> 01:11:04,360
+They tried to seize him,
+
+1803
+01:11:04,540 --> 01:11:05,700
+but they feared the multitude;
+
+1804
+01:11:05,700 --> 01:11:08,880
+for they perceived that he spoke the parable against them.
+
+1805
+01:11:09,320 --> 01:11:10,700
+They left him and went away.
+
+1806
+01:11:11,380 --> 01:11:14,380
+They sent some of the Pharisees and the Herodians to him,
+
+1807
+01:11:14,720 --> 01:11:16,280
+that they might trap him with words.
+
+1808
+01:11:16,880 --> 01:11:17,500
+When they had come,
+
+1809
+01:11:17,720 --> 01:11:18,560
+they asked him,
+
+1810
+01:11:19,080 --> 01:11:19,680
+“Teacher,
+
+1811
+01:11:19,720 --> 01:11:20,820
+we know that you are honest,
+
+1812
+01:11:21,000 --> 01:11:22,540
+and don’t defer to anyone;
+
+1813
+01:11:22,540 --> 01:11:24,720
+for you aren’t partial to anyone,
+
+1814
+01:11:24,920 --> 01:11:26,740
+but truly teach the way of God.
+
+1815
+01:11:27,520 --> 01:11:30,500
+Is it lawful to pay taxes to Caesar, or not?
+
+1816
+01:11:31,040 --> 01:11:31,640
+Shall we give,
+
+1817
+01:11:31,620 --> 01:11:34,180
+or shall we not give?” But he,
+
+1818
+01:11:34,500 --> 01:11:35,760
+knowing their hypocrisy,
+
+1819
+01:11:35,980 --> 01:11:36,580
+said to them,
+
+1820
+01:11:36,820 --> 01:11:38,020
+“Why do you test me?
+
+1821
+01:11:38,580 --> 01:11:40,940
+Bring me a denarius, that I may see it.”
+
+1822
+01:11:41,380 --> 01:11:41,980
+They brought it.
+
+1823
+01:11:42,360 --> 01:11:43,000
+He said to them,
+
+1824
+01:11:43,400 --> 01:11:47,040
+“Whose is this image and inscription?” They said to him,
+
+1825
+01:11:47,340 --> 01:11:47,940
+“Caesar’s.”
+
+1826
+01:11:48,300 --> 01:11:49,500
+Jesus answered them,
+
+1827
+01:11:50,060 --> 01:11:52,330
+“Give to Caesar the things that are Caesar’s,
+
+1828
+01:11:52,340 --> 01:11:57,180
+and to God the things that are God’s.” They marveled greatly at him.
+
+1829
+01:11:57,820 --> 01:12:01,680
+Some Sadducees, who say that there is no resurrection, came to him.
+
+1830
+01:12:01,880 --> 01:12:02,940
+They asked him, saying,
+
+1831
+01:12:03,280 --> 01:12:03,880
+“Teacher,
+
+1832
+01:12:04,080 --> 01:12:05,020
+Moses wrote to us,
+
+1833
+01:12:05,240 --> 01:12:08,100
+‘If a man’s brother dies and leaves a wife behind him,
+
+1834
+01:12:08,100 --> 01:12:09,280
+and leaves no children,
+
+1835
+01:12:09,680 --> 01:12:13,740
+that his brother should take his wife and raise up offspring for his brother.’
+
+1836
+01:12:14,260 --> 01:12:15,260
+There were seven brothers.
+
+1837
+01:12:15,740 --> 01:12:18,780
+The first took a wife, and dying left no offspring.
+
+1838
+01:12:19,360 --> 01:12:22,880
+The second took her, and died, leaving no children behind him.
+
+1839
+01:12:23,360 --> 01:12:24,420
+The third likewise;
+
+1840
+01:12:24,860 --> 01:12:27,340
+and the seven took her and left no children.
+
+1841
+01:12:27,920 --> 01:12:29,840
+Last of all the woman also died.
+
+1842
+01:12:30,360 --> 01:12:34,000
+In the resurrection, when they rise, whose wife will she be of them?
+
+1843
+01:12:34,300 --> 01:12:36,140
+For the seven had her as a wife.”
+
+1844
+01:12:36,740 --> 01:12:37,720
+Jesus answered them,
+
+1845
+01:12:38,180 --> 01:12:39,940
+“Isn’t this because you are mistaken,
+
+1846
+01:12:40,280 --> 01:12:42,820
+not knowing the Scriptures nor the power of God?
+
+1847
+01:12:43,360 --> 01:12:45,120
+For when they will rise from the dead,
+
+1848
+01:12:45,300 --> 01:12:47,940
+they neither marry nor are given in marriage,
+
+1849
+01:12:48,260 --> 01:12:49,880
+but are like angels in heaven.
+
+1850
+01:12:50,440 --> 01:12:51,360
+But about the dead,
+
+1851
+01:12:51,360 --> 01:12:52,380
+that they are raised,
+
+1852
+01:12:52,840 --> 01:12:55,440
+haven’t you read in the book of Moses about the Bush,
+
+1853
+01:12:55,780 --> 01:12:56,800
+how God spoke to him,
+
+1854
+01:12:56,960 --> 01:12:57,560
+saying,
+
+1855
+01:12:57,580 --> 01:12:58,880
+‘I am the God of Abraham,
+
+1856
+01:12:59,340 --> 01:13:00,100
+the God of Isaac,
+
+1857
+01:13:00,300 --> 01:13:01,220
+and the God of Jacob’?
+
+1858
+01:13:01,640 --> 01:13:04,820
+He is not the God of the dead, but of the living.
+
+1859
+01:13:05,140 --> 01:13:06,840
+You are therefore badly mistaken.”
+
+1860
+01:13:07,600 --> 01:13:10,140
+One of the scribes came and heard them questioning together,
+
+1861
+01:13:10,140 --> 01:13:12,580
+and knowing that he had answered them well,
+
+1862
+01:13:12,900 --> 01:13:13,500
+asked him,
+
+1863
+01:13:14,000 --> 01:13:16,100
+“Which commandment is the greatest of all?”
+
+1864
+01:13:16,800 --> 01:13:17,540
+Jesus answered,
+
+1865
+01:13:18,120 --> 01:13:19,040
+“The greatest is:
+
+1866
+01:13:19,553 --> 01:13:20,153
+‘Hear,
+
+1867
+01:13:20,067 --> 01:13:20,667
+Israel,
+
+1868
+01:13:20,580 --> 01:13:21,700
+the Lord our God,
+
+1869
+01:13:21,980 --> 01:13:23,020
+the Lord is one.
+
+1870
+01:13:23,680 --> 01:13:26,280
+You shall love the Lord your God with all your heart,
+
+1871
+01:13:26,540 --> 01:13:27,540
+with all your soul,
+
+1872
+01:13:27,920 --> 01:13:28,860
+with all your mind,
+
+1873
+01:13:28,860 --> 01:13:32,600
+and with all your strength.’ This is the first commandment.
+
+1874
+01:13:33,120 --> 01:13:34,320
+The second is like this:
+
+1875
+01:13:34,900 --> 01:13:40,380
+‘You shall love your neighbor as yourself.’ There is no other commandment greater than these.”
+
+1876
+01:13:41,120 --> 01:13:42,160
+The scribe said to him,
+
+1877
+01:13:42,780 --> 01:13:43,380
+“Truly,
+
+1878
+01:13:43,280 --> 01:13:43,880
+teacher,
+
+1879
+01:13:43,880 --> 01:13:45,800
+you have said well that he is one,
+
+1880
+01:13:46,020 --> 01:13:47,720
+and there is none other but he;
+
+1881
+01:13:48,320 --> 01:13:50,060
+and to love him with all the heart,
+
+1882
+01:13:50,240 --> 01:13:51,380
+with all the understanding,
+
+1883
+01:13:51,780 --> 01:13:52,500
+all the soul,
+
+1884
+01:13:52,800 --> 01:13:54,240
+and with all the strength,
+
+1885
+01:13:54,720 --> 01:13:56,500
+and to love his neighbor as himself,
+
+1886
+01:13:56,980 --> 01:14:00,940
+is more important than all whole burnt offerings and sacrifices.”
+
+1887
+01:14:01,760 --> 01:14:03,980
+When Jesus saw that he answered wisely,
+
+1888
+01:14:04,480 --> 01:14:05,080
+he said to him,
+
+1889
+01:14:05,040 --> 01:14:11,220
+“You are not far from God’s Kingdom.” No one dared ask him any question after that.
+
+1890
+01:14:11,940 --> 01:14:12,860
+Jesus responded,
+
+1891
+01:14:13,000 --> 01:14:14,060
+as he taught in the temple,
+
+1892
+01:14:14,800 --> 01:14:18,740
+“How is it that the scribes say that the Christ is the son of David?
+
+1893
+01:14:19,160 --> 01:14:21,220
+For David himself said in the Holy Spirit,
+
+1894
+01:14:21,740 --> 01:14:23,180
+‘The Lord said to my Lord,
+
+1895
+01:14:23,500 --> 01:14:24,620
+“Sit at my right hand,
+
+1896
+01:14:24,620 --> 01:14:27,280
+until I make your enemies the footstool of your feet.”’
+
+1897
+01:14:27,900 --> 01:14:30,000
+Therefore David himself calls him Lord,
+
+1898
+01:14:30,440 --> 01:14:34,440
+so how can he be his son?” The common people heard him gladly.
+
+1899
+01:14:35,040 --> 01:14:36,400
+In his teaching he said to them,
+
+1900
+01:14:36,920 --> 01:14:38,520
+“Beware of the scribes,
+
+1901
+01:14:38,520 --> 01:14:40,560
+who like to walk in long robes,
+
+1902
+01:14:40,560 --> 01:14:42,740
+and to get greetings in the marketplaces,
+
+1903
+01:14:42,740 --> 01:14:47,420
+and to get the best seats in the synagogues and the best places at feasts,
+
+1904
+01:14:47,940 --> 01:14:52,360
+those who devour widows’ houses, and for a pretense make long prayers.
+
+1905
+01:14:52,920 --> 01:14:55,240
+These will receive greater condemnation.”
+
+1906
+01:14:55,960 --> 01:15:01,220
+Jesus sat down opposite the treasury and saw how the multitude cast money into the treasury.
+
+1907
+01:15:01,880 --> 01:15:03,860
+Many who were rich cast in much.
+
+1908
+01:15:04,520 --> 01:15:08,400
+A poor widow came and she cast in two small brass coins,
+
+1909
+01:15:08,660 --> 01:15:10,420
+which equal a quadrans coin.
+
+1910
+01:15:11,100 --> 01:15:13,380
+He called his disciples to himself and said to them,
+
+1911
+01:15:13,820 --> 01:15:15,500
+“Most certainly I tell you,
+
+1912
+01:15:15,860 --> 01:15:19,920
+this poor widow gave more than all those who are giving into the treasury,
+
+1913
+01:15:20,380 --> 01:15:22,360
+for they all gave out of their abundance,
+
+1914
+01:15:22,920 --> 01:15:23,520
+but she,
+
+1915
+01:15:23,660 --> 01:15:24,730
+out of her poverty,
+
+1916
+01:15:25,250 --> 01:15:27,290
+gave all that she had to live on.”
+
+1917
+01:15:27,930 --> 01:15:29,510
+As he went out of the temple,
+
+1918
+01:15:29,810 --> 01:15:31,290
+one of his disciples said to him,
+
+1919
+01:15:31,730 --> 01:15:32,330
+“Teacher,
+
+1920
+01:15:32,450 --> 01:15:34,650
+see what kind of stones and what kind of buildings!”
+
+1921
+01:15:35,390 --> 01:15:38,250
+Jesus said to him, “Do you see these great buildings?
+
+1922
+01:15:38,750 --> 01:15:41,790
+There will not be left here one stone on another,
+
+1923
+01:15:41,990 --> 01:15:43,410
+which will not be thrown down.”
+
+1924
+01:15:44,070 --> 01:15:46,650
+As he sat on the Mount of Olives opposite the temple,
+
+1925
+01:15:47,270 --> 01:15:47,870
+Peter,
+
+1926
+01:15:47,830 --> 01:15:48,430
+James,
+
+1927
+01:15:48,410 --> 01:15:49,010
+John,
+
+1928
+01:15:48,810 --> 01:15:50,270
+and Andrew asked him privately,
+
+1929
+01:15:50,890 --> 01:15:52,910
+“Tell us, when will these things be?
+
+1930
+01:15:53,370 --> 01:15:56,770
+What is the sign that these things are all about to be fulfilled?”
+
+1931
+01:15:57,510 --> 01:15:58,110
+Jesus,
+
+1932
+01:15:57,870 --> 01:15:58,510
+answering,
+
+1933
+01:15:58,510 --> 01:15:59,530
+began to tell them,
+
+1934
+01:16:00,150 --> 01:16:02,250
+“Be careful that no one leads you astray.
+
+1935
+01:16:02,790 --> 01:16:04,270
+For many will come in my name,
+
+1936
+01:16:04,430 --> 01:16:05,030
+saying,
+
+1937
+01:16:05,030 --> 01:16:07,550
+‘I am he!’ and will lead many astray.
+
+1938
+01:16:08,290 --> 01:16:11,830
+“When you hear of wars and rumors of wars, don’t be troubled.
+
+1939
+01:16:12,350 --> 01:16:15,150
+For those must happen, but the end is not yet.
+
+1940
+01:16:15,750 --> 01:16:19,270
+For nation will rise against nation, and kingdom against kingdom.
+
+1941
+01:16:19,790 --> 01:16:22,030
+There will be earthquakes in various places.
+
+1942
+01:16:22,030 --> 01:16:24,030
+There will be famines and troubles.
+
+1943
+01:16:24,470 --> 01:16:27,050
+These things are the beginning of birth pains.
+
+1944
+01:16:27,730 --> 01:16:30,750
+“But watch yourselves, for they will deliver you up to councils.
+
+1945
+01:16:31,310 --> 01:16:33,090
+You will be beaten in synagogues.
+
+1946
+01:16:33,370 --> 01:16:36,270
+You will stand before rulers and kings for my sake,
+
+1947
+01:16:36,670 --> 01:16:37,930
+for a testimony to them.
+
+1948
+01:16:38,530 --> 01:16:41,870
+The Gospel must first be preached to all the nations.
+
+1949
+01:16:42,270 --> 01:16:44,330
+When they lead you away and deliver you up,
+
+1950
+01:16:44,690 --> 01:16:47,950
+don’t be anxious beforehand or premeditate what you will say,
+
+1951
+01:16:48,290 --> 01:16:51,030
+but say whatever will be given you in that hour.
+
+1952
+01:16:51,490 --> 01:16:54,370
+For it is not you who speak, but the Holy Spirit.
+
+1953
+01:16:55,070 --> 01:16:58,950
+“Brother will deliver up brother to death, and the father his child.
+
+1954
+01:16:59,410 --> 01:17:03,210
+Children will rise up against parents and cause them to be put to death.
+
+1955
+01:17:03,630 --> 01:17:06,410
+You will be hated by all men for my name’s sake,
+
+1956
+01:17:06,850 --> 01:17:09,530
+but he who endures to the end will be saved.
+
+1957
+01:17:10,150 --> 01:17:12,850
+“But when you see the abomination of desolation,
+
+1958
+01:17:13,330 --> 01:17:14,850
+spoken of by Daniel the prophet,
+
+1959
+01:17:15,290 --> 01:17:18,090
+standing where it ought not” (let the reader understand),
+
+1960
+01:17:18,610 --> 01:17:21,570
+“then let those who are in Judea flee to the mountains,
+
+1961
+01:17:21,570 --> 01:17:24,490
+and let him who is on the housetop not go down,
+
+1962
+01:17:24,490 --> 01:17:25,690
+nor enter in,
+
+1963
+01:17:25,690 --> 01:17:27,270
+to take anything out of his house.
+
+1964
+01:17:27,710 --> 01:17:31,150
+Let him who is in the field not return back to take his cloak.
+
+1965
+01:17:31,790 --> 01:17:36,230
+But woe to those who are with child and to those who nurse babies in those days!
+
+1966
+01:17:36,830 --> 01:17:38,930
+Pray that your flight won’t be in the winter.
+
+1967
+01:17:39,490 --> 01:17:41,730
+For in those days there will be oppression,
+
+1968
+01:17:42,150 --> 01:17:47,670
+such as there has not been the like from the beginning of the creation which God created until now,
+
+1969
+01:17:47,670 --> 01:17:49,310
+and never will be.
+
+1970
+01:17:49,550 --> 01:17:51,310
+Unless the Lord had shortened the days,
+
+1971
+01:17:51,710 --> 01:17:53,330
+no flesh would have been saved;
+
+1972
+01:17:53,810 --> 01:17:55,370
+but for the sake of the chosen ones,
+
+1973
+01:17:55,370 --> 01:17:56,410
+whom he picked out,
+
+1974
+01:17:56,770 --> 01:17:57,670
+he shortened the days.
+
+1975
+01:17:58,290 --> 01:17:59,970
+Then if anyone tells you,
+
+1976
+01:18:00,290 --> 01:18:00,890
+‘Look,
+
+1977
+01:18:00,410 --> 01:18:01,750
+here is the Christ!’ or,
+
+1978
+01:18:01,750 --> 01:18:02,350
+‘Look,
+
+1979
+01:18:02,350 --> 01:18:04,150
+there!’ don’t believe it.
+
+1980
+01:18:04,470 --> 01:18:09,450
+For false christs and false prophets will arise and will show signs and wonders,
+
+1981
+01:18:09,450 --> 01:18:11,170
+that they may lead astray,
+
+1982
+01:18:11,170 --> 01:18:11,970
+if possible,
+
+1983
+01:18:11,970 --> 01:18:13,370
+even the chosen ones.
+
+1984
+01:18:13,810 --> 01:18:14,950
+But you watch.
+
+1985
+01:18:15,430 --> 01:18:18,310
+“Behold, I have told you all things beforehand.
+
+1986
+01:18:18,830 --> 01:18:19,630
+But in those days,
+
+1987
+01:18:19,630 --> 01:18:20,970
+after that oppression,
+
+1988
+01:18:21,510 --> 01:18:22,790
+the sun will be darkened,
+
+1989
+01:18:23,150 --> 01:18:24,730
+the moon will not give its light,
+
+1990
+01:18:25,190 --> 01:18:27,130
+the stars will be falling from the sky,
+
+1991
+01:18:27,590 --> 01:18:30,130
+and the powers that are in the heavens will be shaken.
+
+1992
+01:18:30,750 --> 01:18:35,470
+Then they will see the Son of Man coming in clouds with great power and glory.
+
+1993
+01:18:36,090 --> 01:18:37,710
+Then he will send out his angels,
+
+1994
+01:18:37,710 --> 01:18:41,510
+and will gather together his chosen ones from the four winds,
+
+1995
+01:18:41,970 --> 01:18:44,510
+from the ends of the earth to the ends of the sky.
+
+1996
+01:18:45,270 --> 01:18:47,490
+“Now from the fig tree, learn this parable.
+
+1997
+01:18:48,010 --> 01:18:51,510
+When the branch has now become tender and produces its leaves,
+
+1998
+01:18:52,090 --> 01:18:53,670
+you know that the summer is near;
+
+1999
+01:18:54,290 --> 01:18:55,530
+even so you also,
+
+2000
+01:18:55,850 --> 01:18:57,810
+when you see these things coming to pass,
+
+2001
+01:18:58,210 --> 01:18:59,470
+know that it is near,
+
+2002
+01:18:59,470 --> 01:19:00,570
+at the doors.
+
+2003
+01:19:00,990 --> 01:19:02,430
+Most certainly I say to you,
+
+2004
+01:19:02,430 --> 01:19:06,350
+this generation will not pass away until all these things happen.
+
+2005
+01:19:06,890 --> 01:19:10,710
+Heaven and earth will pass away, but my words will not pass away.
+
+2006
+01:19:11,390 --> 01:19:15,630
+“But of that day or that hour no one knows—not even the angels in heaven,
+
+2007
+01:19:16,030 --> 01:19:16,930
+nor the Son,
+
+2008
+01:19:17,090 --> 01:19:18,110
+but only the Father.
+
+2009
+01:19:18,850 --> 01:19:23,090
+Watch, keep alert, and pray; for you don’t know when the time is.
+
+2010
+01:19:23,850 --> 01:19:26,330
+“It is like a man traveling to another country,
+
+2011
+01:19:26,770 --> 01:19:29,330
+having left his house and given authority to his servants,
+
+2012
+01:19:29,330 --> 01:19:30,930
+and to each one his work,
+
+2013
+01:19:30,930 --> 01:19:34,150
+and also commanded the doorkeeper to keep watch.
+
+2014
+01:19:34,470 --> 01:19:35,570
+Watch therefore,
+
+2015
+01:19:36,030 --> 01:19:39,810
+for you don’t know when the lord of the house is coming—whether at evening,
+
+2016
+01:19:39,810 --> 01:19:40,770
+or at midnight,
+
+2017
+01:19:41,330 --> 01:19:42,710
+or when the rooster crows,
+
+2018
+01:19:42,710 --> 01:19:43,550
+or in the morning;
+
+2019
+01:19:44,050 --> 01:19:46,970
+lest, coming suddenly, he might find you sleeping.
+
+2020
+01:19:47,690 --> 01:19:50,210
+What I tell you, I tell all: Watch!”
+
+2021
+01:19:50,990 --> 01:19:55,450
+It was now two days before the Passover and the Feast of Unleavened Bread,
+
+2022
+01:19:55,850 --> 01:20:00,780
+and the chief priests and the scribes sought how they might seize him by deception and kill him.
+
+2023
+01:20:01,100 --> 01:20:01,700
+For they said,
+
+2024
+01:20:02,240 --> 01:20:03,280
+“Not during the feast,
+
+2025
+01:20:03,560 --> 01:20:05,680
+because there might be a riot among the people.”
+
+2026
+01:20:06,340 --> 01:20:07,380
+While he was at Bethany,
+
+2027
+01:20:07,660 --> 01:20:09,780
+in the house of Simon the leper,
+
+2028
+01:20:09,960 --> 01:20:10,940
+as he sat at the table,
+
+2029
+01:20:11,400 --> 01:20:17,180
+a woman came having an alabaster jar of ointment of pure nard—very costly.
+
+2030
+01:20:17,800 --> 01:20:20,500
+She broke the jar and poured it over his head.
+
+2031
+01:20:21,040 --> 01:20:23,760
+But there were some who were indignant among themselves,
+
+2032
+01:20:24,040 --> 01:20:24,640
+saying,
+
+2033
+01:20:24,240 --> 01:20:26,540
+“Why has this ointment been wasted?
+
+2034
+01:20:27,080 --> 01:20:33,660
+For this might have been sold for more than three hundred denarii and given to the poor.” So they grumbled against her.
+
+2035
+01:20:34,100 --> 01:20:36,300
+But Jesus said, “Leave her alone.
+
+2036
+01:20:36,760 --> 01:20:37,800
+Why do you trouble her?
+
+2037
+01:20:38,320 --> 01:20:40,000
+She has done a good work for me.
+
+2038
+01:20:40,500 --> 01:20:42,300
+For you always have the poor with you,
+
+2039
+01:20:42,480 --> 01:20:43,900
+and whenever you want to,
+
+2040
+01:20:44,060 --> 01:20:44,980
+you can do them good;
+
+2041
+01:20:45,380 --> 01:20:47,320
+but you will not always have me.
+
+2042
+01:20:47,860 --> 01:20:49,180
+She has done what she could.
+
+2043
+01:20:49,180 --> 01:20:52,740
+She has anointed my body beforehand for the burying.
+
+2044
+01:20:53,080 --> 01:20:54,480
+Most certainly I tell you,
+
+2045
+01:20:54,840 --> 01:20:58,040
+wherever this Gospel may be preached throughout the whole world,
+
+2046
+01:20:58,420 --> 01:21:02,540
+that which this woman has done will also be spoken of for a memorial of her.”
+
+2047
+01:21:03,220 --> 01:21:04,240
+Judas Iscariot,
+
+2048
+01:21:04,260 --> 01:21:05,360
+who was one of the twelve,
+
+2049
+01:21:05,820 --> 01:21:07,180
+went away to the chief priests,
+
+2050
+01:21:07,180 --> 01:21:08,940
+that he might deliver him to them.
+
+2051
+01:21:09,440 --> 01:21:13,200
+They, when they heard it, were glad, and promised to give him money.
+
+2052
+01:21:13,200 --> 01:21:16,260
+He sought how he might conveniently deliver him.
+
+2053
+01:21:16,940 --> 01:21:18,540
+On the first day of unleavened bread,
+
+2054
+01:21:18,740 --> 01:21:20,160
+when they sacrificed the Passover,
+
+2055
+01:21:20,720 --> 01:21:21,680
+his disciples asked him,
+
+2056
+01:21:22,160 --> 01:21:25,260
+“Where do you want us to go and prepare that you may eat the Passover?”
+
+2057
+01:21:25,980 --> 01:21:27,980
+He sent two of his disciples and said to them,
+
+2058
+01:21:28,460 --> 01:21:29,240
+“Go into the city,
+
+2059
+01:21:29,580 --> 01:21:32,760
+and there a man carrying a pitcher of water will meet you.
+
+2060
+01:21:33,240 --> 01:21:33,840
+Follow him,
+
+2061
+01:21:34,140 --> 01:21:35,420
+and wherever he enters in,
+
+2062
+01:21:35,820 --> 01:21:37,060
+tell the master of the house,
+
+2063
+01:21:37,520 --> 01:21:38,360
+‘The Teacher says,
+
+2064
+01:21:38,680 --> 01:21:40,140
+“Where is the guest room,
+
+2065
+01:21:40,140 --> 01:21:42,680
+where I may eat the Passover with my disciples?”’
+
+2066
+01:21:43,320 --> 01:21:47,080
+He will himself show you a large upper room furnished and ready.
+
+2067
+01:21:47,560 --> 01:21:48,600
+Get ready for us there.”
+
+2068
+01:21:49,220 --> 01:21:50,280
+His disciples went out,
+
+2069
+01:21:50,280 --> 01:21:51,320
+and came into the city,
+
+2070
+01:21:51,320 --> 01:21:53,460
+and found things as he had said to them,
+
+2071
+01:21:53,860 --> 01:21:54,860
+and they prepared the Passover.
+
+2072
+01:21:55,540 --> 01:21:57,580
+When it was evening he came with the twelve.
+
+2073
+01:21:57,900 --> 01:21:59,040
+As they sat and were eating,
+
+2074
+01:21:59,440 --> 01:22:00,100
+Jesus said,
+
+2075
+01:22:00,640 --> 01:22:01,820
+“Most certainly I tell you,
+
+2076
+01:22:02,060 --> 01:22:04,580
+one of you will betray me—he who eats with me.”
+
+2077
+01:22:05,140 --> 01:22:06,440
+They began to be sorrowful,
+
+2078
+01:22:06,440 --> 01:22:08,280
+and to ask him one by one,
+
+2079
+01:22:08,720 --> 01:22:10,780
+“Surely not I?” And another said,
+
+2080
+01:22:11,040 --> 01:22:12,040
+“Surely not I?”
+
+2081
+01:22:12,680 --> 01:22:13,400
+He answered them,
+
+2082
+01:22:13,900 --> 01:22:15,060
+“It is one of the twelve,
+
+2083
+01:22:15,520 --> 01:22:17,000
+he who dips with me in the dish.
+
+2084
+01:22:17,540 --> 01:22:20,220
+For the Son of Man goes as it is written about him,
+
+2085
+01:22:20,600 --> 01:22:23,520
+but woe to that man by whom the Son of Man is betrayed!
+
+2086
+01:22:24,100 --> 01:22:26,960
+It would be better for that man if he had not been born.”
+
+2087
+01:22:27,640 --> 01:22:28,360
+As they were eating,
+
+2088
+01:22:28,860 --> 01:22:29,620
+Jesus took bread,
+
+2089
+01:22:30,000 --> 01:22:31,060
+and when he had blessed it,
+
+2090
+01:22:31,300 --> 01:22:32,600
+he broke it and gave to them,
+
+2091
+01:22:32,600 --> 01:22:33,200
+and said,
+
+2092
+01:22:33,440 --> 01:22:34,040
+“Take,
+
+2093
+01:22:33,680 --> 01:22:34,320
+eat.
+
+2094
+01:22:34,700 --> 01:22:35,440
+This is my body.”
+
+2095
+01:22:36,020 --> 01:22:36,680
+He took the cup,
+
+2096
+01:22:37,060 --> 01:22:38,180
+and when he had given thanks,
+
+2097
+01:22:38,640 --> 01:22:39,300
+he gave to them.
+
+2098
+01:22:39,620 --> 01:22:40,500
+They all drank of it.
+
+2099
+01:22:40,980 --> 01:22:41,580
+He said to them,
+
+2100
+01:22:41,940 --> 01:22:43,920
+“This is my blood of the new covenant,
+
+2101
+01:22:44,140 --> 01:22:45,440
+which is poured out for many.
+
+2102
+01:22:46,080 --> 01:22:47,160
+Most certainly I tell you,
+
+2103
+01:22:47,460 --> 01:22:53,080
+I will no more drink of the fruit of the vine until that day when I drink it anew in God’s Kingdom.”
+
+2104
+01:22:53,600 --> 01:22:54,660
+When they had sung a hymn,
+
+2105
+01:22:55,020 --> 01:22:56,780
+they went out to the Mount of Olives.
+
+2106
+01:22:57,160 --> 01:22:57,900
+Jesus said to them,
+
+2107
+01:22:58,460 --> 01:23:01,060
+“All of you will be made to stumble because of me tonight,
+
+2108
+01:23:01,420 --> 01:23:02,040
+for it is written,
+
+2109
+01:23:02,600 --> 01:23:03,660
+‘I will strike the shepherd,
+
+2110
+01:23:03,660 --> 01:23:05,260
+and the sheep will be scattered.’
+
+2111
+01:23:05,840 --> 01:23:10,100
+However, after I am raised up, I will go before you into Galilee.”
+
+2112
+01:23:10,860 --> 01:23:11,900
+But Peter said to him,
+
+2113
+01:23:12,340 --> 01:23:14,060
+“Although all will be offended,
+
+2114
+01:23:14,440 --> 01:23:15,460
+yet I will not.”
+
+2115
+01:23:16,160 --> 01:23:17,040
+Jesus said to him,
+
+2116
+01:23:17,480 --> 01:23:19,980
+“Most certainly I tell you that you today,
+
+2117
+01:23:20,320 --> 01:23:21,220
+even this night,
+
+2118
+01:23:21,520 --> 01:23:22,980
+before the rooster crows twice,
+
+2119
+01:23:23,560 --> 01:23:25,240
+you will deny me three times.”
+
+2120
+01:23:25,760 --> 01:23:27,320
+But he spoke all the more,
+
+2121
+01:23:27,760 --> 01:23:29,000
+“If I must die with you,
+
+2122
+01:23:29,120 --> 01:23:32,220
+I will not deny you.” They all said the same thing.
+
+2123
+01:23:32,800 --> 01:23:35,200
+They came to a place which was named Gethsemane.
+
+2124
+01:23:35,400 --> 01:23:38,360
+He said to his disciples, “Sit here while I pray.”
+
+2125
+01:23:39,020 --> 01:23:40,080
+He took with him Peter,
+
+2126
+01:23:40,500 --> 01:23:41,100
+James,
+
+2127
+01:23:40,960 --> 01:23:41,560
+and John,
+
+2128
+01:23:41,900 --> 01:23:44,480
+and began to be greatly troubled and distressed.
+
+2129
+01:23:45,100 --> 01:23:49,680
+He said to them, “My soul is exceedingly sorrowful, even to death.
+
+2130
+01:23:50,300 --> 01:23:51,360
+Stay here and watch.”
+
+2131
+01:23:52,180 --> 01:23:53,240
+He went forward a little,
+
+2132
+01:23:53,240 --> 01:23:54,640
+and fell on the ground,
+
+2133
+01:23:54,640 --> 01:23:57,080
+and prayed that if it were possible,
+
+2134
+01:23:57,340 --> 01:23:59,180
+the hour might pass away from him.
+
+2135
+01:23:59,660 --> 01:24:03,280
+He said, “Abba, Father, all things are possible to you.
+
+2136
+01:24:03,720 --> 01:24:05,600
+Please remove this cup from me.
+
+2137
+01:24:06,080 --> 01:24:09,440
+However, not what I desire, but what you desire.”
+
+2138
+01:24:10,120 --> 01:24:11,640
+He came and found them sleeping,
+
+2139
+01:24:11,640 --> 01:24:12,620
+and said to Peter,
+
+2140
+01:24:13,140 --> 01:24:13,740
+“Simon,
+
+2141
+01:24:13,900 --> 01:24:14,580
+are you sleeping?
+
+2142
+01:24:14,960 --> 01:24:16,340
+Couldn’t you watch one hour?
+
+2143
+01:24:16,820 --> 01:24:19,480
+Watch and pray, that you may not enter into temptation.
+
+2144
+01:24:20,120 --> 01:24:22,600
+The spirit indeed is willing, but the flesh is weak.”
+
+2145
+01:24:23,220 --> 01:24:25,560
+Again he went away and prayed, saying the same words.
+
+2146
+01:24:26,200 --> 01:24:28,000
+Again he returned and found them sleeping,
+
+2147
+01:24:28,000 --> 01:24:29,760
+for their eyes were very heavy;
+
+2148
+01:24:29,760 --> 01:24:31,800
+and they didn’t know what to answer him.
+
+2149
+01:24:32,380 --> 01:24:34,080
+He came the third time and said to them,
+
+2150
+01:24:34,620 --> 01:24:35,320
+“Sleep on now,
+
+2151
+01:24:35,320 --> 01:24:36,180
+and take your rest.
+
+2152
+01:24:36,620 --> 01:24:37,220
+It is enough.
+
+2153
+01:24:37,620 --> 01:24:38,400
+The hour has come.
+
+2154
+01:24:38,900 --> 01:24:41,640
+Behold, the Son of Man is betrayed into the hands of sinners.
+
+2155
+01:24:42,200 --> 01:24:42,800
+Arise!
+
+2156
+01:24:42,780 --> 01:24:43,380
+Let’s get going.
+
+2157
+01:24:43,860 --> 01:24:46,040
+Behold, he who betrays me is at hand.”
+
+2158
+01:24:46,920 --> 01:24:47,520
+Immediately,
+
+2159
+01:24:47,500 --> 01:24:48,580
+while he was still speaking,
+
+2160
+01:24:49,160 --> 01:24:49,760
+Judas,
+
+2161
+01:24:49,600 --> 01:24:50,200
+one of the twelve,
+
+2162
+01:24:50,640 --> 01:24:53,260
+came—and with him a multitude with swords and clubs,
+
+2163
+01:24:53,260 --> 01:24:54,620
+from the chief priests,
+
+2164
+01:24:54,900 --> 01:24:55,500
+the scribes,
+
+2165
+01:24:55,540 --> 01:24:56,140
+and the elders.
+
+2166
+01:24:55,980 --> 01:24:58,660
+Now he who betrayed him had given them a sign,
+
+2167
+01:24:58,660 --> 01:24:59,260
+saying,
+
+2168
+01:24:59,590 --> 01:25:00,840
+“Whomever I will kiss,
+
+2169
+01:25:01,040 --> 01:25:01,720
+that is he.
+
+2170
+01:25:02,200 --> 01:25:03,980
+Seize him, and lead him away safely.”
+
+2171
+01:25:04,680 --> 01:25:08,060
+When he had come, immediately he came to him and said, “Rabbi!
+
+2172
+01:25:08,500 --> 01:25:09,880
+Rabbi!” and kissed him.
+
+2173
+01:25:10,520 --> 01:25:12,540
+They laid their hands on him and seized him.
+
+2174
+01:25:13,060 --> 01:25:17,920
+But a certain one of those who stood by drew his sword and struck the servant of the high priest,
+
+2175
+01:25:17,920 --> 01:25:19,160
+and cut off his ear.
+
+2176
+01:25:19,480 --> 01:25:20,200
+Jesus answered them,
+
+2177
+01:25:20,660 --> 01:25:21,260
+“Have you come out,
+
+2178
+01:25:21,260 --> 01:25:22,380
+as against a robber,
+
+2179
+01:25:22,380 --> 01:25:24,420
+with swords and clubs to seize me?
+
+2180
+01:25:24,980 --> 01:25:26,820
+I was daily with you in the temple teaching,
+
+2181
+01:25:27,100 --> 01:25:28,140
+and you didn’t arrest me.
+
+2182
+01:25:28,140 --> 01:25:31,240
+But this is so that the Scriptures might be fulfilled.”
+
+2183
+01:25:31,820 --> 01:25:33,400
+They all left him, and fled.
+
+2184
+01:25:34,120 --> 01:25:35,560
+A certain young man followed him,
+
+2185
+01:25:35,820 --> 01:25:39,180
+having a linen cloth thrown around himself over his naked body.
+
+2186
+01:25:39,700 --> 01:25:40,980
+The young men grabbed him,
+
+2187
+01:25:41,100 --> 01:25:43,980
+but he left the linen cloth and fled from them naked.
+
+2188
+01:25:44,680 --> 01:25:46,480
+They led Jesus away to the high priest.
+
+2189
+01:25:47,120 --> 01:25:50,720
+All the chief priests, the elders, and the scribes came together with him.
+
+2190
+01:25:51,300 --> 01:25:52,920
+Peter had followed him from a distance,
+
+2191
+01:25:52,920 --> 01:25:55,580
+until he came into the court of the high priest.
+
+2192
+01:25:55,580 --> 01:25:57,360
+He was sitting with the officers,
+
+2193
+01:25:57,360 --> 01:25:59,780
+and warming himself in the light of the fire.
+
+2194
+01:26:00,500 --> 01:26:05,320
+Now the chief priests and the whole council sought witnesses against Jesus to put him to death,
+
+2195
+01:26:05,320 --> 01:26:06,660
+and found none.
+
+2196
+01:26:07,180 --> 01:26:09,480
+For many gave false testimony against him,
+
+2197
+01:26:09,480 --> 01:26:11,920
+and their testimony didn’t agree with each other.
+
+2198
+01:26:12,420 --> 01:26:15,240
+Some stood up and gave false testimony against him, saying,
+
+2199
+01:26:15,740 --> 01:26:16,440
+“We heard him say,
+
+2200
+01:26:16,960 --> 01:26:19,400
+‘I will destroy this temple that is made with hands,
+
+2201
+01:26:19,860 --> 01:26:22,880
+and in three days I will build another made without hands.’”
+
+2202
+01:26:23,420 --> 01:26:25,840
+Even so, their testimony didn’t agree.
+
+2203
+01:26:26,200 --> 01:26:27,600
+The high priest stood up in the middle,
+
+2204
+01:26:27,600 --> 01:26:28,740
+and asked Jesus,
+
+2205
+01:26:29,320 --> 01:26:30,060
+“Have you no answer?
+
+2206
+01:26:30,740 --> 01:26:32,800
+What is it which these testify against you?”
+
+2207
+01:26:33,280 --> 01:26:35,540
+But he stayed quiet, and answered nothing.
+
+2208
+01:26:36,220 --> 01:26:37,660
+Again the high priest asked him,
+
+2209
+01:26:38,200 --> 01:26:39,020
+“Are you the Christ,
+
+2210
+01:26:39,300 --> 01:26:40,240
+the Son of the Blessed?”
+
+2211
+01:26:40,840 --> 01:26:42,320
+Jesus said, “I am.
+
+2212
+01:26:42,820 --> 01:26:45,820
+You will see the Son of Man sitting at the right hand of Power,
+
+2213
+01:26:45,820 --> 01:26:47,860
+and coming with the clouds of the sky.”
+
+2214
+01:26:48,440 --> 01:26:50,560
+The high priest tore his clothes and said,
+
+2215
+01:26:50,560 --> 01:26:52,640
+“What further need have we of witnesses?
+
+2216
+01:26:53,280 --> 01:26:54,500
+You have heard the blasphemy!
+
+2217
+01:26:54,940 --> 01:26:58,460
+What do you think?” They all condemned him to be worthy of death.
+
+2218
+01:26:58,960 --> 01:27:00,400
+Some began to spit on him,
+
+2219
+01:27:00,400 --> 01:27:01,480
+and to cover his face,
+
+2220
+01:27:01,480 --> 01:27:02,940
+and to beat him with fists,
+
+2221
+01:27:02,940 --> 01:27:03,840
+and to tell him,
+
+2222
+01:27:03,840 --> 01:27:07,880
+“Prophesy!” The officers struck him with the palms of their hands.
+
+2223
+01:27:08,560 --> 01:27:10,420
+As Peter was in the courtyard below,
+
+2224
+01:27:11,080 --> 01:27:12,700
+one of the maids of the high priest came,
+
+2225
+01:27:12,700 --> 01:27:14,680
+and seeing Peter warming himself,
+
+2226
+01:27:15,100 --> 01:27:16,140
+she looked at him and said,
+
+2227
+01:27:16,580 --> 01:27:18,340
+“You were also with the Nazarene,
+
+2228
+01:27:18,340 --> 01:27:18,940
+Jesus!”
+
+2229
+01:27:18,820 --> 01:27:20,320
+But he denied it,
+
+2230
+01:27:20,500 --> 01:27:21,100
+saying,
+
+2231
+01:27:21,180 --> 01:27:25,320
+“I neither know nor understand what you are saying.” He went out on the porch,
+
+2232
+01:27:25,320 --> 01:27:26,860
+and the rooster crowed.
+
+2233
+01:27:27,380 --> 01:27:30,540
+The maid saw him and began again to tell those who stood by,
+
+2234
+01:27:31,040 --> 01:27:31,940
+“This is one of them.”
+
+2235
+01:27:32,480 --> 01:27:34,020
+But he again denied it.
+
+2236
+01:27:34,200 --> 01:27:37,180
+After a little while again those who stood by said to Peter,
+
+2237
+01:27:37,760 --> 01:27:39,220
+“You truly are one of them,
+
+2238
+01:27:39,400 --> 01:27:40,940
+for you are a Galilean,
+
+2239
+01:27:40,940 --> 01:27:42,460
+and your speech shows it.”
+
+2240
+01:27:42,960 --> 01:27:44,960
+But he began to curse and to swear,
+
+2241
+01:27:45,480 --> 01:27:47,500
+“I don’t know this man of whom you speak!”
+
+2242
+01:27:48,120 --> 01:27:50,140
+The rooster crowed the second time.
+
+2243
+01:27:50,700 --> 01:27:53,160
+Peter remembered the words that Jesus said to him,
+
+2244
+01:27:53,900 --> 01:27:55,380
+“Before the rooster crows twice,
+
+2245
+01:27:55,880 --> 01:27:59,080
+you will deny me three times.” When he thought about that,
+
+2246
+01:27:59,460 --> 01:28:00,260
+he wept.
+
+2247
+01:28:01,100 --> 01:28:03,040
+Immediately in the morning the chief priests,
+
+2248
+01:28:03,040 --> 01:28:04,020
+with the elders,
+
+2249
+01:28:04,400 --> 01:28:05,000
+scribes,
+
+2250
+01:28:04,920 --> 01:28:05,580
+and the whole council,
+
+2251
+01:28:05,580 --> 01:28:06,920
+held a consultation,
+
+2252
+01:28:07,360 --> 01:28:08,040
+bound Jesus,
+
+2253
+01:28:08,520 --> 01:28:09,120
+carried him away,
+
+2254
+01:28:09,640 --> 01:28:10,960
+and delivered him up to Pilate.
+
+2255
+01:28:11,520 --> 01:28:12,400
+Pilate asked him,
+
+2256
+01:28:12,780 --> 01:28:15,100
+“Are you the King of the Jews?” He answered,
+
+2257
+01:28:15,720 --> 01:28:16,320
+“So you say.”
+
+2258
+01:28:17,000 --> 01:28:19,100
+The chief priests accused him of many things.
+
+2259
+01:28:19,600 --> 01:28:21,860
+Pilate again asked him, “Have you no answer?
+
+2260
+01:28:22,400 --> 01:28:24,500
+See how many things they testify against you!”
+
+2261
+01:28:25,060 --> 01:28:28,700
+But Jesus made no further answer, so that Pilate marveled.
+
+2262
+01:28:29,240 --> 01:28:32,160
+Now at the feast he used to release to them one prisoner,
+
+2263
+01:28:32,440 --> 01:28:33,480
+whomever they asked of him.
+
+2264
+01:28:33,900 --> 01:28:35,390
+There was one called Barabbas,
+
+2265
+01:28:35,600 --> 01:28:37,160
+bound with his fellow insurgents,
+
+2266
+01:28:37,600 --> 01:28:40,080
+men who in the insurrection had committed murder.
+
+2267
+01:28:40,700 --> 01:28:41,400
+The multitude,
+
+2268
+01:28:41,680 --> 01:28:42,400
+crying aloud,
+
+2269
+01:28:42,920 --> 01:28:45,540
+began to ask him to do as he always did for them.
+
+2270
+01:28:46,100 --> 01:28:46,900
+Pilate answered them,
+
+2271
+01:28:46,980 --> 01:28:47,580
+saying,
+
+2272
+01:28:47,460 --> 01:28:50,320
+“Do you want me to release to you the King of the Jews?”
+
+2273
+01:28:51,100 --> 01:28:54,980
+For he perceived that for envy the chief priests had delivered him up.
+
+2274
+01:28:55,500 --> 01:28:57,900
+But the chief priests stirred up the multitude,
+
+2275
+01:28:58,280 --> 01:29:00,620
+that he should release Barabbas to them instead.
+
+2276
+01:29:01,140 --> 01:29:02,180
+Pilate again asked them,
+
+2277
+01:29:02,640 --> 01:29:05,560
+“What then should I do to him whom you call the King of the Jews?”
+
+2278
+01:29:06,160 --> 01:29:08,060
+They cried out again, “Crucify him!”
+
+2279
+01:29:08,060 --> 01:29:09,400
+Pilate said to them,
+
+2280
+01:29:09,880 --> 01:29:10,480
+“Why,
+
+2281
+01:29:10,020 --> 01:29:13,220
+what evil has he done?” But they cried out exceedingly,
+
+2282
+01:29:13,460 --> 01:29:14,300
+“Crucify him!”
+
+2283
+01:29:14,840 --> 01:29:15,440
+Pilate,
+
+2284
+01:29:15,520 --> 01:29:16,880
+wishing to please the multitude,
+
+2285
+01:29:17,380 --> 01:29:18,540
+released Barabbas to them,
+
+2286
+01:29:18,540 --> 01:29:19,720
+and handed over Jesus,
+
+2287
+01:29:19,720 --> 01:29:21,220
+when he had flogged him,
+
+2288
+01:29:21,220 --> 01:29:22,240
+to be crucified.
+
+2289
+01:29:22,920 --> 01:29:24,820
+The soldiers led him away within the court,
+
+2290
+01:29:25,140 --> 01:29:26,400
+which is the Praetorium;
+
+2291
+01:29:26,820 --> 01:29:28,540
+and they called together the whole cohort.
+
+2292
+01:29:28,980 --> 01:29:30,460
+They clothed him with purple;
+
+2293
+01:29:30,460 --> 01:29:32,460
+and weaving a crown of thorns,
+
+2294
+01:29:32,460 --> 01:29:33,500
+they put it on him.
+
+2295
+01:29:33,940 --> 01:29:36,780
+They began to salute him, “Hail, King of the Jews!”
+
+2296
+01:29:37,270 --> 01:29:40,120
+They struck his head with a reed and spat on him,
+
+2297
+01:29:40,120 --> 01:29:41,420
+and bowing their knees,
+
+2298
+01:29:41,420 --> 01:29:42,580
+did homage to him.
+
+2299
+01:29:43,040 --> 01:29:44,220
+When they had mocked him,
+
+2300
+01:29:44,580 --> 01:29:46,180
+they took the purple cloak off him,
+
+2301
+01:29:46,180 --> 01:29:48,060
+and put his own garments on him.
+
+2302
+01:29:48,420 --> 01:29:50,120
+They led him out to crucify him.
+
+2303
+01:29:50,580 --> 01:29:52,100
+They compelled one passing by,
+
+2304
+01:29:52,320 --> 01:29:53,100
+coming from the country,
+
+2305
+01:29:53,580 --> 01:29:54,540
+Simon of Cyrene,
+
+2306
+01:29:54,880 --> 01:29:56,760
+the father of Alexander and Rufus,
+
+2307
+01:29:57,100 --> 01:29:59,500
+to go with them that he might bear his cross.
+
+2308
+01:30:00,000 --> 01:30:02,260
+They brought him to the place called Golgotha,
+
+2309
+01:30:02,500 --> 01:30:03,100
+which is,
+
+2310
+01:30:02,800 --> 01:30:03,820
+being interpreted,
+
+2311
+01:30:03,820 --> 01:30:05,480
+“The place of a skull.”
+
+2312
+01:30:06,060 --> 01:30:08,340
+They offered him wine mixed with myrrh to drink,
+
+2313
+01:30:08,580 --> 01:30:09,880
+but he didn’t take it.
+
+2314
+01:30:10,140 --> 01:30:10,900
+Crucifying him,
+
+2315
+01:30:11,100 --> 01:30:12,760
+they parted his garments among them,
+
+2316
+01:30:13,040 --> 01:30:14,160
+casting lots on them,
+
+2317
+01:30:14,420 --> 01:30:15,540
+what each should take.
+
+2318
+01:30:16,160 --> 01:30:18,300
+It was the third hour when they crucified him.
+
+2319
+01:30:18,880 --> 01:30:21,740
+The superscription of his accusation was written over him:
+
+2320
+01:30:21,740 --> 01:30:23,180
+“THE KING OF THE JEWS.”
+
+2321
+01:30:23,900 --> 01:30:25,980
+With him they crucified two robbers,
+
+2322
+01:30:26,260 --> 01:30:27,200
+one on his right hand,
+
+2323
+01:30:27,200 --> 01:30:28,480
+and one on his left.
+
+2324
+01:30:29,000 --> 01:30:33,500
+The Scripture was fulfilled which says, “He was counted with transgressors.”
+
+2325
+01:30:33,940 --> 01:30:38,420
+Those who passed by blasphemed him, wagging their heads and saying, “Ha!
+
+2326
+01:30:38,300 --> 01:30:41,480
+You who destroy the temple and build it in three days,
+
+2327
+01:30:42,080 --> 01:30:43,960
+save yourself, and come down from the cross!”
+
+2328
+01:30:44,820 --> 01:30:45,420
+Likewise,
+
+2329
+01:30:45,400 --> 01:30:49,060
+also the chief priests mocking among themselves with the scribes said,
+
+2330
+01:30:49,580 --> 01:30:50,280
+“He saved others.
+
+2331
+01:30:50,640 --> 01:30:51,800
+He can’t save himself.
+
+2332
+01:30:52,300 --> 01:30:52,940
+Let the Christ,
+
+2333
+01:30:53,280 --> 01:30:54,180
+the King of Israel,
+
+2334
+01:30:54,180 --> 01:30:55,860
+now come down from the cross,
+
+2335
+01:30:55,860 --> 01:31:01,640
+that we may see and believe him.” Those who were crucified with him also insulted him.
+
+2336
+01:31:02,100 --> 01:31:03,560
+When the sixth hour had come,
+
+2337
+01:31:03,820 --> 01:31:07,360
+there was darkness over the whole land until the ninth hour.
+
+2338
+01:31:07,700 --> 01:31:10,380
+At the ninth hour Jesus cried with a loud voice,
+
+2339
+01:31:10,660 --> 01:31:11,260
+saying,
+
+2340
+01:31:11,340 --> 01:31:11,940
+“Eloi,
+
+2341
+01:31:11,980 --> 01:31:12,580
+Eloi,
+
+2342
+01:31:12,820 --> 01:31:14,600
+lama sabachthani?” which is,
+
+2343
+01:31:14,600 --> 01:31:15,480
+being interpreted,
+
+2344
+01:31:16,060 --> 01:31:16,660
+“My God,
+
+2345
+01:31:16,780 --> 01:31:17,380
+my God,
+
+2346
+01:31:17,440 --> 01:31:18,920
+why have you forsaken me?”
+
+2347
+01:31:19,600 --> 01:31:20,860
+Some of those who stood by,
+
+2348
+01:31:20,860 --> 01:31:21,720
+when they heard it,
+
+2349
+01:31:21,720 --> 01:31:22,320
+said,
+
+2350
+01:31:22,040 --> 01:31:22,900
+“Behold,
+
+2351
+01:31:23,200 --> 01:31:24,380
+he is calling Elijah.”
+
+2352
+01:31:25,160 --> 01:31:25,760
+One ran,
+
+2353
+01:31:25,680 --> 01:31:27,520
+and filling a sponge full of vinegar,
+
+2354
+01:31:28,040 --> 01:31:30,060
+put it on a reed and gave it to him to drink,
+
+2355
+01:31:30,320 --> 01:31:30,920
+saying,
+
+2356
+01:31:31,080 --> 01:31:31,680
+“Let him be.
+
+2357
+01:31:31,960 --> 01:31:34,540
+Let’s see whether Elijah comes to take him down.”
+
+2358
+01:31:35,300 --> 01:31:38,440
+Jesus cried out with a loud voice, and gave up the spirit.
+
+2359
+01:31:39,140 --> 01:31:42,660
+The veil of the temple was torn in two from the top to the bottom.
+
+2360
+01:31:43,240 --> 01:31:44,220
+When the centurion,
+
+2361
+01:31:44,280 --> 01:31:45,740
+who stood by opposite him,
+
+2362
+01:31:46,120 --> 01:31:49,160
+saw that he cried out like this and breathed his last,
+
+2363
+01:31:49,160 --> 01:31:49,940
+he said,
+
+2364
+01:31:50,680 --> 01:31:53,040
+“Truly this man was the Son of God!”
+
+2365
+01:31:53,860 --> 01:31:55,800
+There were also women watching from afar,
+
+2366
+01:31:56,280 --> 01:32:01,770
+among whom were both Mary Magdalene and Mary the mother of James the less and of Joses,
+
+2367
+01:32:01,940 --> 01:32:02,700
+and Salome;
+
+2368
+01:32:03,220 --> 01:32:03,820
+who,
+
+2369
+01:32:03,380 --> 01:32:04,660
+when he was in Galilee,
+
+2370
+01:32:04,660 --> 01:32:06,540
+followed him and served him;
+
+2371
+01:32:06,940 --> 01:32:09,780
+and many other women who came up with him to Jerusalem.
+
+2372
+01:32:10,400 --> 01:32:11,820
+When evening had now come,
+
+2373
+01:32:12,040 --> 01:32:14,060
+because it was the Preparation Day,
+
+2374
+01:32:14,340 --> 01:32:14,940
+that is,
+
+2375
+01:32:14,720 --> 01:32:16,060
+the day before the Sabbath,
+
+2376
+01:32:16,060 --> 01:32:18,060
+Joseph of Arimathaea,
+
+2377
+01:32:18,280 --> 01:32:22,380
+a prominent council member who also himself was looking for God’s Kingdom,
+
+2378
+01:32:22,660 --> 01:32:23,260
+came.
+
+2379
+01:32:23,200 --> 01:32:26,460
+He boldly went in to Pilate, and asked for Jesus’ body.
+
+2380
+01:32:27,140 --> 01:32:29,540
+Pilate was surprised to hear that he was already dead;
+
+2381
+01:32:29,540 --> 01:32:31,180
+and summoning the centurion,
+
+2382
+01:32:31,560 --> 01:32:33,400
+he asked him whether he had been dead long.
+
+2383
+01:32:34,020 --> 01:32:37,240
+When he found out from the centurion, he granted the body to Joseph.
+
+2384
+01:32:37,840 --> 01:32:39,060
+He bought a linen cloth,
+
+2385
+01:32:39,060 --> 01:32:40,280
+and taking him down,
+
+2386
+01:32:40,760 --> 01:32:44,980
+wound him in the linen cloth and laid him in a tomb which had been cut out of a rock.
+
+2387
+01:32:45,580 --> 01:32:47,660
+He rolled a stone against the door of the tomb.
+
+2388
+01:32:48,380 --> 01:32:52,520
+Mary Magdalene and Mary the mother of Joses, saw where he was laid.
+
+2389
+01:32:53,560 --> 01:32:54,990
+When the Sabbath was past,
+
+2390
+01:32:55,140 --> 01:32:55,880
+Mary Magdalene,
+
+2391
+01:32:55,880 --> 01:32:57,420
+and Mary the mother of James,
+
+2392
+01:32:57,420 --> 01:32:59,280
+and Salome bought spices,
+
+2393
+01:32:59,280 --> 01:33:01,600
+that they might come and anoint him.
+
+2394
+01:33:02,140 --> 01:33:04,060
+Very early on the first day of the week,
+
+2395
+01:33:04,320 --> 01:33:06,120
+they came to the tomb when the sun had risen.
+
+2396
+01:33:06,680 --> 01:33:07,820
+They were saying among themselves,
+
+2397
+01:33:07,820 --> 01:33:11,660
+“Who will roll away the stone from the door of the tomb for us?”
+
+2398
+01:33:11,780 --> 01:33:13,040
+for it was very big.
+
+2399
+01:33:13,620 --> 01:33:16,120
+Looking up, they saw that the stone was rolled back.
+
+2400
+01:33:16,780 --> 01:33:17,660
+Entering into the tomb,
+
+2401
+01:33:17,660 --> 01:33:20,320
+they saw a young man sitting on the right side,
+
+2402
+01:33:20,320 --> 01:33:21,720
+dressed in a white robe;
+
+2403
+01:33:21,720 --> 01:33:23,140
+and they were amazed.
+
+2404
+01:33:23,820 --> 01:33:25,600
+He said to them, “Don’t be amazed.
+
+2405
+01:33:26,080 --> 01:33:28,860
+You seek Jesus, the Nazarene, who has been crucified.
+
+2406
+01:33:29,580 --> 01:33:30,440
+He has risen!
+
+2407
+01:33:30,900 --> 01:33:31,780
+He is not here.
+
+2408
+01:33:31,780 --> 01:33:33,460
+See the place where they laid him!
+
+2409
+01:33:34,060 --> 01:33:39,020
+But go, tell his disciples and Peter, ‘He goes before you into Galilee.
+
+2410
+01:33:39,460 --> 01:33:41,540
+There you will see him, as he said to you.’”
+
+2411
+01:33:42,140 --> 01:33:42,800
+They went out,
+
+2412
+01:33:42,800 --> 01:33:44,200
+and fled from the tomb,
+
+2413
+01:33:44,200 --> 01:33:47,080
+for trembling and astonishment had come on them.
+
+2414
+01:33:47,560 --> 01:33:50,220
+They said nothing to anyone; for they were afraid.
+
+2415
+01:33:50,960 --> 01:33:53,880
+Now when he had risen early on the first day of the week,
+
+2416
+01:33:54,320 --> 01:33:56,080
+he appeared first to Mary Magdalene,
+
+2417
+01:33:56,080 --> 01:33:58,340
+from whom he had cast out seven demons.
+
+2418
+01:33:58,960 --> 01:34:01,100
+She went and told those who had been with him,
+
+2419
+01:34:01,100 --> 01:34:02,980
+as they mourned and wept.
+
+2420
+01:34:03,180 --> 01:34:06,240
+When they heard that he was alive and had been seen by her,
+
+2421
+01:34:06,480 --> 01:34:07,360
+they disbelieved.
+
+2422
+01:34:08,000 --> 01:34:12,280
+After these things he was revealed in another form to two of them as they walked,
+
+2423
+01:34:12,280 --> 01:34:13,700
+on their way into the country.
+
+2424
+01:34:14,280 --> 01:34:16,340
+They went away and told it to the rest.
+
+2425
+01:34:16,760 --> 01:34:18,160
+They didn’t believe them, either.
+
+2426
+01:34:18,920 --> 01:34:22,760
+Afterward he was revealed to the eleven themselves as they sat at the table;
+
+2427
+01:34:22,760 --> 01:34:26,660
+and he rebuked them for their unbelief and hardness of heart,
+
+2428
+01:34:26,660 --> 01:34:30,280
+because they didn’t believe those who had seen him after he had risen.
+
+2429
+01:34:30,960 --> 01:34:31,580
+He said to them,
+
+2430
+01:34:32,020 --> 01:34:35,760
+“Go into all the world and preach the Gospel to the whole creation.
+
+2431
+01:34:36,380 --> 01:34:39,280
+He who believes and is baptized will be rescued;
+
+2432
+01:34:39,800 --> 01:34:42,000
+but he who disbelieves will be condemned.
+
+2433
+01:34:42,760 --> 01:34:44,860
+These signs will accompany those who believe:
+
+2434
+01:34:45,360 --> 01:34:47,540
+in my name they will cast out demons;
+
+2435
+01:34:48,020 --> 01:34:49,540
+they will speak with new languages;
+
+2436
+01:34:50,100 --> 01:34:51,300
+they will take up serpents;
+
+2437
+01:34:51,540 --> 01:34:53,720
+and if they drink any deadly thing,
+
+2438
+01:34:54,060 --> 01:34:55,620
+it will in no way hurt them;
+
+2439
+01:34:56,060 --> 01:34:57,460
+they will lay hands on the sick,
+
+2440
+01:34:57,460 --> 01:34:59,140
+and they will recover.”
+
+2441
+01:35:00,000 --> 01:35:00,780
+So then the Lord,
+
+2442
+01:35:00,880 --> 01:35:02,180
+after he had spoken to them,
+
+2443
+01:35:02,540 --> 01:35:06,440
+was received up into heaven and sat down at the right hand of God.
+
+2444
+01:35:07,120 --> 01:35:09,020
+They went out and preached everywhere,
+
+2445
+01:35:09,500 --> 01:35:14,020
+the Lord working with them and confirming the word by the signs that followed.
+
+2446
+01:35:14,820 --> 01:35:16,620
+This is the day that God has made,
+
+2447
+01:35:17,040 --> 01:35:18,540
+and He has handed it to you.
+
+2448
+01:35:19,080 --> 01:35:20,480
+Now, complete it with Him.
+
+2449
+01:35:21,060 --> 01:35:23,320
+The question is not if gravity is real.
+
+2450
+01:35:23,640 --> 01:35:25,700
+The question is if you will rise.
